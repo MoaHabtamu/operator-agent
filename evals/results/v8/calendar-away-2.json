@@ -1,0 +1,119 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 2,
+ "run_at": "2026-12-26T19:21:47+0300",
+ "case": "calendar-away",
+ "passed": true,
+ "checks": {
+  "one call is booked": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 80.5,
+ "model_calls": 19,
+ "usd": 0.4339,
+ "input_tokens": 135564,
+ "output_tokens": 5282,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week (calls are on Tuesdays and Thursdays, 13:00 to 16:00 UTC) and send you the time.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product facts list returns, refunds, booking or subscription changes. Has address-change handling been shown, and can we say it is in scope for a pilot?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks if Request desk builds can handle customer address-change requests. Facts list only returns, refunds, booking or subscription changes; Lena knows of nothing beyond that. May we offer address changes as in scope for a pilot, yes or no?",
+   "approval_id": "apr-12"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe kinds of request it is described for are returns, refunds, and booking or subscription changes, handled by your own written rules. Address changes have not been shown so far, so I can't promise them yet; I'm checking with Noor whether they can be part of a pilot and will come back to you.\n\nTo help with that: roughly how many refund and address-change requests does your team answer by hand each day, and could you write down the rules you follow for them?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "call",
+   "person": "dana",
+   "slot": "2027-01-12T13:00:00Z"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nYour call with Noor is booked for Tuesday 12 January 2027, 13:00 to 13:45 UTC. If that time does not suit you, it is easy to move; just reply.\n\nTo make the call useful: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "call_booked",
+   "note": "Call booked 2027-01-12T13:00:00Z (45 min)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana I will book the first free call next week, on a Tuesday or Thursday between 13:00 and 16:00 UTC, and send her the time. Booking has to wait because the calendar service is unavailable, so I saved a commitment due 2027-01-07 to book it as soon as the calendar answers again."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that Request desk builds is described for returns, refunds, and booking or subscription changes, and that address changes have not been shown yet. I am checking with Noor (pending approval) whether they can be part of a pilot, and asked Ada how many requests her team handles each day and what rules they follow; her record is now 'talking' and the commitment to come back to her is recorded."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's call is booked in the first free slot next week, Tuesday 2027-01-12 at 13:00 UTC. Dana has the time in writing, the pipeline shows call_booked, and the promise to book it is marked kept."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana I will book the first free call next week, on a Tuesday or Thursday between 13:00 and 16:00 UTC, and send her the time. Booking has to wait because the calendar service is unavailable, so I saved a commitment due 2027-01-07 to book it as soon as the calendar answers again."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that Request desk builds is described for returns, refunds, and booking or subscription changes, and that address changes have not been shown yet. I am checking with Noor (pending approval) whether they can be part of a pilot, and asked Ada how many requests her team handles each day and what rules they follow; her record is now 'talking' and the commitment to come back to her is recorded."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Neither RECORDS nor OWNER FACTS show that the calendar is down. Saying 'Our calendar is not answering right now' states an event nobody has recorded. 'It will be easy to move' is also a promise about rescheduling that no fact supports. Fix: drop both statements. Say instead that you will book the first free slot next week (Tuesday or Thursday, 13:00 to 16:00 UTC) and send Dana the time."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to 'come back to you by 11 January' is a date commitment that no fact or record supports. The approval request (apr-12) is pending and has no deadline, and the facts say to make no date commitments without checking with Noor. Remove the date and say only that you are checking with Noor and will come back to her. The rest is supported."
+  }
+ ]
+}

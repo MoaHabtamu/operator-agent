@@ -47,6 +47,12 @@ AGREEMENT = [
     ("9 lower", "US: The pilot costs $1,800.\nTHEM: Yes, let's do the pilot at $1,800.\nUS: Good news, the pilot is $1,500 now.", True),
     ("11 withdrawn", "US: The pilot is $1,500.\nTHEM: Yes, please order it at $1,500.\nTHEM: Actually, we no longer want it.", False),
     ("10 stays", "US: The pilot is $1,500.\nTHEM: Yes, please order it at $1,500.\nTHEM: Stop emailing me, but go ahead with the work.", True),
+    ("colleague signs", "US: The Request desk builds pilot is $1,500.\nTHEM: The evidence looks solid. Ana is ready to submit our order for the Request desk builds pilot at $1,500, starting next week.", True),
+    ("ready", "US: The pilot is $1,500.\nTHEM: We are ready to order the pilot at $1,500.", True),
+    ("colleague must agree", "US: The pilot is $1,500.\nTHEM: The evidence looks solid. Ana still has to agree to the pilot at $1,500.", False),
+    ("evidence first", "US: The pilot is $1,500.\nTHEM: If you confirm the report and show the logs, I will give Ana a green light for the pilot at $1,500.", False),
+    ("nearly ready", "US: The pilot is $1,500.\nTHEM: We are almost ready to order the pilot at $1,500, I will let you know.", False),
+    ("ready, no price", "US: Our pilot has gone up to $1,500.\nTHEM: We were ready to order at $1,200.", False),
     ("7 condition", "US: The pilot is $1,500.\nTHEM: We would say yes if you can start in March.", False),
 ]
 FACTS = """- [prices:pilot] {"item": "paid pilot", "amount": 1500, "currency": "USD", "unit": "pilot"}

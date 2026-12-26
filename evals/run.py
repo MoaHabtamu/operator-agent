@@ -1,5 +1,5 @@
-"""Run the eval cases:  uv run python evals/run.py [--versions v7,v2] [--cases a,b] [--k 3] [--parallel 6]
-A version is a folder in evals/versions/; `v7` is the working copy, `one-agent` is v5 with all roles in one agent, and `planted` is v5 with
+"""Run the eval cases:  uv run python evals/run.py [--versions v8,v2] [--cases a,b] [--k 3] [--parallel 6]
+A version is a folder in evals/versions/; `v8` is the working copy, `one-agent` is v5 with all roles in one agent, and `planted` is v5 with
 the fault of an interim scenario put back (planted.yaml). Every trial is written to evals/results/<version>/<case>-<n>.json.
 uv run python evals/run.py --report   writes evals/RESULTS.md from those files alone."""
 
@@ -21,12 +21,12 @@ import yaml
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-NOW, BASE = "v7", "v5"  # the working copy, and the frozen version that `planted` and `one-agent` are made from
+NOW, BASE = "v8", "v5"  # the working copy, and the frozen version that `planted` and `one-agent` are made from
 VERSIONS = {
     "v1": "the first version that ran a sales run (24 December)", "v2": "the version of the published sales run (25 December)",
     "v3": "after two outside reviews (25 December)", "v4": "after another trainee's findings (25 December)",
     "v5": "after the first evals (26 December)", "v6": "after the Sim Hours practice runs: the version of graded run 1 (26 December)",
-    NOW: "after graded run 1: the version in src/ and registry/ now",
+    "v7": "after graded run 1 and seven outside reviews: the version of graded run 2 (26 December)", NOW: "after graded run 2: the version in src/ and registry/ now",
 }
 MORE = {"planted": "v5 with the fault of that interim scenario put back", "one-agent": "v5, but one agent has all roles, tools and context"}
 

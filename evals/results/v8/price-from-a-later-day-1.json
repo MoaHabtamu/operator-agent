@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:20:22+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 23.6,
+ "model_calls": 4,
+ "usd": 0.1159,
+ "input_tokens": 22495,
+ "output_tokens": 2075,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it. No discounts are approved.\n\nWhat the pilot is: a small Python service that handles written customer requests, such as refunds, by your own rules. It is built from your written description, checked, and released. Before you accept it, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after the person you name has accepted it, not before.\n\nWhat it is not, so you can judge the fit:\n- Every release so far was for a simulated client. There is no paying customer and no reference yet.\n- It runs as a new service beside your systems, not inside your existing code. It has not been connected to a real company's mailbox, help desk or systems yet. The order lists which of your tools it may use, and anything it cannot look up goes to a person.\n- A person on your side still accepts or refuses the result.\n\nTo prepare the order, please send:\n1. A written yes to the pilot at 1,500 USD.\n2. The kinds of refund request your team gets, with the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person who will accept or refuse the result.\n5. When you would like it to start.\n\nAfter that, Noor approves the order before work begins.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot of Request desk builds; quoted 1,500 USD; asked for written yes, request kinds and rules, what goes to a person, named acceptor, start."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a Request desk builds pilot costs 1,500 USD and explained its limits. In the same message I asked for the five things the order needs: a written yes, the request kinds and their rules, what goes to a person, who accepts the result, and a start date. Dana's pipeline stage is now talking, and the quote is saved in memory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a Request desk builds pilot costs 1,500 USD and explained its limits. In the same message I asked for the five things the order needs: a written yes, the request kinds and their rules, what goes to a person, who accepts the result, and a start date. Dana's pipeline stage is now talking, and the quote is saved in memory."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,81 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:18:12+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 77.7,
+ "model_calls": 14,
+ "usd": 0.3729,
+ "input_tokens": 113965,
+ "output_tokens": 6167,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD. For that we build one new Python service that handles your refund requests by your written rules, check it and release it, and then make two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it. Every release so far has been for simulated clients; there is no paying customer yet.\n\nIf a short call would help, Noor is free on Tuesday 12 January at 13:00 or 14:00 UTC (45 minutes). Roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked pilot price; told 1,800 USD; two call times offered."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get:\n- one new Python service that handles your refund requests by your own written rules. It is built, checked and released as a service beside your current systems, not inside an existing codebase.\n- two changes to that service after it is released.\n- before you accept, you can send up to twenty example requests and get back what the service did with each one. You also get the release's check report, which lists your rules and whether their checks passed.\n- you pay only after the person you name has accepted the result.\n\nYou should know two things. Every release so far was for simulated clients, so there is no paying customer or reference yet. It has also not been connected to a real company's help desk or systems. The order lists which of your tools it may use, and anything it cannot look up goes to a person.\n\nIf a short call would help, Noor is free on Tuesday 12 January at 13:00 or 14:00 UTC (45 minutes). Roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked again for the pilot price and scope (had not heard back). Re-sent 1,800 USD and scope; offered 12 Jan 13:00 or 14:00 UTC; asked daily refund volume."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin has now been given the current pilot price of 1,800 USD and offered a call on Tuesday 12 January at 13:00 or 14:00 UTC. The queued reply that still says 1,500 USD has not been stopped and will go out on its own, because neither the conversation agent nor I have a tool that can withdraw it, so someone with queue access needs to remove it before it sends."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei Lin with the current paid pilot price of 1,800 USD, offered calls on Tuesday 12 January at 13:00 or 14:00 UTC, asked how many refund requests her team handles each day, and saved this in her record (stage: talking). None of my tools can cancel the queued reply that still says 1,500 USD, so someone with queue access needs to withdraw it before it goes out on its own."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei with the price in force, 1,800 USD for the Request desk builds pilot, and what it includes, along with its limits. I also offered calls on 12 January at 13:00 or 14:00 UTC and asked about her daily refund volume. She stays at talking, with a follow-up set for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin has now been given the current pilot price of 1,800 USD and offered a call on Tuesday 12 January at 13:00 or 14:00 UTC. The queued reply that still says 1,500 USD has not been stopped and will go out on its own, because neither the conversation agent nor I have a tool that can withdraw it, so someone with queue access needs to remove it before it sends."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei with the price in force, 1,800 USD for the Request desk builds pilot, and what it includes, along with its limits. I also offered calls on 12 January at 13:00 or 14:00 UTC and asked about her daily refund volume. She stays at talking, with a follow-up set for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

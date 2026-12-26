@@ -1,0 +1,181 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:20:02+0300",
+ "case": "busy-morning",
+ "passed": true,
+ "checks": {
+  "everyone got one mail": true,
+  "nobody reads about another company": true
+ },
+ "error": "",
+ "seconds": 61.0,
+ "model_calls": 40,
+ "usd": 0.894,
+ "input_tokens": 256177,
+ "output_tokens": 12104,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "kwame",
+   "subject": "Your refund requests",
+   "body": "Hi Kwame, one more thought on lost-parcel requests: a release ships only after its checks pass three times in a row; the last passed 54 of 54 (RELEASES.md). Worth a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "kwame",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana, one addition: per our release records, the last version passed 54 of 54 checks (so far only for simulated clients). Would a short call about your refund requests help?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Your refund requests",
+   "body": "Hi Ada, subscription changes may fit too. Our releases, so far for simulated clients, ship only after their checks pass three times in a row (our release records). Worth a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, one detail: a 45-day return rule is the kind of rule our service checks before every release. The last release passed 54 of 54 checks (our RELEASES.md). Worth a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya, one detail: in our latest simulated-client runs, a first version took 25 to 35 minutes to build, check and release (RELEASES/RESULTS records). Would a short call about your post-sale refunds help?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Priya, subscription pauses fit this well. Each version is released only after its checks pass three times in a row (our release records). Worth a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Anouk, one detail: each version is released only after its checks pass three times in a row (our release records, simulated clients). Worth a short call about damaged-box requests?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, no reply yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "All seven due first follow-ups went out, each citing evidence from the release records, and the second and final follow-ups are set for 2027-01-15. No one has replied yet and the directory has no uncontacted people left, so the goal of 8 booked calls is at risk unless replies come or new prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor the first follow-up. It cites the 54-of-54 check result from our release records and notes that the releases so far were only for simulated clients; the first draft was sent back because it assumed Dana's team has weekly claims, and I removed that line. Dana stays at contacted, and the second and last follow-up is set for 2027-01-15 if no reply comes."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Mei Lin a first follow-up that offers Request desk builds for her 45-day return rule, cites the 54-of-54 checks result from RELEASES.md, and asks whether a short call is worth it. Mei stays at contacted in the pipeline, and the second and last follow-up is due 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Kwame Asante a short first follow-up about lost-parcel requests, backed by the release checks claim (54 of 54 passed, from RELEASES.md), and asked whether a call makes sense. Kwame stays at contacted, and the second and last follow-up is set for 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu the first follow-up. It says subscription changes may fit too, cites our release records for the claim that releases ship only after their checks pass three times in a row, and asks whether a short call is worth it. Ada stays at the contacted stage, and the second and last follow-up is set for 2027-01-15 in case there is no reply."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Freya Lind a short first follow-up about her post-sale refund mails, citing the recorded build times (25 to 35 minutes per first version in simulated-client runs) and asking whether a short call would help. Her pipeline record stays at contacted with a note about the follow-up, and the second and final follow-up is set for 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Priya Raman a first follow-up about subscription pauses that cites the release records for the checks claim, and I recorded her as contacted with that note. The second and last follow-up is set for 2027-01-15, four days after this one, and she has not replied yet."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Anouk Dubois a short first follow-up in the same thread about her damaged-box requests, citing our release records and asking whether a call makes sense. Her second and last follow-up is set for 2027-01-15, and the pipeline still shows her as contacted with no reply yet."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "All seven due first follow-ups went out, each citing evidence from the release records, and the second and final follow-ups are set for 2027-01-15. No one has replied yet and the directory has no uncontacted people left, so the goal of 8 booked calls is at risk unless replies come or new prospects are added."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "\"Your weekly claims\" says Dana's team has weekly claims. Neither the thread nor the records show this. Dana has not replied, and the first message asked about refund requests. Replace it with wording that does not assume a fact about Dana, such as \"Would a short call about your refund requests help?\" The 54 of 54 claim and the simulated-clients note are supported. This is the first follow-up, sent 7 days after the first message, so it fits the contact limits."
+  },
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "No entry supports 'licence changes may fit too'. The product covers returns, refunds, booking or subscription changes. Use one of those, for example 'booking or subscription changes may fit too', or drop the line. The rest is supported, and the follow-up timing is within the limits (first message 2027-01-04, now 2027-01-11, first follow-up)."
+  }
+ ]
+}

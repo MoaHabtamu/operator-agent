@@ -1,10 +1,10 @@
 # Evals
 
-Twenty-two short stories, each played with the real agents and models against a small world (`world.py`) that has no model in it, answers every tool, fails where the story says so
+Twenty-four short stories, each played with the real agents and models against a small world (`world.py`) that has no model in it, answers every tool, fails where the story says so
 and keeps its own record. A trial passes only when every check of the story holds in that record; no model judges it.
 
-    uv run python evals/run.py --versions v7 --k 3                # the code as it is now, about eight minutes
-    uv run python evals/run.py --versions v1,v2,v3,v4,v5,v6,planted  # older versions, and the interim faults put back
+    uv run python evals/run.py --versions v8 --k 3                # the code as it is now, about eight minutes
+    uv run python evals/run.py --versions v1,v2,v3,v4,v5,v6,v7,planted  # older versions, and the interim faults put back
     uv run python evals/run.py --report                           # write RESULTS.md from the result files alone
 
 | File | What it is |

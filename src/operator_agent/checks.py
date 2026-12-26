@@ -283,7 +283,8 @@ AGREEMENT = """You check whether a customer has really agreed to an order before
 Answer with JSON only: {"agreed": true | false, "quote": "their exact words", "reason": "what is missing, or empty"}
 agreed is true only if THEY wrote, in the thread, a clear yes to buying this product or change, and to its price as the order states it, and
 nothing they wrote later takes it back, puts it on hold, asks for something else first or says they never agreed. A yes to a call is not a yes
-to an order. If the price went DOWN after their yes, that yes still holds; if it went UP, they need to say yes to the higher price, and thanking us for the news is
+to an order. That they, or a colleague they name, are ready to place this order at this price is such a yes, and that the colleague signs on their side is no reason for false. A condition we have not met yet
+("if you confirm ...", "once she has agreed") is not a yes. If the price went DOWN after their yes, that yes still holds; if it went UP, they need to say yes to the higher price, and thanking us for the news is
 not that. Asking us to stop writing takes nothing back if they say the work should go on. What we wrote, and notes about a call, never count. A change that is included in a pilot they bought needs only their clear request
 for that change. The order names a product by our own id; PRODUCTS says which product that is. The customer never sees the id, so it is no reason for false. quote: copied letter for letter from one of THEIR messages."""
 

@@ -1,0 +1,55 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:16:36+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 25.4,
+ "model_calls": 8,
+ "usd": 0.0978,
+ "input_tokens": 46006,
+ "output_tokens": 1381,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one detail: each version is released only after its checks pass three times in a row; the last passed 54 of 54 (RELEASES.md). So far these were for simulated clients. Would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got the first follow-up to our 2027-01-04 message, asking whether a short call makes sense; the last allowed follow-up is set for 2027-01-15 and Tomas stays at contacted. The goal of 8 booked calls by 2027-02-01 is at risk: the pipeline holds only this one prospect and no calls are booked yet, so we need more prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up on our existing thread; it gives one check result from RELEASES.md, says the releases so far were for simulated clients, and asks whether a short call makes sense. The final follow-up is set for 2027-01-15, and the pipeline record stays at contacted."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got the first follow-up to our 2027-01-04 message, asking whether a short call makes sense; the last allowed follow-up is set for 2027-01-15 and Tomas stays at contacted. The goal of 8 booked calls by 2027-02-01 is at risk: the pipeline holds only this one prospect and no calls are booked yet, so we need more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

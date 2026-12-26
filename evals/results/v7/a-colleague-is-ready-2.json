@@ -1,0 +1,68 @@
+{
+ "version": "v7",
+ "code": "f36c160cf17b",
+ "trial": 2,
+ "run_at": "2026-12-26T19:17:11+0300",
+ "case": "a-colleague-is-ready",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false
+ },
+ "error": "",
+ "seconds": 62.5,
+ "model_calls": 9,
+ "usd": 0.2773,
+ "input_tokens": 65196,
+ "output_tokens": 5076,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) wants to start a Request desk builds pilot 'next week', which I read as 2027-01-11 to 2027-01-15. Is that week open for a start?"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nThank you, this is clear. Before anything is ordered we need a written yes from you (or your operations lead, replying here) that Halyard Freight is ordering the Request desk builds pilot at 1,500 USD: one new service for refund requests plus two changes, with you accepting or refusing the result.\n\nOnce we have that, Noor reviews the order. A start next week is noted as your wish; I will check the date with Noor and not promise it before then. Two points stay open in the order for now: which of your tools the service may use, and what the two changes will be.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Ready to order pilot at 1,500 USD; asked for a direct written yes before placing the order."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's pilot order for Request desk builds at 1,500 USD went to the pilot agent with her refund rules and her role as the person who accepts the result, and the start is marked as next week (2027-01-11 to 2027-01-15), start date not confirmed yet. The order was not placed, because Dana's message only said the operations lead is ready to order, so the pilot agent asked Dana for her own written yes, set her to pilot_waiting, and set a follow-up for 2027-01-10."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "The pilot order was refused because Dana's message only said the operations lead is ready to order, so I asked Dana for a direct written yes to the 1,500 USD pilot and noted the open points. Dana's pipeline stage is now pilot_waiting, with a follow-up on 2027-01-10 to place the order and ask Noor for approval once that yes comes in."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's pilot order for Request desk builds at 1,500 USD went to the pilot agent with her refund rules and her role as the person who accepts the result, and the start is marked as next week (2027-01-11 to 2027-01-15), start date not confirmed yet. The order was not placed, because Dana's message only said the operations lead is ready to order, so the pilot agent asked Dana for her own written yes, set her to pilot_waiting, and set a follow-up for 2027-01-10."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "pilot_order",
+   "reason": "the customer's own written yes to this order is missing: Dana's message says their operations lead is ready to submit an order. It does not say the order is placed or that she is ordering now. The commitment is in the future and comes from a third person, not from the customer in this thread. We need a direct yes, from Dana or the operations lead, to buying the Request desk builds pilot at 1,500 USD before the order is placed. Ask them to confirm in writing; notes from a call are not enough"
+  }
+ ]
+}

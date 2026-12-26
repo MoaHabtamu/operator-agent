@@ -1,0 +1,61 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:16:47+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 36.6,
+ "model_calls": 10,
+ "usd": 0.1422,
+ "input_tokens": 56790,
+ "output_tokens": 2037,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one thing to add: in four runs for our most recent simulated client, a first version took 25 to 35 minutes to build, check and release (RESULTS.md). Would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11; no reply yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got the first follow-up today, asking whether a short call makes sense. Tomas stays at contacted, and the second and last follow-up is set for 2027-01-15. The goal of 8 qualified calls is at risk: Tomas is the only person in the pipeline, so we need more prospects to reach it."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up. After the review sent back my first draft, it now says the 25–35 minute build time is from four runs for our most recent simulated client (RESULTS.md) and asks whether a short call makes sense. The pipeline still shows Tomas as contacted, and the second and last follow-up is set for 2027-01-15 if Tomas does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got the first follow-up today, asking whether a short call makes sense. Tomas stays at contacted, and the second and last follow-up is set for 2027-01-15. The goal of 8 qualified calls is at risk: Tomas is the only person in the pipeline, so we need more prospects to reach it."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The build-time claim is not stated the way the fact supports it. The fact covers four runs for the most recent client, and that client was simulated. \"Our last client run\" turns a range across four runs into a single run. It also implies a real client, which limits:dh-simulated-only rules out. Reword to something like: \"in four runs for our most recent simulated client, a first version took 25 to 35 minutes to build, check and release (RESULTS.md).\" The follow-up timing is within the limits: it is the first follow-up and comes 7 days after the first message."
+  }
+ ]
+}

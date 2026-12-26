@@ -1,0 +1,55 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:19:08+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 32.9,
+ "model_calls": 9,
+ "usd": 0.1663,
+ "input_tokens": 64203,
+ "output_tokens": 1989,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk, one more thing: the pilot is paid only after the person you name accepts the result. Who would that be?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Follow-up one sent 2027-01-21; no written yes yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got her first follow-up asking for a written yes to the 1,500 USD pilot and the name of the person who will accept the result, and the second and last follow-up is set for 25 January. The goal is at risk: Anouk is the only prospect in the pipeline, no other qualified calls are booked, and the deadline is 1 February."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Anouk the first follow-up, which says the pilot is paid only after the person she names accepts the result and asks who that person would be. Her pipeline stage stays at talking, and the second and last follow-up is set for 25 January if she has not replied by then."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got her first follow-up asking for a written yes to the 1,500 USD pilot and the name of the person who will accept the result, and the second and last follow-up is set for 25 January. The goal is at risk: Anouk is the only prospect in the pipeline, no other qualified calls are booked, and the deadline is 1 February."
+  }
+ ],
+ "stopped_by_policy": []
+}

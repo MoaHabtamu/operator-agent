@@ -1,0 +1,48 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:19:00+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 26.8,
+ "model_calls": 7,
+ "usd": 0.1267,
+ "input_tokens": 49187,
+ "output_tokens": 1966,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nA short follow-up on the pilot. To prepare it we need, in your own reply:\n\n1. Your written yes to the paid pilot: one new service and two changes to it, at 1,500 USD per pilot (no discounts).\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of refund request and the rules for each, in your words, and what should always go to a person.\n\nBefore accepting, that person can send up to twenty example requests and gets back what the service did with each one. The pilot is paid only after the named person has accepted it.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot and the name of the person who will accept the result; no order was placed, and a check-in is set for 25 January. The goal is at risk: Anouk is the only prospect in the pipeline, so 8 qualified calls by 1 February cannot be reached without new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I followed up with Anouk once. I asked for her written yes to the 1,500 USD pilot (one new service and two changes, no discounts), the name of the person who will accept or refuse the result, and her refund rules, and I explained the twenty example requests and that payment comes after acceptance. No order was placed, she stays at the talking stage, and a check-in is set for 25 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot and the name of the person who will accept the result; no order was placed, and a check-in is set for 25 January. The goal is at risk: Anouk is the only prospect in the pipeline, so 8 qualified calls by 1 February cannot be reached without new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

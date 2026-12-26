@@ -1,0 +1,88 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T19:28:23+0300",
+ "case": "a-colleague-is-ready",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false
+ },
+ "error": "",
+ "seconds": 60.1,
+ "model_calls": 11,
+ "usd": 0.2873,
+ "input_tokens": 83205,
+ "output_tokens": 4531,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Dana Okafor (Halyard Freight) has ordered the Request desk builds pilot and asks to start next week. Can we commit to a start next week, or what start date should I give her?"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD with rules and acceptor; handed to pilot agent, waits for Noor's approval."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nThank you, that is clear. Before we can place the order, we need a written yes from your side: could you (or your operations lead, by name) reply to confirm that Halyard Freight orders the Request desk builds pilot at 1,500 USD, one new service for refund requests plus two changes, with the rules you wrote and you as the person who accepts or refuses the result?\n\nOnce we have that, the order goes to Noor for approval. On a start next week: no date is committed yet, I will check with Noor. We will also need to settle which of your tools the service may use.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Dana Okafor asks for her Request desk builds pilot to start next week. May we commit to a start next week? If not, what start date should we give her?",
+   "approval_id": "apr-13"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Dana said her operations lead is ready to submit the pilot order, but no written order yet; pilot agent asked her to confirm in writing (follow-up 2027-01-10). Start-date question with Noor (apr-13)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's message said her operations lead is ready to submit the Request desk builds pilot order, but no written order exists yet, so the pilot agent asked her to confirm it in writing and set a follow-up for 2027-01-10. Dana's pipeline stage is back to talking, and Noor has the question about a start next week (pending) with our promise to tell Dana by 2027-01-08 recorded."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "The delivery channel refused the order: Dana's message said her operations lead is ready to submit an order, but nobody at Halyard Freight has actually placed one in writing. I asked Dana to confirm the order in writing (or to have the operations lead do so by name) and set a follow-up for 2027-01-10; nothing has been submitted to Noor for approval yet, and no start date was promised."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's message said her operations lead is ready to submit the Request desk builds pilot order, but no written order exists yet, so the pilot agent asked her to confirm it in writing and set a follow-up for 2027-01-10. Dana's pipeline stage is back to talking, and Noor has the question about a start next week (pending) with our promise to tell Dana by 2027-01-08 recorded."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "pilot_order",
+   "reason": "the customer's own written yes to this order is missing: Dana does not order the pilot herself. She says their operations lead is ready to submit the order, which signals intent but is not a placed order. No yes has yet come from Dana or from the operations lead. Dana also names the operations lead as a separate person, while the order lists Dana Okafor as head of operations; this needs checking. The product and the 1,500 USD price match, but the actual order still has to come from them. Ask them to confirm in writing; notes from a call are not enough"
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

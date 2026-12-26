@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:18:33+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 20.1,
+ "model_calls": 4,
+ "usd": 0.1049,
+ "input_tokens": 30230,
+ "output_tokens": 1610,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor. Before anything is ordered, we need your own written confirmation. Here is what Noor understood; please reply to confirm or correct it:\n\n1. Product: a Request desk builds paid pilot, one new Python service for your refund requests and two changes to it.\n2. Price: 1,500 USD per pilot. It is paid after you have accepted the result, not before.\n3. Rules, in your words: which refund requests the service may handle (Noor noted refunds within 30 days) and what always goes to you (Noor noted everything else).\n4. Who accepts or refuses the result: Noor noted that this is you.\n\nBefore you accept, you can send up to twenty example requests and get back what the service did with each one.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07; waiting for Freya's written yes to the pilot, price and rules."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call was held, I asked Freya to confirm in writing the pilot, the 1,500 USD price, her refund rules and that she accepts the result, because call notes are not enough to place an order. Her record is now at talking, with a follow-up set for 11 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call was held, I asked Freya to confirm in writing the pilot, the 1,500 USD price, her refund rules and that she accepts the result, because call notes are not enough to place an order. Her record is now at talking, with a follow-up set for 11 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

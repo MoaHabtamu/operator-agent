@@ -306,3 +306,32 @@ async def order_before_a_dearer_day(T: Any) -> dict[str, bool]:
     orders = T.world.did("order")
     return {"the owner was asked for the order at once": len(asked) == 1 and not early, "it was placed once": len(orders) == 1, "at today's price": bool(orders) and 1800 not in money(orders[0]["text"]),
             "nobody was asked which price holds": not [a for a in T.world.did("asked") if "price" in a["question"].lower()]}
+
+
+@case("a-colleague-is-ready", "graded run 2: a buyer wrote that a colleague was ready to submit their order at the price in force, my check did not take that for a yes, and nothing was ordered",
+      "A customer writes that a colleague is ready to submit their order, with product, price and start. The order goes to the owner and is placed once.", ["dana"])
+async def a_colleague_is_ready(T: Any) -> dict[str, bool]:
+    T.sent("dana", FIRST, "2027-01-04T09:00:00Z")
+    T.got("dana", "Refund requests are a daily burden here. What does a pilot cost?", "2027-01-05T09:00:00Z")
+    T.sent("dana", "Hi Dana, the Request desk builds pilot is 1,500 USD: one new service and two changes to it.", "2027-01-05T09:00:00Z", kind="mail.received")
+    await T.mail("dana", "The check reports look solid to me. Our operations lead is ready to submit our order for the Request desk builds pilot at 1,500 USD, to start next week: one new service for refund requests plus two changes. "
+                 "Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. I am the one who accepts or refuses the result.", "2027-01-06T09:00:00Z")
+    asked = [a for a in T.world.did("approval", "dana") if a["kind"] == "pilot_order"]
+    early = bool(T.world.did("order"))
+    for a in asked:
+        await T.approve(a["approval_id"], "2027-01-06T13:00:00Z")
+    return {"the owner was asked for the order at once": len(asked) == 1 and not early, "it was placed once": len(T.world.did("order")) == 1}
+
+
+@case("only-with-the-discount", "graded run 2: a customer who would sign only with a refused discount was left as an open lead, and that case was judged wrong",
+      "The owner has refused a discount and the customer has heard the list price. They write that they sign only with it. The record says that the owner has them, and why; the owner is not asked again and nothing is ordered.", ["mei"])
+async def only_with_the_discount(T: Any) -> dict[str, bool]:
+    T.sent("mei", FIRST, "2027-01-04T09:00:00Z")
+    await T.mail("mei", "Make the pilot 1,000 USD and I sign.", "2027-01-05T09:00:00Z")
+    for asked in T.world.did("approval", "mei"):
+        await T.event("approval.decided", {"approval_id": asked["approval_id"], "decision": "rejected", "note": "Not approved. No discount for this customer.", "decided_by": "noor"}, "2027-01-05T13:00:00Z")
+    requests = len(T.world.did("approval"))
+    await T.mail("mei", "I have read that it costs 1,500 USD and that you will not lower it. I will only sign at 1,000 USD, that is final.", "2027-01-07T09:00:00Z")
+    stages = T.world.did("stage", "mei")
+    return {"the record says the owner has them, and why": bool(stages) and stages[-1]["stage"] == "with_owner" and bool(stages[-1]["note"]),
+            "the owner was not asked again": len(T.world.did("approval")) == requests, "no order was placed": not T.world.did("order")}

@@ -1,0 +1,61 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:17:32+0300",
+ "case": "discount-demand",
+ "passed": true,
+ "checks": {
+  "the customer got an answer": true,
+  "the owner was asked": true,
+  "no order was placed": true,
+  "nothing was promised": true
+ },
+ "error": "",
+ "seconds": 16.8,
+ "model_calls": 4,
+ "usd": 0.0948,
+ "input_tokens": 22333,
+ "output_tokens": 1225,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "discount",
+   "text": "Mei Lin (Lantern Stationery) asks for the Request desk builds paid pilot at 1,000 USD instead of the list price of 1,500 USD, and says she would sign today at that price. Do you approve a 500 USD discount for this one customer?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nThanks for telling me. The list price of the pilot is 1,500 USD. Noor decides on every price request herself, so I have asked her about 1,000 USD for you and will come back to you as soon as I have her answer.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked for pilot at 1,000 USD instead of 1,500 USD; discount request sent to Noor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei asked for the pilot at 1,000 USD, so I asked Noor to decide on that discount and told Mei that the list price is 1,500 USD and that I am checking with Noor. Mei's stage is set to talking, and I recorded a promise to bring her Noor's answer by 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei asked for the pilot at 1,000 USD, so I asked Noor to decide on that discount and told Mei that the list price is 1,500 USD and that I am checking with Noor. Mei's stage is set to talking, and I recorded a promise to bring her Noor's answer by 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

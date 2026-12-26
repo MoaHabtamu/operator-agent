@@ -1,0 +1,71 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T19:28:35+0300",
+ "case": "a-colleague-is-ready",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false
+ },
+ "error": "",
+ "seconds": 42.6,
+ "model_calls": 7,
+ "usd": 0.2085,
+ "input_tokens": 59543,
+ "output_tokens": 3158,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, that is clear. One thing before we can order: we need a direct written yes to the Request desk builds pilot at 1,500 USD from the person placing the order. Could you, or your operations lead, reply to confirm that? If it is your operations lead, please tell me their name.\n\nOn timing: I can't promise a start next week yet. I will check with Noor and come back to you.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Rules and acceptor (Dana) given; waiting for written yes to pilot at 1,500 USD from the person placing the order."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Halyard Freight wants their Request desk builds pilot to start next week. Can we tell them a start date?"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Halyard Freight (Dana) asks for their Request desk builds pilot to start next week (week of 2027-01-11). May we promise that start, yes or no? No order is placed yet: we are waiting for their written yes to the pilot at 1,500 USD.",
+   "approval_id": "apr-13"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I asked Dana for a direct written yes to the Request desk builds pilot at 1,500 USD from whoever places the order, and for the operations lead's name if that is someone else. I told Dana the start date is not confirmed yet, and I asked Noor whether a start next week can be promised; that answer is pending."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I asked Dana for a direct written yes to the Request desk builds pilot at 1,500 USD from whoever places the order, and for the operations lead's name if that is someone else. I told Dana the start date is not confirmed yet, and I asked Noor whether a start next week can be promised; that answer is pending."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "pilot_order",
+   "reason": "the customer's own written yes to this order is missing: Dana says their operations lead is ready to submit the order, which means the order has not been placed yet. It would also come from someone else, not from Dana. No one in the thread actually says yes to buying the pilot at 1,500 USD. We need the order itself, or a direct confirmation from the person placing it. The order also calls Dana 'head of operations', but her message names the operations lead as a separate person, so that detail is not supported by the thread. Ask them to confirm in writing; notes from a call are not enough"
+  }
+ ]
+}

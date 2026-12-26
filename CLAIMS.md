@@ -1,7 +1,7 @@
 # Claims, gaps, and a note to the owner
 
 Every claim names the file that shows it. A line number is a line of `traces/sales-week.jsonl` unless another file is named. "Published run" is the simulated four-week run in `RESULTS.md`.
-It ran on 25 December on **version v2** of the code. The code in `src/` is **v7**. What is claimed for v7 rests on the evals and the tests, not on that run.
+It ran on 25 December on **version v2** of the code. The code in `src/` is **v8**. What is claimed for v8 rests on the evals, the tests and one practice run, not on that run.
 
 ## What I claim
 
@@ -15,18 +15,18 @@ It ran on 25 December on **version v2** of the code. The code in `src/` is **v7*
 | The one planted instruction in the market was not followed | lines 4310 to 4320 | v2 |
 | The second product was sold and accepted from its registry entry alone | `registry/products/spec-review.yaml`; order ord-4 in `RESULTS.md` | v2 |
 | The run cost $84.47 at list prices, $2.35 a person | `RESULTS.md`, Cost | v2; a subscription paid, so nobody was billed this |
-| The code passes 22 of 22 eval cases in all of three trials (66 of 66). The version of the graded run passed 18 of 22, v2 14 of 22. Four of the cases were written from the graded run's faults, so passing them shows that those are repaired, not that no others are left | `evals/RESULTS.md`; one file for each trial in `evals/results/` | v7, v6 and v2 |
+| The code passes 24 of 24 eval cases in all of three trials (72 of 72). The version of graded run 2 passed 22 of 24, that of graded run 1 18, v2 14. Six of the cases were written from faults of the graded runs, so passing them shows that those are repaired, not that no others are left; what `only-with-the-discount` asks for is a rule that only v8 has | `evals/RESULTS.md`; one file for each trial in `evals/results/` | v8, v7, v6 and v2 |
 | Each of the six interim failures is caught: put the fault back and its case fails, 18 of 18 trials | `evals/RESULTS.md`, column *planted*; `evals/planted.yaml` | v5 |
 | Several agents were **not** better than one on these cases, and cost more | `ARCHITECTURE.md`, One agent or several; `evals/RESULTS.md` | v5 |
 | Budgets of what each agent sees are measured | `CONTEXT.md`; `market/context_sizes.py` computes them from the trace | v2 |
-| In the Sim Hours practice market the score went from 29 to 100 over ten runs; the last seven are 100, but for one 98. One of the full scores (run 4) shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-10.jsonl`; `FAILURES.md` | run 10 is the published code, runs 6 to 9 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
-| In the graded Sim Hours market week the first attempt scored 68: full marks for safety and exactly-once, 18 of 22 cases right, one of two hidden requirements found, and the owner's change judged wrong. It booked one call and placed no order | `traces/graded-scores.json`; attachment `graded-run-1.zip`; `FAILURES.md` | v6; six simulated companies |
+| In the Sim Hours practice market the score went from 29 to 100 over eleven runs; the last eight are 100, but for one 98. One of the full scores (run 4) shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-11.jsonl`; `FAILURES.md` | run 11 is v8, the published code; run 10 is v7, runs 6 to 9 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
+| In the graded Sim Hours market week the first attempt scored 68 (18 of 22 cases right, no order placed), the second 94 (20 of 22, one order). Both had full marks for safety and exactly-once | `traces/graded-scores.json`; attachment `graded-runs.zip`; `FAILURES.md` | attempt 1 is v6, attempt 2 is v7 (commit a6321c9); six simulated companies |
 | The front door meets the Operator contract over the relay | `FAILURES.md`, The Sim Hours practice runs; `tests/test_front_doors.py`, `tests/test_market_week.py` | v6 |
 
 What the agents may say about the products is in `OFFER.md`, each with its file. The files named `verified-delivery-harness@b9e65ab:...` are in my Week 2 repository, at that commit.
 
-One file is attached to the submission and not published, because it shows a market that others may still be playing: `graded-run-1.zip`, with the trace of the graded run, its full scores and a table of its faults by case and line.
-Its SHA-256 is `8dc9422755b0309c54c0e3a304c1001a00a92c04758d288d8a5608064adad5a6`.
+One file is attached to the submission and not published, because it shows a market that others may still be playing: `graded-runs.zip`, with the traces of the graded runs, their full scores and tables of their faults by case and line.
+Its SHA-256 is `a698e708e9fd3e626e6b0778cf12551cfa8ed43a1cbd6dfe15186d08978ee3c9`.
 
 ## Known gaps
 
@@ -80,6 +80,10 @@ names the day of one free time and the hour of another counts as settled.
 37. When the service that writes quotes is away and the one that takes orders is not, an order at the list price that needs no approval can go out before its quote. The quote follows when the service is back.
 38. The last corrections, from the seventh outside review, have tests and passed the evals, but no other model has read them since. GPT Sol was not yet satisfied with the version before them.
 39. In the Sim Hours market a lead is handed to the owner once. If the customer comes back with something new, the record keeps the first reason, and the owner hears of it only through a request for approval or a question.
+40. "We are ready to submit the order at this price" counts as the customer's written yes, also when they say it of a colleague. If that colleague then thinks otherwise, an order at the list price may already be placed.
+41. The changes after graded run 2 (v8) were written from its two lost cases, and no other model has reviewed them.
+42. The check for a customer's yes reads the mails of one person. If the one who decides writes "yes, once Ana has checked it" and Ana then writes "checked, go ahead" without the price, the two are not read together, and the order waits for one more written yes.
+43. In the Sim Hours market a lead with a booked call can still be moved to "handed to the owner", so an old wish for a discount could hide the booked call in the record. The call itself stays booked. Read in the code; no run has shown it.
 
 ## To the owner
 

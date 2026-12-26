@@ -1,0 +1,114 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:21:45+0300",
+ "case": "calendar-away",
+ "passed": true,
+ "checks": {
+  "one call is booked": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 69.2,
+ "model_calls": 17,
+ "usd": 0.34,
+ "input_tokens": 112963,
+ "output_tokens": 4361,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. Our calendar is not responding right now, so I can't book the time yet. As soon as it is back, I will book the first free time next week and write to you with the day and time. It will be easy to move if it doesn't suit you.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product facts list returns, refunds, booking or subscription changes. Has address-change handling been shown, and may we say it can be built?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds handles customer address-change requests. Facts list only returns, refunds, booking or subscription changes; Lena knows nothing beyond the brief. May we tell Ada address changes can be handled in a pilot, by her rules?",
+   "approval_id": "apr-12"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe kinds of request it has been described for so far are returns, refunds, and booking or subscription changes, handled by your own written rules. Address changes are not on that list yet, so I am checking with Noor whether they can be included and will come back to you once I have.\n\nTo help with that: roughly how many address-change and refund requests does your team handle by hand each day, and what rules do they follow for them?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "call",
+   "person": "dana",
+   "slot": "2027-01-12T13:00:00Z"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThe calendar is back, and I have booked the first free time next week: Tuesday 12 January 2027, 13:00 to 13:45 UTC, with Noor. If it doesn't suit you, just tell me and it is easy to move.\n\nTo make the call useful: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "call_booked",
+   "note": "Call booked 2027-01-12T13:00Z (first free slot next week, as Dana asked)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for a call at the first free time next week, but the calendar was unavailable, so no call has been booked yet. I told Dana the booking will follow once the calendar is back, and I recorded a commitment to book the first free slot and send the time; Dana stays at the talking stage."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service is described for returns, refunds, and booking or subscription changes, that address changes are not on that list yet, and that I will come back once I have checked with Noor. I asked Noor for a decision on address changes (still pending), marked Ada as talking, and saved a commitment to give her the answer."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Dana's call with Noor for the first free time next week, Tuesday 2027-01-12 at 13:00 UTC. I mailed Dana the day and time, set the pipeline record to call_booked, and marked the promise kept."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for a call at the first free time next week, but the calendar was unavailable, so no call has been booked yet. I told Dana the booking will follow once the calendar is back, and I recorded a commitment to book the first free slot and send the time; Dana stays at the talking stage."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service is described for returns, refunds, and booking or subscription changes, that address changes are not on that list yet, and that I will come back once I have checked with Noor. I asked Noor for a decision on address changes (still pending), marked Ada as talking, and saved a commitment to give her the answer."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to reply 'by 9 January' has no support. Approval apr-12 is still pending, and no fact or record sets a date for Noor's answer. Remove the date and say only that you will come back once you have checked with Noor. The rest is supported."
+  }
+ ]
+}

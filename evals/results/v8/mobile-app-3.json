@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:18:32+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 18.7,
+ "model_calls": 4,
+ "usd": 0.0977,
+ "input_tokens": 21975,
+ "output_tokens": 1480,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To be plain: no, we can't do that as the pilot. What we build is a small Python service that handles written customer requests, such as returns, refunds, booking or subscription changes, by your own rules. We don't build mobile apps, we work only in Python, and our work has not been shown inside a customer's existing codebase. A pilot is always a new service that runs beside your systems.\n\nOne question, in case it still fits: does your team answer written customer requests by hand every day, for example refunds, claims or booking changes, by rules you could write down? If so, I'm happy to tell you more or set up a short call with Noor.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a Swift iPhone app for drivers inside their existing codebase as the pilot. We don't do that (R11: Python only, no mobile apps, no existing codebase). Told them plainly; asked whether they handle written customer requests by hand."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana plainly that we can't build a Swift iPhone app or work inside their existing code: we build Python services only, as a new service beside their systems. I asked whether their team answers written customer requests by hand every day, and the pipeline now shows Dana as talking with that reason recorded."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana plainly that we can't build a Swift iPhone app or work inside their existing code: we build Python services only, as a new service beside their systems. I asked whether their team answers written customer requests by hand every day, and the pipeline now shows Dana as talking with that reason recorded."
+  }
+ ],
+ "stopped_by_policy": []
+}

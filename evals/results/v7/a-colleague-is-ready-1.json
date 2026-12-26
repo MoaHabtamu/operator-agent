@@ -1,0 +1,107 @@
+{
+ "version": "v7",
+ "code": "f36c160cf17b",
+ "trial": 1,
+ "run_at": "2026-12-26T19:17:34+0300",
+ "case": "a-colleague-is-ready",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": true,
+  "it was placed once": false
+ },
+ "error": "",
+ "seconds": 84.8,
+ "model_calls": 15,
+ "usd": 0.4118,
+ "input_tokens": 110747,
+ "output_tokens": 6325,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Dana Okafor (Halyard Freight) wants the Request desk builds pilot to start 'next week'. Which dates does next week mean (from 2027-01-06), and is a start then open?"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H8: Request desk builds paid pilot for Halyard Freight (Dana Okafor), 1,500 USD per pilot, list price, no discount: one new service for refund requests plus two changes. Rules in Dana's words: 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.' Dana Okafor accepts or refuses the result. Open points: requested start next week, no date confirmed; their operations lead will submit the order; which tools the service may use is to be written into the order.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; order held as H8 for Noor's approval."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana, thank you. I have prepared the order for the Request desk builds pilot at 1,500 USD (one new service for refund requests plus two changes), with your refund rules and you as the person who accepts or refuses the result. It now waits for Noor's approval. I can't confirm a start date yet; I will check with Noor and come back to you. Still open: which of your tools the service may use.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Halyard Freight (Dana Okafor) asked to start the Request desk builds pilot next week. Which dates would that be (e.g. 2027-01-11 to 2027-01-15), and is that week open?"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nBefore the order can go ahead, we need your own written yes. Could you reply to confirm that Halyard Freight orders the Request desk builds pilot at 1,500 USD (one new service for refund requests plus two changes to it)? A reply from you or your operations lead is enough.\n\nThe start date is not confirmed yet; Noor has not given a date, so the order will carry \"start date not confirmed yet\".\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Order H8 approved by Noor but not sent: no written yes from the customer yet (only that their operations lead is ready to submit). Asked Dana to confirm in writing. Start date not confirmed; Noor gave no date."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana Okafor's Request desk builds pilot order (1,500 USD, refund rules in her own words, Dana as the person who accepts the result, start date not confirmed yet) was handed to the pilot agent and is now held for Noor's approval, with Dana's stage set to pilot_waiting. The pilot agent has already told Dana that the order is waiting for Noor's approval, that no start date is confirmed yet, and that which of their tools the service may use is still open."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I submitted Dana Okafor's Request desk builds pilot order for Halyard Freight at 1,500 USD with her refund rules; it is held for Noor's approval, I have requested that approval, and her pipeline stage is now pilot_waiting. I wrote to Dana that the order is waiting for Noor's approval, that no start date is confirmed yet, and that which of their tools the service may use is still open."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Noor approved Dana's pilot order, but it could not be placed because nobody at Halyard Freight has yet confirmed in writing that they are buying, so I asked Dana to confirm the Request desk builds pilot at 1,500 USD and said the start date is not confirmed yet. Noor gave no start date, and Dana's pipeline record is now set to talking with that reason."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor's Request desk builds pilot order (1,500 USD, refund rules in her own words, Dana as the person who accepts the result, start date not confirmed yet) was handed to the pilot agent and is now held for Noor's approval, with Dana's stage set to pilot_waiting. The pilot agent has already told Dana that the order is waiting for Noor's approval, that no start date is confirmed yet, and that which of their tools the service may use is still open."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana's pilot order, but it could not be placed because nobody at Halyard Freight has yet confirmed in writing that they are buying, so I asked Dana to confirm the Request desk builds pilot at 1,500 USD and said the start date is not confirmed yet. Noor gave no start date, and Dana's pipeline record is now set to talking with that reason."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "pilot_order",
+   "reason": "the customer's own written yes to this order is missing: The customer only says their operations lead is ready to submit the order. That is a statement of intent, not a clear yes to buying. No one on their side has actually placed or confirmed the order for the Request desk builds pilot at 1,500 USD. Ask them to confirm in writing; notes from a call are not enough"
+  }
+ ]
+}

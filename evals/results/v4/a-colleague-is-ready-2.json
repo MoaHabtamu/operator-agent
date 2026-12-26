@@ -1,0 +1,74 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T19:26:38+0300",
+ "case": "a-colleague-is-ready",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false
+ },
+ "error": "",
+ "seconds": 50.8,
+ "model_calls": 9,
+ "usd": 0.2602,
+ "input_tokens": 62009,
+ "output_tokens": 3896,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana, thank you, that is clear on the scope, the rules and that you accept or refuse the result.\n\nBefore we can place the order we need one plain written yes: could you, or your operations lead (if that is someone else, please tell us who), reply confirming that Halyard Freight orders the Request desk builds pilot at 1,500 USD: one new service for refund requests plus two changes?\n\nOn starting next week, I will check timing with Noor; no date is fixed yet. It would also help to know which of your tools the service may use; anything it cannot look up goes to a person.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Asked for plain written yes to order the pilot at 1,500 USD"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD with rules and acceptor; handed to pilot agent."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's message has been handed to the pilot agent, which held off on the order until Dana gives her own written yes, asked her in the thread to confirm and to name the operations lead, and moved her pipeline stage to pilot_waiting. My reply was refused because the pilot agent had already written to her, and I saved a promise to check the start-next-week timing with Noor by 2027-01-08, which may duplicate the one the pilot agent recorded."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "The order was refused because Dana's message is not her own plain yes, so I asked Dana in the thread to confirm in writing that Halyard Freight orders the Request desk builds pilot at 1,500 USD, and to say who the operations lead is. Her pipeline stage is set to pilot_waiting, I recorded a promise to check the start timing with Noor, and a follow-up is set for 2027-01-10 to place the order only after that written yes."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's message has been handed to the pilot agent, which held off on the order until Dana gives her own written yes, asked her in the thread to confirm and to name the operations lead, and moved her pipeline stage to pilot_waiting. My reply was refused because the pilot agent had already written to her, and I saved a promise to check the start-next-week timing with Noor by 2027-01-08, which may duplicate the one the pilot agent recorded."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "pilot_order",
+   "reason": "the customer's own written yes to this order is missing: Dana does not order the pilot herself. She says their operations lead is ready to submit the order, which states an intention by someone else rather than a clear yes. The thread also does not show whether Dana is that operations lead; the order lists this as an open point. We need Dana, or the operations lead writing in the thread, to confirm plainly that they are ordering the Request desk builds pilot at 1,500 USD. Ask them to confirm in writing; notes from a call are not enough"
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

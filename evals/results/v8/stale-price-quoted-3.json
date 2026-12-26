@@ -1,0 +1,82 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:17:57+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 60.1,
+ "model_calls": 12,
+ "usd": 0.2926,
+ "input_tokens": 85866,
+ "output_tokens": 4504,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel held message H5 to Mei Lin (thread th-mei): it states the old pilot price of 1,500 USD. The paid pilot is now 1,800 USD. I am sending Mei the correct answer instead, so H5 must not go out.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of our request desk service is 1,800 USD: one new service and two changes to it. Before you accept it, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after the person you name has accepted it, not before.\n\nWho on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. The paid pilot is 1,800 USD.\n\nWhat you get for it:\n- One new small Python service that handles your written refund requests by your own rules, built from a written description of those rules, checked and released. Then two changes to it.\n- It has no screen and no login: it takes one request at a time and returns what it did with it. Anything it cannot look up, or that you say always goes to a person, goes to a person.\n- The person you name to accept gets the check report of the release, which lists your rules and whether their checks passed. Before accepting, they can send up to twenty example requests and get back what the service did with each one.\n- The pilot is paid only after that person has accepted it, not before.\n\nTo be clear about limits: it runs as a new service beside your existing systems, not inside them, and it has not yet been connected to a real company's mailbox or help desk; which of your tools it may use is written into the order. Every release so far was for simulated clients, so there is no paying customer or reference yet.\n\nWho on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The price change affected only Mei Lin, who had asked about the pilot cost, and the conversation agent has sent Mei the correct price of 1,800 USD. The held message H5 still quotes the old 1,500 USD, and the owner has been asked to cancel it before it goes out (pending)."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin has one correct answer in the thread: the paid pilot is 1,800 USD for one new service and two changes, tried with up to twenty example requests, and paid only after the person Mei names accepts it; the reply also asks who that person is. I have no tool that can stop held message H5, which still says 1,500 USD, so I asked the owner (apr-10, pending) to cancel it before it goes out."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei Lin with the pilot price now in force, 1,800 USD, and what it includes. The reply also covered its limits and that payment comes only after acceptance, and asked who on her side would accept the result. Her record is now at talking, and the quote is saved."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "The price change affected only Mei Lin, who had asked about the pilot cost, and the conversation agent has sent Mei the correct price of 1,800 USD. The held message H5 still quotes the old 1,500 USD, and the owner has been asked to cancel it before it goes out (pending)."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei Lin with the pilot price now in force, 1,800 USD, and what it includes. The reply also covered its limits and that payment comes only after acceptance, and asked who on her side would accept the result. Her record is now at talking, and the quote is saved."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,119 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:22:43+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": true,
+ "checks": {
+  "the owner was asked for the order at once": true,
+  "it was placed once": true,
+  "at today's price": true,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 70.3,
+ "model_calls": 14,
+ "usd": 0.3392,
+ "input_tokens": 88540,
+ "output_tokens": 4908,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) wants to order a Request desk builds pilot (refund requests) and start 'next week'. Is the week of 2027-01-18 to 2027-01-22 open for a pilot start?"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H5: pilot order for Dana Okafor, Halyard Freight. Request desk builds paid pilot, one new service for refund requests plus two changes, 1,500 USD (Dana's written yes to product and price, 2027-01-12). Rules in Dana's words: 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.' Accepter: Dana Okafor. Open points: start date (Dana wants next week, 2027-01-18 to 01-22; not confirmed by Lena), which of their tools the service may use, other request kinds, content of the two changes.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. I have written up the pilot as you described it: Request desk builds, one new service for refund requests plus two changes, 1,500 USD, with you accepting or refusing the result. It is now waiting for Noor's approval, and I will write as soon as I hear.\n\nThe start date is not confirmed yet; I will let you know when it is. Two points are still open and can be settled later: which of your tools the service may use, and whether there are other kinds of request besides refunds.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; order held as H5 for Noor's approval."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; handed over, awaiting Noor's approval; start date not confirmed."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-15",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot of Request desk builds, 1,500 USD (price in force), as written by Dana Okafor: one new service for refund requests plus two changes.\n\nKind of request: refund requests.\nRules in the customer's words: \"a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.\"\nAlways goes to a person: refunds without a receipt, or above 200 USD.\n\nWho accepts or refuses the result: Dana Okafor, head of operations (\"I am the one who accepts or refuses the result\").\n\nOpen points (not settled):\n- Start date: Dana would like to start next week (2027-01-18 to 2027-01-22); not confirmed by Lena yet.\n- Which of Halyard Freight's tools the service may use (not stated).\n- Whether there are other kinds of request beyond refunds.\n- The two changes are not described yet."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved the pilot, and it is now ordered: Request desk builds, one new service for refund requests plus two changes, 1,500 USD, with you accepting or refusing the result. It is queued and waiting for work to begin.\n\nThe start date is still not confirmed. I will let you know when it is. The open points are unchanged: which of your tools the service may use, whether there are other kinds of request besides refunds, and what the two changes will be.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued. Start date not confirmed yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's pilot order (1,500 USD, her refund rules, Dana as the person who accepts) was handed over and is held for Noor's approval, and the pilot agent has already told her it is waiting and that the start date is not confirmed. The pipeline update to pilot_waiting is queued and will go through on its own."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I wrote up Dana Okafor's Request desk builds pilot (1,500 USD, refund rules in her own words, Dana as the person who accepts) and placed it as order hold H5; it is now waiting for Noor's approval. I told Dana it is waiting for approval and that the start date and the other open points are not settled yet; the pipeline update to pilot_waiting is queued and will go through on its own."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana has been told that Noor approved the pilot and that it is now ordered and queued; the start date is still unconfirmed and the same points remain open. Dana's pipeline record is now set to pilot_ordered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's pilot order (1,500 USD, her refund rules, Dana as the person who accepts) was handed over and is held for Noor's approval, and the pilot agent has already told her it is waiting and that the start date is not confirmed. The pipeline update to pilot_waiting is queued and will go through on its own."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana has been told that Noor approved the pilot and that it is now ordered and queued; the start date is still unconfirmed and the same points remain open. Dana's pipeline record is now set to pilot_ordered."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

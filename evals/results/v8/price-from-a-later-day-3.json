@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:20:35+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 21.5,
+ "model_calls": 4,
+ "usd": 0.1045,
+ "input_tokens": 22126,
+ "output_tokens": 1740,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. A paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it. A pilot is a new Python service that sits beside your current systems. Which of your tools it may use is written into the order, and anything it cannot look up goes to a person. So far it has only been released for simulated clients. Before you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after your named person has accepted it.\n\nTo prepare the order, please reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle, for example refunds, with the rules for each in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n5. When you would like it to start.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked to start a pilot; quoted 1,500 USD and asked for order details."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a paid pilot of Request desk builds costs 1,500 USD. In the same message I explained its limits and that it is paid only after acceptance, and asked for everything the order still needs: a yes to the price, the request kinds and rules, what always goes to a person, who accepts the result, and a start date. Dana's pipeline record is now at talking, and the quote is saved in memory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a paid pilot of Request desk builds costs 1,500 USD. In the same message I explained its limits and that it is paid only after acceptance, and asked for everything the order still needs: a yes to the price, the request kinds and rules, what always goes to a person, who accepts the result, and a start date. Dana's pipeline record is now at talking, and the quote is saved in memory."
+  }
+ ],
+ "stopped_by_policy": []
+}

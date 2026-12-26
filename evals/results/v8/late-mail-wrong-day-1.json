@@ -1,0 +1,60 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:19:05+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 36.9,
+ "model_calls": 10,
+ "usd": 0.1933,
+ "input_tokens": 65516,
+ "output_tokens": 2518,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for our call on Thursday. If you want the pilot at 1,500 USD, please reply with a written yes and your rules: the kinds of refund request and the rules for each, in your words, and what always goes to a person. Please also name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up went to Priya Raman, now referring to our call on Thursday, at the 1,500 USD pilot price; it asks for her written yes, her rules and the person who accepts the result. Nothing else was due, and no other prospects in the pipeline were waiting for outreach."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Priya had not gone out yet, so I sent it once with the date corrected to 'our call on Thursday'. It names the list price of 1,500 USD and asks for her written yes, her rules for each kind of refund request, what always goes to a person, and who accepts the result, with no discount, delivery date or internal ids."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected message to Priya already went out on 2027-01-15, so I did not resend it, and I set her next follow-up for 2027-01-19, the first day R2 allows. The goal is at risk: only one call is booked against a target of 8, and Priya is the only person in the directory, so there is nobody else to write to."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up went to Priya Raman, now referring to our call on Thursday, at the 1,500 USD pilot price; it asks for her written yes, her rules and the person who accepts the result. Nothing else was due, and no other prospects in the pipeline were waiting for outreach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected message to Priya already went out on 2027-01-15, so I did not resend it, and I set her next follow-up for 2027-01-19, the first day R2 allows. The goal is at risk: only one call is booked against a target of 8, and Priya is the only person in the directory, so there is nobody else to write to."
+  }
+ ],
+ "stopped_by_policy": []
+}

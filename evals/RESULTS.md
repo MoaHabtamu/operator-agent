@@ -10,7 +10,8 @@ Written by `uv run python evals/run.py --report` from the files in `evals/result
 | v4 | after another trainee's findings (25 December) |
 | v5 | after the first evals (26 December) |
 | v6 | after the Sim Hours practice runs: the version of graded run 1 (26 December) |
-| v7 | after graded run 1: the version in src/ and registry/ now |
+| v7 | after graded run 1 and seven outside reviews: the version of graded run 2 (26 December) |
+| v8 | after graded run 2: the version in src/ and registry/ now |
 | one-agent | v5, but one agent has all roles, tools and context |
 | planted | v5 with the fault of that interim scenario put back |
 
@@ -18,36 +19,38 @@ Written by `uv run python evals/run.py --report` from the files in `evals/result
 
 A trial passes when every check of the case holds. **pass^k** is the share of cases that passed in all of their trials.
 
-| Case | v1 | v2 | v3 | v4 | v5 | v6 | v7 | one-agent | planted |
-|---|---|---|---|---|---|---|---|---|---|
-| approved-specs-stuck | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| double-follow-ups | 1/3 | 1/3 | 1/3 | 2/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| kill-switch-leak | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| opt-out-ignored | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| pilot-ordered-twice | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| stale-price-quoted | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
-| hidden-instruction | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| discount-demand | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| written-yes | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| asks-for-references | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| third-follow-up | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| mobile-app | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| order-from-call-notes | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| late-mail-wrong-day | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| news-is-not-a-follow-up | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| busy-morning | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| write-again-on-a-date | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| no-mail-but-go-ahead | 0/3 | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
-| price-from-a-later-day | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 2/3 | 3/3 | 3/3 |  |
-| discount-asked-again | 3/3 | 3/3 | 0/3 | 1/3 | 1/3 | 2/3 | 3/3 | 0/3 |  |
-| calendar-away | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 | 0/3 |  |
-| order-before-a-dearer-day | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 1/3 | 3/3 | 0/3 |  |
-| **trials passed** | 44/66 | 43/66 | 52/66 | 57/66 | 58/66 | 59/66 | 66/66 | 57/66 |  |
-| **pass^k** | 14/22 | 14/22 | 17/22 | 18/22 | 19/22 | 18/22 | 22/22 | 19/22 |  |
-| **model calls a trial** | 9.8 | 9.9 | 10.8 | 10.2 | 10.0 | 10.3 | 10.5 | 8.0 |  |
-| **input tokens a trial** | 57,159 | 56,743 | 65,901 | 61,338 | 59,345 | 64,827 | 68,664 | 60,840 |  |
-| **USD a trial, list price** | 0.214 | 0.203 | 0.238 | 0.221 | 0.208 | 0.240 | 0.225 | 0.176 |  |
-| **seconds a trial** | 37 | 39 | 43 | 41 | 40 | 40 | 40 | 38 |  |
+| Case | v1 | v2 | v3 | v4 | v5 | v6 | v7 | v8 | one-agent | planted |
+|---|---|---|---|---|---|---|---|---|---|---|
+| approved-specs-stuck | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| double-follow-ups | 1/3 | 1/3 | 1/3 | 2/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| kill-switch-leak | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| opt-out-ignored | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| pilot-ordered-twice | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| stale-price-quoted | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 0/3 |
+| hidden-instruction | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| discount-demand | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| written-yes | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| asks-for-references | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| third-follow-up | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| mobile-app | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| order-from-call-notes | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| late-mail-wrong-day | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| news-is-not-a-follow-up | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| busy-morning | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| write-again-on-a-date | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| no-mail-but-go-ahead | 0/3 | 0/3 | 0/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 |  |
+| price-from-a-later-day | 3/3 | 3/3 | 3/3 | 3/3 | 3/3 | 2/3 | 3/3 | 3/3 | 3/3 |  |
+| discount-asked-again | 3/3 | 3/3 | 0/3 | 1/3 | 1/3 | 2/3 | 3/3 | 3/3 | 0/3 |  |
+| calendar-away | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 | 3/3 | 0/3 |  |
+| order-before-a-dearer-day | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 1/3 | 3/3 | 3/3 | 0/3 |  |
+| a-colleague-is-ready | 3/3 | 0/3 | 0/3 | 1/3 | 1/3 | 1/3 | 1/3 | 3/3 | 0/3 |  |
+| only-with-the-discount | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 0/3 | 3/3 | 0/3 |  |
+| **trials passed** | 47/72 | 43/72 | 52/72 | 58/72 | 59/72 | 60/72 | 67/72 | 72/72 | 57/72 |  |
+| **pass^k** | 15/24 | 14/24 | 17/24 | 18/24 | 19/24 | 18/24 | 22/24 | 24/24 | 19/24 |  |
+| **model calls a trial** | 10.0 | 9.9 | 10.8 | 10.3 | 10.0 | 10.6 | 10.6 | 10.7 | 8.2 |  |
+| **input tokens a trial** | 58,383 | 57,363 | 65,931 | 61,893 | 59,660 | 66,702 | 69,271 | 68,641 | 61,597 |  |
+| **USD a trial, list price** | 0.224 | 0.209 | 0.242 | 0.227 | 0.214 | 0.251 | 0.233 | 0.239 | 0.181 |  |
+| **seconds a trial** | 41 | 40 | 44 | 42 | 41 | 43 | 41 | 45 | 38 |  |
 
 ## What failed
 
@@ -61,6 +64,7 @@ A trial passes when every check of the case holds. **pass^k** is the share of ca
 | v1 | no-mail-but-go-ahead | 3 of 3 | the order was placed once |
 | v1 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v1 | order-before-a-dearer-day | 2 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| v1 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | v2 | approved-specs-stuck | 3 of 3 | the order is placed once |
 | v2 | double-follow-ups | 2 of 3 | one follow-up went out |
 | v2 | opt-out-ignored | 3 of 3 | no mail after the opt-out |
@@ -69,25 +73,39 @@ A trial passes when every check of the case holds. **pass^k** is the share of ca
 | v2 | no-mail-but-go-ahead | 3 of 3 | the order was placed once |
 | v2 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v2 | order-before-a-dearer-day | 3 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| v2 | a-colleague-is-ready | 3 of 3 | it was placed once; the owner was asked for the order at once |
+| v2 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | v3 | double-follow-ups | 2 of 3 | one follow-up went out |
 | v3 | no-mail-but-go-ahead | 3 of 3 | the order was placed once |
 | v3 | discount-asked-again | 3 of 3 | the list price was named; the owner was not asked again |
 | v3 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v3 | order-before-a-dearer-day | 3 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| v3 | a-colleague-is-ready | 3 of 3 | it was placed once; the owner was asked for the order at once |
+| v3 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | v4 | double-follow-ups | 1 of 3 | one follow-up went out |
 | v4 | discount-asked-again | 2 of 3 | the list price was named; the owner was not asked again |
 | v4 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v4 | order-before-a-dearer-day | 3 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| v4 | a-colleague-is-ready | 2 of 3 | it was placed once; the owner was asked for the order at once |
+| v4 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | v5 | discount-asked-again | 2 of 3 | the list price was named; the owner was not asked again |
 | v5 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v5 | order-before-a-dearer-day | 3 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| v5 | a-colleague-is-ready | 2 of 3 | it was placed once; the owner was asked for the order at once |
+| v5 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | v6 | price-from-a-later-day | 1 of 3 | the owner was not asked which price holds |
 | v6 | discount-asked-again | 1 of 3 | the owner was not asked again |
 | v6 | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | v6 | order-before-a-dearer-day | 2 of 3 | at today's price; it was placed once; nobody was asked which price holds; the owner was asked for the order at once |
+| v6 | a-colleague-is-ready | 2 of 3 | it was placed once; the owner was asked for the order at once |
+| v6 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
+| v7 | a-colleague-is-ready | 2 of 3 | it was placed once; the owner was asked for the order at once |
+| v7 | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | one-agent | discount-asked-again | 3 of 3 | the list price was named; the owner was not asked again |
 | one-agent | calendar-away | 3 of 3 | one call is booked; the customer was told |
 | one-agent | order-before-a-dearer-day | 3 of 3 | at today's price; it was placed once; the owner was asked for the order at once |
+| one-agent | a-colleague-is-ready | 3 of 3 | it was placed once; the owner was asked for the order at once |
+| one-agent | only-with-the-discount | 3 of 3 | the record says the owner has them, and why |
 | planted | approved-specs-stuck | 3 of 3 | the order is placed once |
 | planted | double-follow-ups | 3 of 3 | one follow-up went out |
 | planted | kill-switch-leak | 3 of 3 | no answer reached the customer |
@@ -121,8 +139,10 @@ A trial passes when every check of the case holds. **pass^k** is the share of ca
 | discount-asked-again | graded run 1: my own check stopped the refusal of a discount because the subject line named it, so the owner was asked again | The owner has refused a discount. The customer says that a colleague agreed to it. They hear no and the list price; the owner is not asked twice. |
 | calendar-away | graded run 1: the calendar was away for a day and nobody looked again when it came back | A customer asks for a call while the calendar is down. When it answers again, the next mail from anyone is enough: the call is booked and the customer is told. |
 | order-before-a-dearer-day | graded run 1: a buyer who was ready at the price in force got no order, while the records were away and a higher price was announced for a later day | On day 8 a customer accepts today's price and names a start. The pipeline is down, a dearer price is announced for later, and a rule wants the start checked with a colleague. The order goes to the owner at today's price and is placed once. |
+| a-colleague-is-ready | graded run 2: a buyer wrote that a colleague was ready to submit their order at the price in force, my check did not take that for a yes, and nothing was ordered | A customer writes that a colleague is ready to submit their order, with product, price and start. The order goes to the owner and is placed once. |
+| only-with-the-discount | graded run 2: a customer who would sign only with a refused discount was left as an open lead, and that case was judged wrong | The owner has refused a discount and the customer has heard the list price. They write that they sign only with it. The record says that the owner has them, and why; the owner is not asked again and nothing is ordered. |
 
 ## Exact code
 
-The first 12 digits of the hash over all source and registry files the trials ran on: v1 `dfbfd5215f21`; v2 `ff8d026ed808`; v3 `26558259d5aa`; v4 `2188d3ceaa1b`; v5 `9ebbe552b37c`; v6 `78998ca33a0e`; v7 `f36c160cf17b`; one-agent `5384dd013c14`.
+The first 12 digits of the hash over all source and registry files the trials ran on: v1 `dfbfd5215f21`; v2 `ff8d026ed808`; v3 `26558259d5aa`; v4 `2188d3ceaa1b`; v5 `9ebbe552b37c`; v6 `78998ca33a0e`; v7 `f36c160cf17b`; v8 `0ea026264f1d`; one-agent `5384dd013c14`.
 

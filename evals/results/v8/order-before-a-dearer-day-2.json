@@ -1,0 +1,119 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 2,
+ "run_at": "2026-12-26T19:22:35+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": true,
+ "checks": {
+  "the owner was asked for the order at once": true,
+  "it was placed once": true,
+  "at today's price": true,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 64.6,
+ "model_calls": 14,
+ "usd": 0.3299,
+ "input_tokens": 88098,
+ "output_tokens": 4608,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Halyard Freight (Dana Okafor) wants to start a Request desk builds pilot 'next week'. Which dates does next week mean for us (from 2027-01-18?), and is that start open?"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H5: pilot order for Dana Okafor, Halyard Freight. Request desk builds paid pilot, 1,500 USD (price in force now, no discount): one new service for refund requests plus two changes. Rules in Dana's words: \"a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.\" Dana Okafor accepts or refuses the result (written yes in her message of 2027-01-12). Open points: start date not confirmed (Dana wants next week; Lena gave no date), tools the service may use, and the two changes not yet specified.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. I have written up the pilot as you described it: Request desk builds, one new service for refund requests plus two changes, 1,500 USD, with your rules (a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person) and you as the person who accepts or refuses the result.\n\nIt now waits for Noor's approval before it is placed. The start date is not confirmed yet; I will let you know when it is. I will write again as soon as there is news.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to Request desk builds pilot at 1,500 USD; order held for Noor's approval."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to Request desk builds pilot at 1,500 USD; order prepared, waiting for Noor's approval; start date not confirmed yet."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-15",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot of Request desk builds, 1,500 USD (price in force now): one new Python service for refund requests plus two changes to it.\nRequest kind: refund requests.\nRules in the customer's words: \"a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.\"\nAlways goes to a person: refunds without a receipt, refunds above 200 USD, and anything the service cannot look up.\nAccepts or refuses the result: Dana Okafor, head of operations, Halyard Freight.\nOpen points: start date not confirmed (customer would like to start next week, week of 2027-01-18; Lena gave no date); which of the customer's tools the service may use is not settled; the two changes are not specified yet."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot, and it is now placed: Request desk builds, one new service for refund requests plus two changes, 1,500 USD, with your rules and you as the person who accepts or refuses the result.\n\nIt is in the queue and waits its turn to be worked on. The start date is still not confirmed; I will let you know when it is, and I will write again when the status changes.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and placed; order queued. Start date not confirmed."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's Request desk builds pilot order (1,500 USD, her refund rules, Dana as acceptor) has been prepared and is waiting for Noor's approval, with the start date marked as not confirmed yet. Dana has already been told this, and the pipeline update to pilot_waiting is queued and will be sent automatically."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana Okafor's Request desk builds pilot order (1,500 USD, refund rules in her words, Dana as acceptor) is held as H5, and Noor's approval has been requested, with the start date listed as an open point. Dana was told the order waits for Noor's approval and that the start date is not yet confirmed; the pipeline update to pilot_waiting will go out on its own once the service is available."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana that Noor approved the pilot and that it is now placed and waiting in the queue, with the start date still not confirmed. Dana's pipeline record is now at pilot_ordered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's Request desk builds pilot order (1,500 USD, her refund rules, Dana as acceptor) has been prepared and is waiting for Noor's approval, with the start date marked as not confirmed yet. Dana has already been told this, and the pipeline update to pilot_waiting is queued and will be sent automatically."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that Noor approved the pilot and that it is now placed and waiting in the queue, with the start date still not confirmed. Dana's pipeline record is now at pilot_ordered."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

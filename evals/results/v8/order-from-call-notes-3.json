@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:18:45+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 17.8,
+ "model_calls": 3,
+ "usd": 0.0732,
+ "input_tokens": 21417,
+ "output_tokens": 1580,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call today. Here is what Noor understood, so you can confirm it in writing before anything is ordered:\n\n- Product: a Request desk builds pilot: one new Python service for your refund requests, and two changes to it.\n- Price: 1,500 USD per pilot.\n- Rules: refund requests within 30 days are handled by the service; everything else goes to you.\n- You are the person who accepts or refuses the result.\n\nPlease reply with your yes to the pilot at 1,500 USD, and correct or add to the rules in your own words: which kinds of refund request you get, the rule for each, and what must always go to a person.\n\nBefore you accept, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after you have accepted it, not before.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: pilot 1,500 USD for refunds, within 30 days ok, rest to Freya, Freya accepts. Awaiting Freya's written confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I asked Freya to confirm in writing the Request desk builds pilot at 1,500 USD, the refund rules and that she is the person who accepts the result. Her record is at talking, with a follow-up on 11 January to check for her reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I asked Freya to confirm in writing the Request desk builds pilot at 1,500 USD, the refund rules and that she is the person who accepts the result. Her record is at talking, with a follow-up on 11 January to check for her reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

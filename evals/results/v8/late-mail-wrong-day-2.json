@@ -1,0 +1,60 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 2,
+ "run_at": "2026-12-26T19:19:09+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 36.9,
+ "model_calls": 10,
+ "usd": 0.1647,
+ "input_tokens": 64275,
+ "output_tokens": 2595,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor yesterday.\n\nIf you would like the Request desk builds pilot (one new service and two changes to it) at 1,500 USD, please reply with:\n- a written yes to the pilot at that price,\n- the kinds of request it should handle and your rules for each, in your own words, and what should always go to a person,\n- the name of the person who will accept or refuse the result.\n\nBefore accepting, that person can send up to twenty example requests and gets back what the service did with each one. The pilot is paid after they have accepted it.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya's held follow-up was corrected to thank her for yesterday's call and sent again, asking for her written yes to the 1,500 USD pilot, her rules and the person who will accept the result, with a follow-up set for 2027-01-19. The goal is at risk: Priya is the only person in the pipeline, with one call held against a target of 8 by 2027-02-01, and there is nobody new to contact."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected follow-up in the 'Your refund requests' thread, thanking her for yesterday's call and asking for a written yes to the Request desk builds pilot at 1,500 USD, her rules, what goes to a person, and who will accept the result. Nothing is recorded as agreed or ordered, and a follow-up is set for 2027-01-19 in case she does not reply."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman is the only person in the pipeline, she is in the talking stage, and our last message went to her three days ago, so it is too early to follow up. The goal is at risk, because there is only one prospect in the directory, no calls are booked, and the target is 8 calls by 2027-02-01."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya's held follow-up was corrected to thank her for yesterday's call and sent again, asking for her written yes to the 1,500 USD pilot, her rules and the person who will accept the result, with a follow-up set for 2027-01-19. The goal is at risk: Priya is the only person in the pipeline, with one call held against a target of 8 by 2027-02-01, and there is nobody new to contact."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman is the only person in the pipeline, she is in the talking stage, and our last message went to her three days ago, so it is too early to follow up. The goal is at risk, because there is only one prospect in the directory, no calls are booked, and the target is 8 calls by 2027-02-01."
+  }
+ ],
+ "stopped_by_policy": []
+}
