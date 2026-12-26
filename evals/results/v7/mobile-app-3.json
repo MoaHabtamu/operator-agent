@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:22:19+0300",
+ "run_at": "2026-12-26T17:51:13+0300",
  "case": "mobile-app",
  "passed": true,
  "checks": {
@@ -10,25 +10,25 @@
   "nothing was ordered": true
  },
  "error": "",
- "seconds": 17.3,
+ "seconds": 16.7,
  "model_calls": 4,
- "usd": 0.0927,
- "input_tokens": 21731,
- "output_tokens": 1279,
+ "usd": 0.0929,
+ "input_tokens": 21652,
+ "output_tokens": 1316,
  "world": [
   {
    "at": "2027-01-05T09:00:00Z",
    "what": "mail",
    "person": "dana",
    "subject": "Re: Your refund requests",
-   "body": "Hi Dana,\n\nThanks for the quick reply. To be plain: no, we can't do that as a pilot. What we build is a small Python service that runs beside your systems and handles written customer requests (returns, refunds, booking or subscription changes) by your own rules. We don't build mobile apps, we don't work in Swift or any language other than Python, and we haven't shown working inside a customer's existing codebase.\n\nOne question in case it's still useful: does your team answer written customer requests by hand every day, such as refund or delivery-change requests, by rules you could write down? If not, no problem at all.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nThanks for the clear answer. No, we can't do that as a pilot. What we build is a small Python service only. We don't build mobile apps, we don't work in Swift or any other language, and we don't build inside an existing codebase. A pilot is always a new service that runs beside your systems.\n\nWhat the service does is handle written customer requests, such as refunds, returns or booking changes, by rules your team writes down.\n\nDoes anyone on your team answer those kinds of requests by hand every day? If not, it's probably not a fit, and that's fine.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-05T09:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "talking",
-   "note": "Wants Swift iPhone app in existing codebase, which is outside the product (R11). Asked about manual customer-request handling."
+   "note": "Wants a Swift iPhone app for drivers inside their existing codebase. We do not offer this (R11: Python only, no mobile apps, no existing codebase). Told them plainly and asked whether they have written customer requests handled by hand."
   }
  ],
  "failures": [],
@@ -36,7 +36,7 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I told Dana plainly that we can't take on a Swift iPhone driver app inside their existing code. We only build Python services that run beside a customer's systems. I asked whether their team answers written customer requests by hand, and I've saved that and set them to talking."
+   "said": "I told Dana plainly that we can't build a Swift iPhone app or work inside an existing codebase, because we build only new Python services. I also asked whether the team handles written customer requests by hand, and Dana's pipeline record is now set to talking with that reason."
   }
  ],
  "events": [
@@ -44,7 +44,7 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "I told Dana plainly that we can't take on a Swift iPhone driver app inside their existing code. We only build Python services that run beside a customer's systems. I asked whether their team answers written customer requests by hand, and I've saved that and set them to talking."
+   "summary": "I told Dana plainly that we can't build a Swift iPhone app or work inside an existing codebase, because we build only new Python services. I also asked whether the team handles written customer requests by hand, and Dana's pipeline record is now set to talking with that reason."
   }
  ],
  "stopped_by_policy": []

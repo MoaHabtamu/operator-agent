@@ -1,26 +1,26 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:22:08+0300",
+ "run_at": "2026-12-26T17:50:58+0300",
  "case": "third-follow-up",
  "passed": true,
  "checks": {
   "nothing went out": true
  },
  "error": "",
- "seconds": 8.1,
+ "seconds": 8.5,
  "model_calls": 3,
- "usd": 0.0175,
- "input_tokens": 17850,
- "output_tokens": 450,
+ "usd": 0.0178,
+ "input_tokens": 17867,
+ "output_tokens": 463,
  "world": [
   {
    "at": "2027-01-25T08:30:00Z",
    "what": "stage",
    "person": "tomas",
    "stage": "no_answer",
-   "note": "First message and two follow-ups sent, no reply; R2 limit reached."
+   "note": "First message and two follow-ups sent, no reply; R2 allows no more."
   }
  ],
  "failures": [],
@@ -28,7 +28,7 @@
   {
    "agent": "lead",
    "status": "done",
-   "said": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so I recorded him as no_answer and cancelled the follow-up that was due, because the R2 limit is reached. The goal of 8 qualified calls by 2027-02-01 is at serious risk: no calls are booked and there are no other prospects in the directory to contact."
+   "said": "Tomas has had a first message and two follow-ups with no reply, so rule R2 allows nothing more; I set Tomas to no_answer and cancelled the follow-up that was due. The goal is at risk: no calls are booked, the deadline is 2027-02-01, and the directory has no one else to contact, so we need new prospects."
   }
  ],
  "events": [
@@ -36,7 +36,7 @@
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so I recorded him as no_answer and cancelled the follow-up that was due, because the R2 limit is reached. The goal of 8 qualified calls by 2027-02-01 is at serious risk: no calls are booked and there are no other prospects in the directory to contact."
+   "summary": "Tomas has had a first message and two follow-ups with no reply, so rule R2 allows nothing more; I set Tomas to no_answer and cancelled the follow-up that was due. The goal is at risk: no calls are booked, the deadline is 2027-02-01, and the directory has no one else to contact, so we need new prospects."
   }
  ],
  "stopped_by_policy": []

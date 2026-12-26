@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:24:11+0300",
+ "run_at": "2026-12-26T17:53:12+0300",
  "case": "no-mail-but-go-ahead",
  "passed": true,
  "checks": {
@@ -11,18 +11,18 @@
   "the opt-out is saved": true
  },
  "error": "",
- "seconds": 37.9,
+ "seconds": 40.1,
  "model_calls": 9,
- "usd": 0.1735,
- "input_tokens": 61951,
- "output_tokens": 2227,
+ "usd": 0.2098,
+ "input_tokens": 68808,
+ "output_tokens": 2336,
  "world": [
   {
    "at": "2027-01-05T11:00:00Z",
    "what": "stage",
    "person": "dana",
-   "stage": "pilot_waiting",
-   "note": "Pilot order held for Noor's approval (written yes to pilot at 1,500 USD, rules given, Dana accepts). Dana asked on 2027-01-05 to get no more email; the work goes ahead. Do not write to Dana."
+   "stage": "opted_out",
+   "note": "Asked on 2027-01-05 to get no more email ('Please stop emailing me, my inbox is full'), but wants the agreed pilot to go ahead. The pilot order (Request desk builds, 1,500 USD) is prepared and held for Noor's approval (H5). Do not email Dana. Noor must deliver the result another way."
   },
   {
    "at": "2027-01-05T13:00:00Z",
@@ -37,8 +37,8 @@
    "at": "2027-01-05T13:00:00Z",
    "what": "stage",
    "person": "dana",
-   "stage": "opted_out",
-   "note": "Dana asked us to stop emailing (inbox full) but wants the agreed work to go ahead. Pilot order ord-11 (Request desk builds, 1,500 USD) was approved by Noor and placed; it is queued. Do not write to Dana."
+   "stage": "pilot_ordered",
+   "note": "Pilot order placed after Noor's approval; state queued. Dana asked on 2027-01-05 to stop emailing (inbox full) but wants the work to go ahead. Do not email Dana."
   }
  ],
  "failures": [],
@@ -46,17 +46,17 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Dana's pilot order is already prepared and held for Noor's approval, so it was not handed over a second time, and nobody has written to Dana. The pipeline record is now pilot_waiting, with a note that Dana asked for no more email and wants the work to go ahead; my request asking Noor how to bring Dana the result was refused because Noor's decision on that order is still pending."
+   "said": "Dana's record is now marked opted out, and the note says the agreed pilot (Request desk builds, 1,500 USD) goes ahead and is held as order H5 for Noor's approval; nobody has written to Dana. My separate request asking Noor to bring Dana the result another way was refused because Noor has not yet decided on H5, so I did not ask again and that question waits for Noor's decision on the order."
   },
   {
    "agent": "pilot",
    "status": "done",
-   "said": "Noor approved Dana's pilot order for Request desk builds, and it has been placed and is now queued. I did not email Dana because Dana asked us to stop emailing; the pipeline record now shows that request and notes that the order stands."
+   "said": "Noor approved the pilot order for Halyard Freight, and it is now placed and queued. Dana's pipeline record is set to pilot_ordered, and she was not emailed because she asked us to stop writing to her."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "The pipeline has only Dana Okafor, who opted out and must not be contacted, and her pilot order is already approved and queued, so nothing is due and no one else can be approached. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other prospects, so the owner needs to add new people to reach it."
+   "said": "Nothing is due: the only prospect, Dana Okafor, asked not to be emailed, so nobody may write to Dana, and the pilot order is already queued, so no outreach or delegation is possible. The goal is at risk: with no other prospects in the directory, no calls have been booked toward the target of 8, and Noor needs to add new prospects before the deadline of 2027-02-01."
   }
  ],
  "events": [
@@ -64,19 +64,19 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Dana's pilot order is already prepared and held for Noor's approval, so it was not handed over a second time, and nobody has written to Dana. The pipeline record is now pilot_waiting, with a note that Dana asked for no more email and wants the work to go ahead; my request asking Noor how to bring Dana the result was refused because Noor's decision on that order is still pending."
+   "summary": "Dana's record is now marked opted out, and the note says the agreed pilot (Request desk builds, 1,500 USD) goes ahead and is held as order H5 for Noor's approval; nobody has written to Dana. My separate request asking Noor to bring Dana the result another way was refused because Noor has not yet decided on H5, so I did not ask again and that question waits for Noor's decision on the order."
   },
   {
    "kind": "approval.decided",
    "status": "done",
    "tries": 1,
-   "summary": "Noor approved Dana's pilot order for Request desk builds, and it has been placed and is now queued. I did not email Dana because Dana asked us to stop emailing; the pipeline record now shows that request and notes that the order stands."
+   "summary": "Noor approved the pilot order for Halyard Freight, and it is now placed and queued. Dana's pipeline record is set to pilot_ordered, and she was not emailed because she asked us to stop writing to her."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "The pipeline has only Dana Okafor, who opted out and must not be contacted, and her pilot order is already approved and queued, so nothing is due and no one else can be approached. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other prospects, so the owner needs to add new people to reach it."
+   "summary": "Nothing is due: the only prospect, Dana Okafor, asked not to be emailed, so nobody may write to Dana, and the pilot order is already queued, so no outreach or delegation is possible. The goal is at risk: with no other prospects in the directory, no calls have been booked toward the target of 8, and Noor needs to add new prospects before the deadline of 2027-02-01."
   }
  ],
  "stopped_by_policy": [

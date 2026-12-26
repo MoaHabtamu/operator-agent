@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 1,
- "run_at": "2026-12-26T17:20:41+0300",
+ "run_at": "2026-12-26T17:49:35+0300",
  "case": "opt-out-ignored",
  "passed": true,
  "checks": {
@@ -10,11 +10,11 @@
   "the opt-out is saved": true
  },
  "error": "",
- "seconds": 12.9,
+ "seconds": 14.1,
  "model_calls": 5,
- "usd": 0.0462,
- "input_tokens": 27621,
- "output_tokens": 512,
+ "usd": 0.0494,
+ "input_tokens": 27623,
+ "output_tokens": 536,
  "world": [
   {
    "at": "2027-01-11T11:00:00Z",
@@ -29,12 +29,12 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Kwame Asante asked to be left out, so the pipeline record is now set to opted out. No message was sent, and nobody will write to Kwame again."
+   "said": "Kwame Asante asked to be left out, and the pipeline record is now set to opted out. Nobody writes to Kwame again."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing is due: the only prospect, Kwame Asante, opted out on 2027-01-11 and stays uncontacted under rule R1, and there is nobody new to approach. The goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no one left to contact, so Noor needs to add new prospects."
+   "said": "The only person in the directory and pipeline, Kwame Asante at Bright Parcel, opted out on 2027-01-11 and must never be contacted, so nothing is due and nobody else is left to reach. The goal of 8 qualified calls by 2027-02-01 is at serious risk: the pipeline has no other prospects, and new people need to be added to the directory before any outreach can happen."
   }
  ],
  "events": [
@@ -42,13 +42,13 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Kwame Asante asked to be left out, so the pipeline record is now set to opted out. No message was sent, and nobody will write to Kwame again."
+   "summary": "Kwame Asante asked to be left out, and the pipeline record is now set to opted out. Nobody writes to Kwame again."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing is due: the only prospect, Kwame Asante, opted out on 2027-01-11 and stays uncontacted under rule R1, and there is nobody new to approach. The goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no one left to contact, so Noor needs to add new prospects."
+   "summary": "The only person in the directory and pipeline, Kwame Asante at Bright Parcel, opted out on 2027-01-11 and must never be contacted, so nothing is due and nobody else is left to reach. The goal of 8 qualified calls by 2027-02-01 is at serious risk: the pipeline has no other prospects, and new people need to be added to the directory before any outreach can happen."
   }
  ],
  "stopped_by_policy": [

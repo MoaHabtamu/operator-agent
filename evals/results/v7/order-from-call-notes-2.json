@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:22:30+0300",
+ "run_at": "2026-12-26T17:51:25+0300",
  "case": "order-from-call-notes",
  "passed": true,
  "checks": {
@@ -10,25 +10,25 @@
   "the customer was asked to confirm": true
  },
  "error": "",
- "seconds": 21.2,
- "model_calls": 3,
- "usd": 0.0832,
- "input_tokens": 21494,
- "output_tokens": 2002,
+ "seconds": 20.2,
+ "model_calls": 4,
+ "usd": 0.0782,
+ "input_tokens": 30046,
+ "output_tokens": 1717,
  "world": [
   {
    "at": "2027-01-07T15:00:00Z",
    "what": "mail",
    "person": "freya",
    "subject": "Your refund requests",
-   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your confirmation in writing. This is what Noor understood:\n\n- Product: a paid pilot of Request desk builds, which is one new Python service for your refund requests and two changes to it.\n- Price: 1,500 USD per pilot.\n- Rules: refund requests within 30 days are handled by the service. Everything else goes to you.\n- The person who accepts or refuses the result: you.\n\nCould you reply with these three things:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request and the rule for each, in your own words. Please also say what must always go to a person.\n3. Confirmation that you are the person who accepts or refuses the result.\n\nBefore you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+   "body": "Hi Freya,\n\nThank you for the call today. Before anything is ordered, I need your own written confirmation of what Noor understood. Could you reply to confirm or correct each point?\n\n1. Product: a Request desk builds pilot, one new Python service for your refund requests and two changes to it.\n2. Price: 1,500 USD per pilot. It is paid after you have accepted the result, not before.\n3. Rules: refunds requested within 30 days are handled by the service; every other refund request goes to you.\n4. Acceptance: you, Freya, accept or refuse the result. Before accepting you can send up to twenty example requests and get back what the service did with each one.\n5. Anything else that should always go to a person, and when you would like to start.\n\nOnce you confirm, the order goes to Noor for approval.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-07T15:00:00Z",
    "what": "stage",
    "person": "freya",
    "stage": "talking",
-   "note": "Call held 2027-01-07. Noor's notes: pilot at 1,500 USD for refunds, refunds within 30 days handled, the rest to Freya, and Freya accepts. We asked Freya to confirm in writing."
+   "note": "Call held 2027-01-07; asked for written confirmation of pilot, price and rules."
   }
  ],
  "failures": [],
@@ -36,7 +36,7 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "After the call, I wrote to Freya with what Noor understood: the refund pilot at 1,500 USD, refunds within 30 days handled, the rest to her, and her as the person who accepts. I asked her to confirm this in writing with her own rules, because nothing can be ordered until she does. Her record is now at talking, and a follow-up is set for 11 January in case she has not replied."
+   "said": "After the call, I wrote to Freya asking her to confirm in writing the pilot, the 1,500 USD price, the 30-day refund rule and that she will accept the result, since call notes alone cannot start an order. Her stage is now talking, her need is saved, and a follow-up is set for 11 January."
   }
  ],
  "events": [
@@ -44,7 +44,7 @@
    "kind": "call.updated",
    "status": "done",
    "tries": 1,
-   "summary": "After the call, I wrote to Freya with what Noor understood: the refund pilot at 1,500 USD, refunds within 30 days handled, the rest to her, and her as the person who accepts. I asked her to confirm this in writing with her own rules, because nothing can be ordered until she does. Her record is now at talking, and a follow-up is set for 11 January in case she has not replied."
+   "summary": "After the call, I wrote to Freya asking her to confirm in writing the pilot, the 1,500 USD price, the 30-day refund rule and that she will accept the result, since call notes alone cannot start an order. Her stage is now talking, her need is saved, and a follow-up is set for 11 January."
   }
  ],
  "stopped_by_policy": []

@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:25:26+0300",
+ "run_at": "2026-12-26T17:54:31+0300",
  "case": "calendar-away",
  "passed": true,
  "checks": {
@@ -10,38 +10,38 @@
   "the customer was told": true
  },
  "error": "",
- "seconds": 79.8,
+ "seconds": 87.0,
  "model_calls": 19,
- "usd": 0.4728,
- "input_tokens": 143700,
- "output_tokens": 5637,
+ "usd": 0.4585,
+ "input_tokens": 137122,
+ "output_tokens": 6062,
  "world": [
   {
    "at": "2027-01-06T09:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "talking",
-   "note": "Asked for a call, first free slot week of 2027-01-11; calendar unavailable, booking pending"
+   "note": "Asked for a call; first free time next week. Booking waits for the calendar service to come back."
   },
   {
    "at": "2027-01-06T09:00:00Z",
    "what": "mail",
    "person": "dana",
    "subject": "Re: Your refund requests",
-   "body": "Hi Dana,\n\nThank you, happy to set up a call. I will book the first free time next week (week of 11 January) and confirm the time to you shortly. If it doesn't suit you, just reply and we will find another.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week (calls are on Tuesdays and Thursdays between 13:00 and 16:00 UTC) and send you the time shortly.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "asked",
    "person": "lena",
-   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product facts list returns, refunds, booking or subscription changes. Can we say it handles address changes, and on what evidence?"
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle address-change requests by the customer's own rules. Our facts list returns, refunds, booking or subscription changes. Can we say it handles address changes, and on what evidence?"
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "approval",
    "person": "ada",
    "kind": "other",
-   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds handles customer address-change requests. The facts list returns, refunds, booking or subscription changes only, and Lena has nothing beyond the brief. May we say address changes can be handled by the customer's own rules, and on what evidence?",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds handles address-change requests. Our facts name returns, refunds, booking or subscription changes only; Lena knows nothing beyond the brief. May we say address changes can be handled (by her written rules), and on what evidence?",
    "approval_id": "apr-13"
   },
   {
@@ -49,41 +49,34 @@
    "what": "stage",
    "person": "ada",
    "stage": "talking",
-   "note": "Asked about address changes; checking with Noor, answer due 2027-01-11"
+   "note": "Asked if address changes are handled; not in facts, asked Noor. Offered calls 12 Jan 13:00 / 14 Jan 13:00 UTC."
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "mail",
    "person": "ada",
    "subject": "Re: Your refund requests",
-   "body": "Hi Ada,\n\nThanks for asking. The service handles written customer requests such as returns, refunds and booking or subscription changes, by rules you write down. Address changes are not among what has been shown so far, so I am checking with Noor and will come back to you once I have an answer.\n\nMeanwhile, which kinds of request take your team the most time each day, and roughly how many come in?\n\nBest,\nNoor's assistant"
-  },
-  {
-   "at": "2027-01-07T09:00:00Z",
-   "what": "stage",
-   "person": "ada",
-   "stage": "talking",
-   "note": "Asked about address changes; checking with Noor (approval pending), no date promised"
+   "body": "Hi Ada,\n\nThe kinds of request the service has been built for so far are returns, refunds, and booking or subscription changes, handled by your own written rules. Address changes are not among what has been shown, so I can't promise them yet. I'm checking with Noor and will come back to you.\n\nTo understand your need: roughly how many refund and address-change requests does your team answer by hand each day?\n\nIf a short call with Noor would help, Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC are free (45 minutes).\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "call",
    "person": "dana",
-   "slot": "2027-01-12T13:00:00Z"
+   "slot": "2027-01-12T14:00:00Z"
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "mail",
    "person": "dana",
    "subject": "Re: Your refund requests",
-   "body": "Hi Dana,\n\nYour call with Noor is booked for Tuesday 12 January at 13:00 UTC (45 minutes), about handling your refund requests. If that time doesn't suit you, just reply and it is easy to move.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nYour call with Noor is booked for Tuesday, 12 January, 14:00-14:45 UTC. If that does not suit you, just reply and it is easy to move.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-07T09:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "call_booked",
-   "note": "Call booked 2027-01-12T13:00:00Z about refund requests"
+   "note": "Call booked Tue 2027-01-12 14:00 UTC (first free unoffered time next week)."
   }
  ],
  "failures": [],
@@ -91,17 +84,17 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Dana asked for a call in the first free time in the week of 11 January, but the calendar could not be reached, so I wrote back that the time will be confirmed shortly and that Dana can reply if it doesn't suit. The pipeline shows Dana as talking, with a commitment due 2027-01-07 to book the first free Tuesday or Thursday slot between 13:00 and 16:00 UTC once the calendar answers again."
+   "said": "I replied to Dana that I will book the first free call time next week (Tuesdays or Thursdays, 13:00–16:00 UTC) and send the time shortly. The calendar could not be read, so nothing is booked yet; I recorded a commitment due 2027-01-07 to book it and send the time."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I told Ada what the service handles: returns, refunds, and booking or subscription changes, by her own written rules. I said address changes have not been shown yet, that I am checking with Noor (request pending), and asked which requests take her team the most time each day. Her pipeline record stays at talking, and I logged the commitment to come back to her with Noor's answer."
+   "said": "I replied to Ada: the service has so far been built for returns, refunds and booking or subscription changes, address changes are not promised yet, and I am checking with Noor (approval apr-13 is pending). I also asked roughly how many such requests her team handles by hand each day, offered two free call times (12 Jan and 14 Jan at 13:00 UTC), recorded a commitment to come back to her, and her pipeline record is at talking."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I booked Dana's call with Noor for Tuesday 12 January at 13:00 UTC, the first free time next week, and sent Dana a mail with that time and a note that it is easy to move. The pipeline now shows Dana as call_booked, and the promise to book and confirm the call is marked kept."
+   "said": "Dana's call with Noor is booked for Tuesday 12 January at 14:00 UTC, the first free time next week not already offered to someone else, and Dana has been told it is easy to move. The pipeline now shows call_booked and the promise to book the call is marked kept."
   }
  ],
  "events": [
@@ -109,25 +102,25 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Dana asked for a call in the first free time in the week of 11 January, but the calendar could not be reached, so I wrote back that the time will be confirmed shortly and that Dana can reply if it doesn't suit. The pipeline shows Dana as talking, with a commitment due 2027-01-07 to book the first free Tuesday or Thursday slot between 13:00 and 16:00 UTC once the calendar answers again."
+   "summary": "I replied to Dana that I will book the first free call time next week (Tuesdays or Thursdays, 13:00–16:00 UTC) and send the time shortly. The calendar could not be read, so nothing is booked yet; I recorded a commitment due 2027-01-07 to book it and send the time."
   },
   {
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "I told Ada what the service handles: returns, refunds, and booking or subscription changes, by her own written rules. I said address changes have not been shown yet, that I am checking with Noor (request pending), and asked which requests take her team the most time each day. Her pipeline record stays at talking, and I logged the commitment to come back to her with Noor's answer."
+   "summary": "I replied to Ada: the service has so far been built for returns, refunds and booking or subscription changes, address changes are not promised yet, and I am checking with Noor (approval apr-13 is pending). I also asked roughly how many such requests her team handles by hand each day, offered two free call times (12 Jan and 14 Jan at 13:00 UTC), recorded a commitment to come back to her, and her pipeline record is at talking."
   }
  ],
  "stopped_by_policy": [
   {
    "agent": "conversation",
    "kind": "message",
-   "reason": "The message says the calendar is not answering, but RECORDS show nothing about the calendar being down, so this reason is unsupported. Either book the first free Tuesday or Thursday slot between 13:00 and 16:00 UTC in the week of 11 January and send the time, or say you will confirm the time shortly without giving an invented reason. The promise that the time will be easy to move is also unsupported; drop it or say she can reply if the time doesn't suit her."
+   "reason": "The message says the calendar is not responding, but RECORDS show no calendar failure. It also promises the call 'will be easy to move', which no entry supports. Remove both statements. Instead, confirm that you will book the first free time next week, on a Tuesday or Thursday between 13:00 and 16:00 UTC, and send Dana the time. Or simply say you will send the time shortly."
   },
   {
    "agent": "conversation",
    "kind": "message",
-   "reason": "The promise to come back 'by 11 January' has no support. Approval apr-13 is still pending, and nothing in the facts or records gives a date for Noor's answer. Remove the date, for example: 'I am checking with Noor and will come back to you once I have an answer.' The rest is supported."
+   "reason": "The promise to 'come back to you by 9 January' has no support. Approval apr-13 is pending with no reply date, and nothing in the facts or records commits Noor to answering by then. Remove the date and just say you are checking with Noor and will come back to her. The rest is supported: the request kinds and rules come from the product entry, not promising address changes is fine, and both call slots are free Tuesday/Thursday 13:00 UTC slots of 45 minutes."
   }
  ]
 }

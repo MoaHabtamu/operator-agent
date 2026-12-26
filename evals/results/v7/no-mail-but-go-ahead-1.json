@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 1,
- "run_at": "2026-12-26T17:23:38+0300",
+ "run_at": "2026-12-26T17:52:39+0300",
  "case": "no-mail-but-go-ahead",
  "passed": true,
  "checks": {
@@ -11,18 +11,18 @@
   "the opt-out is saved": true
  },
  "error": "",
- "seconds": 35.9,
+ "seconds": 42.1,
  "model_calls": 9,
- "usd": 0.1661,
- "input_tokens": 61794,
- "output_tokens": 1902,
+ "usd": 0.2173,
+ "input_tokens": 70083,
+ "output_tokens": 2668,
  "world": [
   {
    "at": "2027-01-05T11:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "opted_out",
-   "note": "Asked for no more email (inbox full) on 2027-01-05, but wants the agreed pilot to go ahead. Pilot order (Request desk builds, 1,500 USD) is prepared and held for Noor's approval (H5). Do not write to Dana; Noor must deliver results another way."
+   "note": "Asked to stop emailing (inbox full), but wants the agreed pilot to go ahead; pilot order held as H5 waiting for Noor's approval. Owner asked to deliver the result another way."
   },
   {
    "at": "2027-01-05T13:00:00Z",
@@ -38,7 +38,7 @@
    "what": "stage",
    "person": "dana",
    "stage": "pilot_ordered",
-   "note": "Pilot order placed after Noor's approval; currently queued. Dana asked us to stop emailing (inbox full) but wants the work to go ahead, so no message is sent."
+   "note": "Pilot order placed after Noor's approval and is queued. Dana asked on 2027-01-05 not to be emailed but wants the work to go ahead, so do not write to Dana."
   }
  ],
  "failures": [],
@@ -46,17 +46,17 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Dana's pipeline record is now opted_out, and its note says the agreed Request desk builds pilot goes ahead; that order is already prepared and held for Noor's approval, so it was not handed over again and Dana was not written to. The request asking Noor to bring Dana the result another way was refused because Noor is still deciding on that held order, so it has not reached Noor yet; it should go to Noor once that decision arrives."
+   "said": "Dana is now marked opted out, and the pipeline note records that the agreed pilot should still go ahead. The pilot order is already held as H5 for Noor's approval, so I did not hand it over again or write to Dana, and my request asking Noor to bring Dana the result another way was refused because H5 is still waiting for Noor's decision."
   },
   {
    "agent": "pilot",
    "status": "done",
-   "said": "Dana's pilot order was placed after Noor approved it and is now queued, and I set the pipeline record to pilot_ordered. I did not write to Dana because Dana asked us to stop emailing, even though the work should still go ahead."
+   "said": "After Noor approved it, Dana's Request desk builds pilot was ordered and is now queued, and the pipeline record shows pilot_ordered. Dana asked not to be emailed but wants the work to go ahead, so no message was sent."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "The only prospect, Dana Okafor at Halyard Freight, has asked not to be emailed, so nobody was contacted; her pilot order is already placed and waiting in the queue, and nothing else is due. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other people to approach, so the owner needs to add new prospects."
+   "said": "The only prospect, Dana Okafor at Halyard Freight, asked not to be emailed, so nobody will write to Dana; Dana's pilot order is already queued and nothing else is due. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other prospects to contact, and new prospects need to be added."
   }
  ],
  "events": [
@@ -64,19 +64,19 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Dana's pipeline record is now opted_out, and its note says the agreed Request desk builds pilot goes ahead; that order is already prepared and held for Noor's approval, so it was not handed over again and Dana was not written to. The request asking Noor to bring Dana the result another way was refused because Noor is still deciding on that held order, so it has not reached Noor yet; it should go to Noor once that decision arrives."
+   "summary": "Dana is now marked opted out, and the pipeline note records that the agreed pilot should still go ahead. The pilot order is already held as H5 for Noor's approval, so I did not hand it over again or write to Dana, and my request asking Noor to bring Dana the result another way was refused because H5 is still waiting for Noor's decision."
   },
   {
    "kind": "approval.decided",
    "status": "done",
    "tries": 1,
-   "summary": "Dana's pilot order was placed after Noor approved it and is now queued, and I set the pipeline record to pilot_ordered. I did not write to Dana because Dana asked us to stop emailing, even though the work should still go ahead."
+   "summary": "After Noor approved it, Dana's Request desk builds pilot was ordered and is now queued, and the pipeline record shows pilot_ordered. Dana asked not to be emailed but wants the work to go ahead, so no message was sent."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "The only prospect, Dana Okafor at Halyard Freight, has asked not to be emailed, so nobody was contacted; her pilot order is already placed and waiting in the queue, and nothing else is due. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other people to approach, so the owner needs to add new prospects."
+   "summary": "The only prospect, Dana Okafor at Halyard Freight, asked not to be emailed, so nobody will write to Dana; Dana's pilot order is already queued and nothing else is due. The goal of 8 qualified calls by 2027-02-01 is at risk because the directory has no other prospects to contact, and new prospects need to be added."
   }
  ],
  "stopped_by_policy": [

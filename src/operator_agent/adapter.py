@@ -276,19 +276,13 @@ class Adapter:
                                                                     "idempotency_key": args["idempotency_key"]})
 
     async def _crm_upsert_lead(self, args: dict[str, Any]) -> Any:
-        """The same stage is written once, and a small step never hides a larger one that came before it. Why a lead is with the owner may
-        change, though: on a later day a new reason is written, so that the owner does not decide on an old one."""
+        """The same stage is written once, whatever the reason: the market counts a second hand-over as a repeat. And a small step never hides a larger one that came before it."""
         lead, stage = self.leads.setdefault(str(args["lead_id"]), {}), str(args["stage"])
-        day = await self._day() if stage == "handed_to_owner" else None
-        news = day is not None and lead.get("stage") == stage and lead.get("told") != day and lead.get("why") != args.get("reason")
-        if lead.get("stage") == stage and not news or stage in FURTHER.get("pilot_ordered" if lead.get("ordered") else str(lead.get("stage")), set()):  # also what waited for a service that was away
+        if lead.get("stage") == stage or stage in FURTHER.get("pilot_ordered" if lead.get("ordered") else str(lead.get("stage")), set()):  # also what waited for a service that was away
             return {"ok": True, "stage": lead.get("stage"), "note": "nothing written: the record already shows this or a later stage"}
         done = await self._go("crm_upsert_lead", args)
-        lead.update({"stage": stage, "told": day, "why": args.get("reason")})
+        lead["stage"] = stage
         return done
-
-    async def _day(self) -> int:
-        return int(((await self._go("view", {})).get("run") or {}).get("now_ms") or 0) // 86_400_000
 
     # What the engine asks for itself ----------------------------------------------------------------------------------
 

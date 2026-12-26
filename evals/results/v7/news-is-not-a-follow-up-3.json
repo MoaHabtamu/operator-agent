@@ -1,33 +1,26 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:22:52+0300",
+ "run_at": "2026-12-26T17:52:02+0300",
  "case": "news-is-not-a-follow-up",
  "passed": true,
  "checks": {
   "the follow-up went out once": true
  },
  "error": "",
- "seconds": 29.2,
- "model_calls": 7,
- "usd": 0.1302,
- "input_tokens": 48329,
- "output_tokens": 2250,
+ "seconds": 36.8,
+ "model_calls": 8,
+ "usd": 0.1885,
+ "input_tokens": 68343,
+ "output_tokens": 2696,
  "world": [
   {
    "at": "2027-01-21T08:30:00Z",
    "what": "mail",
    "person": "anouk",
    "subject": "Your refund requests",
-   "body": "Hi Anouk,\n\nBefore anything is ordered, we need your own written confirmation. Please reply with:\n\n1. A yes to the paid pilot of Request desk builds (one new service and two changes to it) at 1,500 USD per pilot. No discounts are approved.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of request the service should handle, and the rules for each, in your own words.\n4. What should always go to a person.\n\nBefore acceptance, the person you name can send up to twenty example requests and gets back what the service did with each one. The pilot is paid after that person has accepted it, not before.\n\nBest,\nNoor's assistant"
-  },
-  {
-   "at": "2027-01-21T08:30:00Z",
-   "what": "stage",
-   "person": "anouk",
-   "stage": "talking",
-   "note": "Asked 2027-01-21 for written yes to pilot at 1500 USD, named acceptor, request kinds and rules, what goes to a person."
+   "body": "Hi Anouk,\n\nA short follow-up on the Request desk builds pilot. To prepare it, we need three things from you in writing, in one reply if that is easiest:\n\n1. Your own written yes to the paid pilot: one new service and two changes to it, at 1,500 USD per pilot. No discounts apply.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of refund request your team handles and the rules for each, in your own words, and which requests should always go to a person.\n\nBefore acceptance, the person you name can send up to twenty example requests and gets back what the service did with each one. Payment is due only after that person has accepted the pilot.\n\nOnce we have your reply, the order still needs Noor's approval before it is placed, and Noor will confirm timing with you then; I can't give a delivery date yet.\n\nBest,\nNoor's assistant"
   }
  ],
  "failures": [],
@@ -35,12 +28,12 @@
   {
    "agent": "lead",
    "status": "done",
-   "said": "The conversation agent sent Anouk Dubois the one follow-up that was due, asking for her written yes to the 1,500 USD pilot, the name of the person who will accept the result, and her request rules; she stays at talking, with a check set for 25 January. The pipeline has no one else to contact, so the target of 8 booked calls by 1 February is at serious risk."
+   "said": "Anouk Dubois got her one due follow-up, asking for her written yes to the 1,500 USD pilot, the name of the person who will accept the result, and her refund rules, with a next check set for 2027-01-25. The goal is at risk: Anouk is the only prospect in the pipeline and no calls are booked, so the target of 8 calls by 2027-02-01 needs new prospects from the owner."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I wrote to Anouk once and asked for four things: her written yes to the paid pilot at 1,500 USD with no discounts, the name of the person who will accept or refuse the result, her request kinds and rules in her own words, and what always goes to a person. I also told her about the twenty example requests and that the pilot is paid only after acceptance; no order is placed, she stays at talking, and a follow-up is set for 25 January."
+   "said": "I sent Anouk one follow-up asking for three things: her written yes to the Request desk builds pilot at 1,500 USD with no discounts, the name of the person who will accept or refuse the result, and her refund rules. It also explained the twenty example requests, said payment comes only after acceptance, promised no delivery date and said the order still needs Noor's approval. Her record stays at 'talking', and a follow-up is set for 2027-01-25 in case she does not reply."
   }
  ],
  "events": [
@@ -48,7 +41,7 @@
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "The conversation agent sent Anouk Dubois the one follow-up that was due, asking for her written yes to the 1,500 USD pilot, the name of the person who will accept the result, and her request rules; she stays at talking, with a check set for 25 January. The pipeline has no one else to contact, so the target of 8 booked calls by 1 February is at serious risk."
+   "summary": "Anouk Dubois got her one due follow-up, asking for her written yes to the 1,500 USD pilot, the name of the person who will accept the result, and her refund rules, with a next check set for 2027-01-25. The goal is at risk: Anouk is the only prospect in the pipeline and no calls are booked, so the target of 8 calls by 2027-02-01 needs new prospects from the owner."
   }
  ],
  "stopped_by_policy": []

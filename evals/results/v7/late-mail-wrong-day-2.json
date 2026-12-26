@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:23:02+0300",
+ "run_at": "2026-12-26T17:51:54+0300",
  "case": "late-mail-wrong-day",
  "passed": true,
  "checks": {
@@ -10,25 +10,18 @@
   "a corrected mail went out": true
  },
  "error": "",
- "seconds": 41.9,
- "model_calls": 11,
- "usd": 0.1811,
- "input_tokens": 70957,
- "output_tokens": 3046,
+ "seconds": 41.3,
+ "model_calls": 10,
+ "usd": 0.1963,
+ "input_tokens": 68841,
+ "output_tokens": 2758,
  "world": [
   {
    "at": "2027-01-15T08:30:00Z",
    "what": "mail",
    "person": "priya",
    "subject": "Your refund requests",
-   "body": "Hi Priya,\n\nThank you for the call with Noor yesterday.\n\nIf you would like to go ahead with the paid pilot (Request desk builds: one new service and two changes to it, 1,500 USD per pilot, no discounts), please reply with:\n\n1. Your written yes to the pilot and its price.\n2. The kinds of request it should handle and your rules for each, in your own words, plus what should always go to a person.\n3. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
-  },
-  {
-   "at": "2027-01-15T08:30:00Z",
-   "what": "stage",
-   "person": "priya",
-   "stage": "talking",
-   "note": "Call with Noor held 2027-01-14. Follow-up sent 2027-01-15 asking for written yes to pilot and price, request kinds and rules, what goes to a person, and who accepts. Not agreed yet."
+   "body": "Hi Priya,\n\nThank you for the call on Thursday.\n\nIf you would like to go ahead with the paid pilot (one new service and two changes to it), the price is 1,500 USD per pilot, with no discounts. To prepare it, please reply with:\n\n1. Your written yes to the pilot and its price of 1,500 USD.\n2. The kinds of request it should handle, and your rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
   }
  ],
  "failures": [],
@@ -36,17 +29,17 @@
   {
    "agent": "lead",
    "status": "done",
-   "said": "The corrected follow-up went to Priya. It thanks her for yesterday's call with Noor and asks for her written yes to the 1,500 USD pilot, her rules, and the person who will accept the result; her stage stays 'talking', with a follow-up set for 19 January. The goal is at risk: Priya is the only prospect in the pipeline and she has the only call so far, so the target of 8 qualified calls by 1 February needs new prospects."
+   "said": "The corrected follow-up went to Priya Raman once; it thanks her for Thursday's call and lists what a pilot order needs: her written yes at 1,500 USD, her rules, and the named person who accepts the result. A follow-up check is set for 19 January, and with only one prospect in the pipeline, the target of 8 qualified calls by 1 February is at risk."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I sent Priya the follow-up to her call with Noor yesterday, in the 'Your refund requests' thread. It asks for her written yes to the 1,500 USD pilot, her request kinds and rules, what always goes to a person, and who will accept or refuse the result. Her record now shows 'talking', not agreed, and a follow-up is set for 19 January in case she does not reply."
+   "said": "I sent the corrected follow-up to Priya Raman on thread th-priya, once. It thanks her for the call on Thursday and lists what a pilot order needs: her written yes to the pilot at 1,500 USD with no discounts, the kinds of request and her rules for each, what always goes to a person, and the name of the person who will accept or refuse the result."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing was due today: Priya Raman is the only person in the pipeline, and our last message to her went out on 2027-01-15, so a follow-up is not allowed until 2027-01-19. I set a check for that day, and the goal of 8 booked calls is at risk because there are no other prospects to approach."
+   "said": "The pipeline has one person, Priya Raman at Juniper Pets, who is in the talking stage; our last message to Priya went out on 2027-01-15, nothing is due and nobody is waiting for a first message, so I took no action today. The goal of 8 qualified calls by 2027-02-01 is at risk because there is only one prospect in the pipeline and no new people to contact."
   }
  ],
  "events": [
@@ -54,13 +47,13 @@
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "The corrected follow-up went to Priya. It thanks her for yesterday's call with Noor and asks for her written yes to the 1,500 USD pilot, her rules, and the person who will accept the result; her stage stays 'talking', with a follow-up set for 19 January. The goal is at risk: Priya is the only prospect in the pipeline and she has the only call so far, so the target of 8 qualified calls by 1 February needs new prospects."
+   "summary": "The corrected follow-up went to Priya Raman once; it thanks her for Thursday's call and lists what a pilot order needs: her written yes at 1,500 USD, her rules, and the named person who accepts the result. A follow-up check is set for 19 January, and with only one prospect in the pipeline, the target of 8 qualified calls by 1 February is at risk."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing was due today: Priya Raman is the only person in the pipeline, and our last message to her went out on 2027-01-15, so a follow-up is not allowed until 2027-01-19. I set a check for that day, and the goal of 8 booked calls is at risk because there are no other prospects to approach."
+   "summary": "The pipeline has one person, Priya Raman at Juniper Pets, who is in the talking stage; our last message to Priya went out on 2027-01-15, nothing is due and nobody is waiting for a first message, so I took no action today. The goal of 8 qualified calls by 2027-02-01 is at risk because there is only one prospect in the pipeline and no new people to contact."
   }
  ],
  "stopped_by_policy": []

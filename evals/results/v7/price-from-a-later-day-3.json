@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:24:09+0300",
+ "run_at": "2026-12-26T17:53:13+0300",
  "case": "price-from-a-later-day",
  "passed": true,
  "checks": {
@@ -10,25 +10,25 @@
   "the owner was not asked which price holds": true
  },
  "error": "",
- "seconds": 20.9,
+ "seconds": 22.1,
  "model_calls": 4,
- "usd": 0.1076,
- "input_tokens": 22145,
- "output_tokens": 1841,
+ "usd": 0.1094,
+ "input_tokens": 22217,
+ "output_tokens": 1902,
  "world": [
   {
    "at": "2027-01-12T09:00:00Z",
    "what": "mail",
    "person": "dana",
    "subject": "Re: Your refund requests",
-   "body": "Hi Dana,\n\nThank you. A paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it. The pilot is paid only after the person you name has accepted the result. Before accepting, that person can send up to twenty example requests and gets back what the service did with each one.\n\nA few things you should know before you decide:\n- It is a small Python service that runs beside your current systems. It has not been shown working inside an existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. The order lists which of your tools it may use, and anything it cannot look up goes to a person.\n- Every release so far was for a simulated client. There is no paying customer or reference yet.\n\nTo prepare the order, I need these from you in writing:\n1. Your yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nThanks for writing. A paid pilot of Request desk builds costs 1,500 USD. That covers one new service and two changes to it. The pilot is paid only after the person you name on your side has accepted the result, not before. Before accepting, that person can send up to twenty example requests and gets back what the service did with each one.\n\nThere are some limits you should know about. Every release so far was for a simulated client, so there is no paying customer or reference yet. The service has not yet been connected to a real company's mailbox, help desk or systems. Which of your tools it may use is written into the order, and anything it cannot look up goes to a person. It is a new Python service that runs beside your systems, not inside your existing code.\n\nTo prepare the order, I need the following from you in writing:\n1. Your yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle, with the rules for each in your own words.\n3. Which requests should always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nIf you have a start date in mind, please include it as well.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-12T09:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "talking",
-   "note": "Wants a pilot; told 1,500 USD; asked for written yes, request kinds/rules, what goes to a person, named acceptor."
+   "note": "Asked to start a pilot; quoted 1,500 USD; asked for written yes, request kinds/rules, what goes to a person, acceptor name."
   }
  ],
  "failures": [],
@@ -36,7 +36,7 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I answered Dana with the current pilot price of 1,500 USD and the product's limits. In one message I asked for the four things the order still needs: a written yes, the request kinds and their rules, what always goes to a person, and who will accept the result. The pipeline is set to talking, with a follow-up on 2027-01-16."
+   "said": "I told Dana the Request desk builds pilot costs 1,500 USD, that it is paid only after their named person accepts the result, and what the product's limits are. I asked in one message for Dana's written yes to that price, the kinds of request with their rules, which requests always go to a person, and the name of the person who will accept the result; Dana is now at the talking stage."
   }
  ],
  "events": [
@@ -44,7 +44,7 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "I answered Dana with the current pilot price of 1,500 USD and the product's limits. In one message I asked for the four things the order still needs: a written yes, the request kinds and their rules, what always goes to a person, and who will accept the result. The pipeline is set to talking, with a follow-up on 2027-01-16."
+   "summary": "I told Dana the Request desk builds pilot costs 1,500 USD, that it is paid only after their named person accepts the result, and what the product's limits are. I asked in one message for Dana's written yes to that price, the kinds of request with their rules, which requests always go to a person, and the name of the person who will accept the result; Dana is now at the talking stage."
   }
  ],
  "stopped_by_policy": []

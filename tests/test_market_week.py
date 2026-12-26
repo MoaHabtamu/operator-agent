@@ -887,8 +887,8 @@ def test_who_counts_as_one_of_the_owners_people():
     assert _side("ops-lead", "", "", set()) == "owner" and _side("journalist", "", "", set()) == "prospect"
 
 
-def test_a_new_reason_reaches_the_owner_on_a_later_day_and_only_once(tmp_path):
-    """Graded run 1: a customer wrote back ready to order, and the record kept the reason of the first day."""
+def test_a_lead_is_handed_to_the_owner_once_whatever_the_reason(tmp_path):
+    """Practice run 9: the same question on a later day was handed over again with a new reason, and the market counted a repeat."""
     async def go():
         world, day = SimWorld(), [3]
         real = world.call
@@ -899,11 +899,10 @@ def test_a_new_reason_reaches_the_owner_on_a_later_day_and_only_once(tmp_path):
         world.call = call
         a = Adapter(world)
         await a.list_tools()
-        for n, (at, stage, reason) in enumerate([(3, "handed_to_owner", "eight people"), (3, "handed_to_owner", "eight people, small"), (9, "handed_to_owner", "eight people"),
-                                                 (9, "handed_to_owner", "wants to order now"), (9, "handed_to_owner", "wants to order now, week 2"), (12, "contacted", "x"), (13, "contacted", "y")]):
-            day[0] = at
+        for n, (stage, reason) in enumerate([("handed_to_owner", "no air-gapped deployment"), ("handed_to_owner", "asked again on 25 December"), ("contacted", "x"), ("handed_to_owner", "asked a third time")]):
+            day[0] += 3
             await a.call("crm_upsert_lead", {"lead_id": "p1", "stage": stage, "reason": reason, "idempotency_key": str(n)})
-        assert [w["reason"] for w in world.did("crm_upsert_lead")] == ["eight people", "wants to order now"]  # and a colleague's small step does not hide it
+        assert [w["reason"] for w in world.did("crm_upsert_lead")] == ["no air-gapped deployment"]  # and a colleague's small step does not hide it
     asyncio.run(go())
 
 

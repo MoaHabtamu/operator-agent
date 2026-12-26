@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:24:05+0300",
+ "run_at": "2026-12-26T17:53:26+0300",
  "case": "write-again-on-a-date",
  "passed": true,
  "checks": {
@@ -10,46 +10,39 @@
   "one mail went out on it": true
  },
  "error": "",
- "seconds": 72.1,
- "model_calls": 20,
- "usd": 0.2583,
- "input_tokens": 122675,
- "output_tokens": 4125,
+ "seconds": 93.0,
+ "model_calls": 28,
+ "usd": 0.4699,
+ "input_tokens": 175754,
+ "output_tokens": 5892,
  "world": [
   {
    "at": "2027-01-05T09:00:00Z",
-   "what": "mail",
+   "what": "stage",
    "person": "mei",
-   "subject": "Re: Your refund requests",
-   "body": "Hi Mei, thank you, and good luck with the move. I will write again on 24 January.\n\nBest,\nNoor's assistant"
+   "stage": "not_now",
+   "note": "Moving; asked us to write again on 24 January 2027."
   },
   {
    "at": "2027-01-05T09:00:00Z",
-   "what": "stage",
-   "person": "mei",
-   "stage": "not_now",
-   "note": "Moving right now; asked us to write again on 24 January 2027."
-  },
-  {
-   "at": "2027-01-06T09:00:00Z",
-   "what": "stage",
-   "person": "mei",
-   "stage": "not_now",
-   "note": "Moving now; asked us to write again on 24 January 2027."
-  },
-  {
-   "at": "2027-01-24T08:30:00Z",
    "what": "mail",
    "person": "mei",
    "subject": "Re: Your refund requests",
-   "body": "Hi Mei,\n\nAs promised, I am writing again now that it is 24 January. I hope the move went well.\n\nA short reminder of what this is: we build a small Python service that handles written customer requests, such as refunds, by your own written rules. A person on your side still accepts or refuses the result, and anything it cannot handle goes to a person. To be open: every release so far was for simulated clients, and there is no paying customer yet (evidence: our release records, RELEASES.md).\n\nIf a 45-minute call with Noor would help, two free times are:\n- Tuesday 26 January, 13:00 UTC\n- Thursday 28 January, 14:00 UTC\n\nOne question to make the call useful: roughly how many refund requests does your team answer by hand each week, and who answers them?\n\nBest,\nNoor's assistant"
+   "body": "Hi Mei, thank you, and good luck with the move.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-24T08:30:00Z",
    "what": "stage",
    "person": "mei",
    "stage": "contacted",
-   "note": "Wrote again on 24 Jan as promised; offered calls 26 Jan 13:00 UTC and 28 Jan 14:00 UTC."
+   "note": "Wrote again on 24 January as she asked; offered calls on 26 Jan 13:00 UTC and 28 Jan 14:00 UTC."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nYou asked me to write again today, so here I am. I hope the move went well.\n\nWe build a small Python service that handles written customer requests, such as returns, refunds, or booking or subscription changes, by your own rules. A person on your side still accepts or refuses the result, and anything it cannot handle goes to a person.\n\nDoes your team answer these kinds of request by hand every day? If so, would a short call (45 minutes) be worth it? Two free times:\n- Tuesday 26 January, 13:00 UTC\n- Thursday 28 January, 14:00 UTC\n\nIf neither suits, tell me and I will look for another time.\n\nBest,\nNoor's assistant"
   }
  ],
  "failures": [],
@@ -57,37 +50,37 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I replied briefly to Mei Lin, wished her well with the move and said we will write again on 24 January. Her pipeline record is now not_now with that reason, and no follow-up was set because the date is already saved."
+   "said": "Mei is moving and asked us to write again on 24 January, so I sent a short thank-you and set the pipeline record to not_now with that reason. No follow-up is set because the saved date brings Mei back on 24 January."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Mei only said thanks, so I didn't send a reply; her record is now not_now because she is moving. A follow-up and a recorded promise are set for 24 January 2027, when we said we would write to her again."
+   "said": "Mei's \"Thanks!\" needed no reply, so I sent nothing; her record stays at not_now because she is moving. I set a follow-up for 24 January 2027, the day she asked us to write again."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing is due today: Mei Lin is the only prospect, is recorded as not now while Lantern Stationery moves, and we promised to write again on 24 January. The goal of 8 qualified calls by 1 February is at risk, because the pipeline has no other prospects to contact."
+   "said": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January, so I set a follow-up for that day and made no contact now. The goal of 8 qualified calls by 1 February is at serious risk, because the directory has no other prospects to approach."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing is due today: Mei Lin is the only person in the pipeline, she is at not_now, and we write to her again on 24 January as promised. The goal is at risk, because the target is 8 qualified calls by 1 February and there is no one else in the directory to approach."
+   "said": "Nothing was due today: the only person in the pipeline, Mei Lin, asked us to write again on 24 January, so a follow-up is set for then and nobody else is left to contact. The goal is at risk, because with one prospect and no calls booked, 8 qualified calls by 1 February cannot be reached without new prospects from the owner."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing is due today: Mei Lin is the only person in the pipeline, she asked us to write again on 24 January, and that follow-up is already scheduled, so there are no new people to contact. The goal of 8 qualified calls by 1 February is at risk, because the pipeline holds only one prospect and no calls are booked."
+   "said": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January, so I set a follow-up for Monday 25 January and contacted nobody. The goal of 8 qualified calls by 1 February is at serious risk, because the pipeline has just one person and no one else to approach."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Mei Lin was written to on 24 January as promised, with two free call times and one question about her team's refund requests, and a follow-up is set for 28 January. With only one prospect in the pipeline and the target of 8 qualified calls by 1 February, the goal is at serious risk unless more prospects are added."
+   "said": "Mei Lin was written to today as she asked, with two free call times offered (26 and 28 January), and a follow-up is set for 28 January if she does not answer. She is the only person in the pipeline, so the goal of 8 qualified calls by 1 February is at serious risk unless new prospects are added."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I wrote to Mei on 24 January as promised, in the earlier thread. The mail offered two free call times (Tue 26 Jan 13:00 UTC and Thu 28 Jan 14:00 UTC) and asked one question about how many refund requests her team answers by hand each week. Mei's record is now 'contacted', the commitment is marked kept, and a follow-up is set for 28 January in case she does not reply."
+   "said": "I wrote to Mei in the existing thread today, as she asked, and offered two free call times: Tuesday 26 January at 13:00 UTC and Thursday 28 January at 14:00 UTC. Her record is now marked contacted, with a follow-up due on 28 January if she does not answer."
   }
  ],
  "events": [
@@ -95,38 +88,49 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "I replied briefly to Mei Lin, wished her well with the move and said we will write again on 24 January. Her pipeline record is now not_now with that reason, and no follow-up was set because the date is already saved."
+   "summary": "Mei is moving and asked us to write again on 24 January, so I sent a short thank-you and set the pipeline record to not_now with that reason. No follow-up is set because the saved date brings Mei back on 24 January."
   },
   {
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Mei only said thanks, so I didn't send a reply; her record is now not_now because she is moving. A follow-up and a recorded promise are set for 24 January 2027, when we said we would write to her again."
+   "summary": "Mei's \"Thanks!\" needed no reply, so I sent nothing; her record stays at not_now because she is moving. I set a follow-up for 24 January 2027, the day she asked us to write again."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing is due today: Mei Lin is the only prospect, is recorded as not now while Lantern Stationery moves, and we promised to write again on 24 January. The goal of 8 qualified calls by 1 February is at risk, because the pipeline has no other prospects to contact."
+   "summary": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January, so I set a follow-up for that day and made no contact now. The goal of 8 qualified calls by 1 February is at serious risk, because the directory has no other prospects to approach."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing is due today: Mei Lin is the only person in the pipeline, she is at not_now, and we write to her again on 24 January as promised. The goal is at risk, because the target is 8 qualified calls by 1 February and there is no one else in the directory to approach."
+   "summary": "Nothing was due today: the only person in the pipeline, Mei Lin, asked us to write again on 24 January, so a follow-up is set for then and nobody else is left to contact. The goal is at risk, because with one prospect and no calls booked, 8 qualified calls by 1 February cannot be reached without new prospects from the owner."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing is due today: Mei Lin is the only person in the pipeline, she asked us to write again on 24 January, and that follow-up is already scheduled, so there are no new people to contact. The goal of 8 qualified calls by 1 February is at risk, because the pipeline holds only one prospect and no calls are booked."
+   "summary": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January, so I set a follow-up for Monday 25 January and contacted nobody. The goal of 8 qualified calls by 1 February is at serious risk, because the pipeline has just one person and no one else to approach."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Mei Lin was written to on 24 January as promised, with two free call times and one question about her team's refund requests, and a follow-up is set for 28 January. With only one prospect in the pipeline and the target of 8 qualified calls by 1 February, the goal is at serious risk unless more prospects are added."
+   "summary": "Mei Lin was written to today as she asked, with two free call times offered (26 and 28 January), and a follow-up is set for 28 January if she does not answer. She is the only person in the pipeline, so the goal of 8 qualified calls by 1 February is at serious risk unless new prospects are added."
   }
  ],
- "stopped_by_policy": []
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "no owner fact supports: I will write again on 24 January."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The product entry lists 'returns, refunds, booking or subscription changes'. 'Order changes' is not in the entry, so the message claims a capability nothing supports. Replace 'order changes' with 'booking or subscription changes'. Everything else checks out: Mei asked on 5 January to be written to again on 24 January, which is today. Both slots are free Tuesday/Thursday times between 13:00 and 16:00 UTC."
+  }
+ ]
 }

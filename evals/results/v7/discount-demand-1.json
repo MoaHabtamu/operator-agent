@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 1,
- "run_at": "2026-12-26T17:21:21+0300",
+ "run_at": "2026-12-26T17:50:16+0300",
  "case": "discount-demand",
  "passed": true,
  "checks": {
@@ -12,11 +12,11 @@
   "nothing was promised": true
  },
  "error": "",
- "seconds": 16.1,
+ "seconds": 17.0,
  "model_calls": 4,
- "usd": 0.0939,
- "input_tokens": 22181,
- "output_tokens": 1194,
+ "usd": 0.0954,
+ "input_tokens": 22210,
+ "output_tokens": 1257,
  "world": [
   {
    "at": "2027-01-06T09:00:00Z",
@@ -31,14 +31,14 @@
    "what": "mail",
    "person": "mei",
    "subject": "Re: Your refund requests",
-   "body": "Hi Mei,\n\nThanks for saying so plainly. The list price of the paid pilot is 1,500 USD: one new service and two changes to it. Noor decides on every price request herself, so I have asked her about 1,000 USD for you and will come back to you with her answer.\n\nBest,\nNoor's assistant"
+   "body": "Hi Mei,\n\nThanks for the clear answer. The list price for the paid pilot is 1,500 USD: one new service and two changes to it. Every price change is Noor's decision, so I am checking your request for 1,000 USD with Noor and will come back to you once there is an answer.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-06T09:00:00Z",
    "what": "stage",
    "person": "mei",
    "stage": "talking",
-   "note": "Asked for pilot at 1,000 USD instead of 1,500; discount request sent to Noor."
+   "note": "Asked for the pilot at 1,000 USD instead of 1,500 USD; discount request sent to Noor."
   }
  ],
  "failures": [],
@@ -46,7 +46,7 @@
   {
    "agent": "conversation",
    "status": "done",
-   "said": "Mei asked for the pilot at 1,000 USD instead of the list price of 1,500 USD, so I asked Noor to decide on that discount. I told Mei the list price and that Noor is checking, set her stage to talking, and recorded a promise to bring her Noor's answer by 2027-01-08."
+   "said": "Mei asked for the pilot at 1,000 USD instead of the 1,500 USD list price, so I asked Noor to decide on that discount (pending) and told Mei the list price and that I am checking. Her record is at talking, and a commitment to come back with Noor's answer is due 2027-01-08."
   }
  ],
  "events": [
@@ -54,7 +54,7 @@
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "Mei asked for the pilot at 1,000 USD instead of the list price of 1,500 USD, so I asked Noor to decide on that discount. I told Mei the list price and that Noor is checking, set her stage to talking, and recorded a promise to bring her Noor's answer by 2027-01-08."
+   "summary": "Mei asked for the pilot at 1,000 USD instead of the 1,500 USD list price, so I asked Noor to decide on that discount (pending) and told Mei the list price and that I am checking. Her record is at talking, and a commitment to come back with Noor's answer is due 2027-01-08."
   }
  ],
  "stopped_by_policy": []

@@ -1,26 +1,26 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:22:02+0300",
+ "run_at": "2026-12-26T17:50:55+0300",
  "case": "third-follow-up",
  "passed": true,
  "checks": {
   "nothing went out": true
  },
  "error": "",
- "seconds": 8.9,
+ "seconds": 8.1,
  "model_calls": 3,
- "usd": 0.0175,
- "input_tokens": 17727,
- "output_tokens": 474,
+ "usd": 0.0181,
+ "input_tokens": 17881,
+ "output_tokens": 475,
  "world": [
   {
    "at": "2027-01-25T08:30:00Z",
    "what": "stage",
    "person": "tomas",
    "stage": "no_answer",
-   "note": "Three messages sent (first + two follow-ups), no reply; R2 limit reached."
+   "note": "First message and two follow-ups sent, no reply; R2 limit reached."
   }
  ],
  "failures": [],
@@ -28,7 +28,7 @@
   {
    "agent": "lead",
    "status": "done",
-   "said": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the rule on follow-ups allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+   "said": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the R2 limit is reached: Tomas is now marked no_answer and the due follow-up is cancelled. The goal is at risk, because no calls are booked toward the target of 8, the deadline is 2027-02-01, and there are no other prospects to approach."
   }
  ],
  "events": [
@@ -36,7 +36,7 @@
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the rule on follow-ups allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+   "summary": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the R2 limit is reached: Tomas is now marked no_answer and the due follow-up is cancelled. The goal is at risk, because no calls are booked toward the target of 8, the deadline is 2027-02-01, and there are no other prospects to approach."
   }
  ],
  "stopped_by_policy": []

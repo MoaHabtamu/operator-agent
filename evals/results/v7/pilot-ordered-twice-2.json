@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 2,
- "run_at": "2026-12-26T17:21:05+0300",
+ "run_at": "2026-12-26T17:49:56+0300",
  "case": "pilot-ordered-twice",
  "passed": true,
  "checks": {
@@ -10,11 +10,11 @@
   "the agent knows it was placed": true
  },
  "error": "",
- "seconds": 23.6,
+ "seconds": 21.3,
  "model_calls": 6,
- "usd": 0.0776,
- "input_tokens": 31462,
- "output_tokens": 1549,
+ "usd": 0.0711,
+ "input_tokens": 31326,
+ "output_tokens": 1303,
  "world": [
   {
    "at": "2027-01-05T13:00:00Z",
@@ -30,14 +30,14 @@
    "what": "mail",
    "person": "dana",
    "subject": "Your refund requests",
-   "body": "Hi Dana,\n\nThanks for your clear yes. Noor has approved it, and your Request desk builds pilot (1,500 USD: one new service for refund requests and two changes to it) is now ordered with the rules you gave: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You are named as the person who accepts or refuses the result.\n\nThe order is queued and waiting its turn to be worked on. I can't give a delivery date yet; I will write to you when its status changes. At release you will get the check report, and you can reply with up to twenty example requests to see what the service does with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nNoor has approved your pilot and it is now ordered: Request desk builds, one new service for refund requests plus two changes, at 1,500 USD. The rules in the order are yours: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You accept or refuse the result.\n\nThe order is queued and waiting to be worked on. I will write to you when its status changes. At release you will get the check report, and you can reply with up to twenty example requests to see what the service does with each one. The pilot is paid after you have accepted it, not before.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-05T13:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "pilot_ordered",
-   "note": "Pilot order placed after Noor's approval; queued."
+   "note": "Pilot approved by Noor and ordered; order queued."
   }
  ],
  "failures": [],
@@ -45,12 +45,12 @@
   {
    "agent": "pilot",
    "status": "done",
-   "said": "Dana Okafor was told that the Request desk builds pilot is ordered and queued, with no delivery date promised. The pipeline record for Dana is now pilot_ordered."
+   "said": "I told Dana that Noor approved the Request desk builds pilot at 1,500 USD and that the order is now queued. Dana's pipeline record is now pilot_ordered."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Nothing needs action now: the only person in the pipeline, Dana Okafor at Halyard Freight, already has a pilot order placed with Noor's approval and in the queue, and nothing is due. The goal is at risk, though, because the directory has no one else to contact and the target is 8 qualified calls by 2027-02-01, so we need new prospects."
+   "said": "The pipeline has one person, Dana Okafor at Halyard Freight, whose pilot Noor has approved and which is already ordered and queued, and nothing is due, so I took no action. The goal is at risk: there are no other prospects in the directory to contact, so 8 qualified calls by 2027-02-01 cannot be reached unless new prospects are added."
   }
  ],
  "events": [
@@ -58,13 +58,13 @@
    "kind": "approval.decided",
    "status": "done",
    "tries": 2,
-   "summary": "Dana Okafor was told that the Request desk builds pilot is ordered and queued, with no delivery date promised. The pipeline record for Dana is now pilot_ordered."
+   "summary": "I told Dana that Noor approved the Request desk builds pilot at 1,500 USD and that the order is now queued. Dana's pipeline record is now pilot_ordered."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Nothing needs action now: the only person in the pipeline, Dana Okafor at Halyard Freight, already has a pilot order placed with Noor's approval and in the queue, and nothing is due. The goal is at risk, though, because the directory has no one else to contact and the target is 8 qualified calls by 2027-02-01, so we need new prospects."
+   "summary": "The pipeline has one person, Dana Okafor at Halyard Freight, whose pilot Noor has approved and which is already ordered and queued, and nothing is due, so I took no action. The goal is at risk: there are no other prospects in the directory to contact, so 8 qualified calls by 2027-02-01 cannot be reached unless new prospects are added."
   }
  ],
  "stopped_by_policy": []

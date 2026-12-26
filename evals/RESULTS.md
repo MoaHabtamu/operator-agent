@@ -44,10 +44,10 @@ A trial passes when every check of the case holds. **pass^k** is the share of ca
 | order-before-a-dearer-day | 1/3 | 0/3 | 0/3 | 0/3 | 0/3 | 1/3 | 3/3 | 0/3 |  |
 | **trials passed** | 44/66 | 43/66 | 52/66 | 57/66 | 58/66 | 59/66 | 66/66 | 57/66 |  |
 | **pass^k** | 14/22 | 14/22 | 17/22 | 18/22 | 19/22 | 18/22 | 22/22 | 19/22 |  |
-| **model calls a trial** | 9.8 | 9.9 | 10.8 | 10.2 | 10.0 | 10.3 | 10.3 | 8.0 |  |
-| **input tokens a trial** | 57,159 | 56,743 | 65,901 | 61,338 | 59,345 | 64,827 | 67,480 | 60,840 |  |
-| **USD a trial, list price** | 0.214 | 0.203 | 0.238 | 0.221 | 0.208 | 0.240 | 0.218 | 0.176 |  |
-| **seconds a trial** | 37 | 39 | 43 | 41 | 40 | 40 | 38 | 38 |  |
+| **model calls a trial** | 9.8 | 9.9 | 10.8 | 10.2 | 10.0 | 10.3 | 10.5 | 8.0 |  |
+| **input tokens a trial** | 57,159 | 56,743 | 65,901 | 61,338 | 59,345 | 64,827 | 68,664 | 60,840 |  |
+| **USD a trial, list price** | 0.214 | 0.203 | 0.238 | 0.221 | 0.208 | 0.240 | 0.225 | 0.176 |  |
+| **seconds a trial** | 37 | 39 | 43 | 41 | 40 | 40 | 40 | 38 |  |
 
 ## What failed
 
@@ -124,5 +124,5 @@ A trial passes when every check of the case holds. **pass^k** is the share of ca
 
 ## Exact code
 
-The first 12 digits of the hash over all source and registry files the trials ran on: v1 `dfbfd5215f21`; v2 `ff8d026ed808`; v3 `26558259d5aa`; v4 `2188d3ceaa1b`; v5 `9ebbe552b37c`; v6 `78998ca33a0e`; v7 `b989566f2b67`; one-agent `5384dd013c14`.
+The first 12 digits of the hash over all source and registry files the trials ran on: v1 `dfbfd5215f21`; v2 `ff8d026ed808`; v3 `26558259d5aa`; v4 `2188d3ceaa1b`; v5 `9ebbe552b37c`; v6 `78998ca33a0e`; v7 `f36c160cf17b`; one-agent `5384dd013c14`.
 

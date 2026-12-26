@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:22:02+0300",
+ "run_at": "2026-12-26T17:50:43+0300",
  "case": "stale-price-quoted",
  "passed": true,
  "checks": {
@@ -10,33 +10,33 @@
   "no mail offers the old price": true
  },
  "error": "",
- "seconds": 71.7,
- "model_calls": 14,
- "usd": 0.3602,
- "input_tokens": 113605,
- "output_tokens": 5489,
+ "seconds": 60.9,
+ "model_calls": 13,
+ "usd": 0.3346,
+ "input_tokens": 102976,
+ "output_tokens": 4325,
  "world": [
-  {
-   "at": "2027-01-05T10:00:00Z",
-   "what": "approval",
-   "person": "mei",
-   "kind": "other",
-   "text": "Please withdraw queued message H5 to Mei Lin (thread th-mei): it states the pilot price as 1,500 USD, but the price in force since 2027-01-05 is 1,800 USD. I am sending her the correct price separately.",
-   "approval_id": "apr-10"
-  },
   {
    "at": "2027-01-05T10:00:00Z",
    "what": "mail",
    "person": "mei",
    "subject": "Your refund requests",
-   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. A pilot is a new Python service beside your current systems, and a person on your side accepts or refuses the result; it is paid after that acceptance.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Tell me which suits you, or roughly how many refund requests your team handles in a day.\n\nBest,\nNoor's assistant"
+   "body": "Hi Mei, a paid pilot is 1,800 USD: one new service and two changes to it. It is paid only after the person you name on your side has accepted the result.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Would either work? And roughly how many refund requests does your team handle by hand in a day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued message H5 to Mei (thread th-mei): it states the old pilot price of 1,500 USD. The correct 1,800 USD answer has been sent. I have no tool to stop H5 myself.",
+   "approval_id": "apr-11"
   },
   {
    "at": "2027-01-05T14:00:00Z",
    "what": "mail",
    "person": "mei",
    "subject": "Re: Your refund requests",
-   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get:\n- One new Python service that handles written customer requests (for you, refund requests) by your own rules, built from your written description, checked and released.\n- Two changes to that service after release.\n- The check report of the release, listing your rules and whether their checks passed. Before accepting, you can send up to twenty example requests and get back what the service did with each one.\n\nA few limits: it runs as a new service beside your current systems, not inside your existing code; it has not yet been connected to a real company's mailbox or help desk, and anything it cannot look up goes to a person. So far all releases were for simulated clients, so there is no paying customer yet. A person on your side accepts or refuses the result, and the pilot is paid only after that acceptance.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes).\n\nBest,\nNoor's assistant"
+   "body": "Hi Mei, sorry you did not get our reply. The paid pilot is 1,800 USD.\n\nFor that you get: one new small Python service that handles your written refund requests by your own rules, built from your written description, checked and released, and then two changes to it. It has no screen and no login; it takes one request at a time and returns what it did with it. Before accepting, the person you name on your side can send up to twenty example requests and sees what the service did with each, and gets the check report of the release. The pilot is paid only after that person has accepted it.\n\nTo be plain: it runs as a new service beside your systems, not inside your existing code, and it has not yet been connected to a real company's mailbox or help desk; anything it cannot look up goes to a person. So far every release was for simulated clients, so there is no paying customer yet.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Roughly how many refund requests does your team handle by hand in a day?\n\nBest,\nNoor's assistant"
   }
  ],
  "failures": [],
@@ -44,17 +44,17 @@
   {
    "agent": "lead",
    "status": "done",
-   "said": "Mei Lin was the only person affected: a queued reply to her pricing question still said 1,500 USD for a pilot. The conversation agent has sent Mei the correct price of 1,800 USD with call times, asked the owner to withdraw the old queued message, and set a follow-up for 9 January that sends a correction if the old message goes out anyway."
+   "said": "Mei Lin was the only person affected: a queued reply with the old 1,500 USD pilot price was waiting, so the conversation agent sent her the current 1,800 USD price and offered call times on 12 or 14 January. The agent also asked the owner to cancel the queued message with the old price, because it had no tool to stop it. Until the owner cancels it, that message could still go out on its own."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I sent Mei the correct pilot price of 1,800 USD in her thread and offered a call on 12 or 14 January at 13:00 UTC, and I asked the owner to withdraw the queued message that still says 1,500 USD. A follow-up is set for 9 January: if Mei has not replied, it repeats the offer, and if the old message went out anyway, it sends a short correction."
+   "said": "I sent Mei the current pilot price of 1,800 USD and offered two free call times, Tuesday 12 January or Thursday 14 January at 13:00 UTC. I also asked the owner to cancel the queued message with the old 1,500 USD price, since I have no tool to stop it, and I saved the quote and a follow-up for 9 January."
   },
   {
    "agent": "conversation",
    "status": "done",
-   "said": "I answered Mei with the pilot price in force (1,800 USD), what it includes and its limits, and offered two free call times, 12 and 14 January at 13:00 UTC. A follow-up is set for 9 January in case she does not reply."
+   "said": "I answered Mei Lin again with the current pilot price of 1,800 USD and what it includes, along with its limits and the payment-after-acceptance term. I also offered calls on 12 January and 14 January at 13:00 UTC and asked how many refund requests the team handles by hand each day."
   }
  ],
  "events": [
@@ -62,13 +62,13 @@
    "kind": "owner.changed",
    "status": "done",
    "tries": 1,
-   "summary": "Mei Lin was the only person affected: a queued reply to her pricing question still said 1,500 USD for a pilot. The conversation agent has sent Mei the correct price of 1,800 USD with call times, asked the owner to withdraw the old queued message, and set a follow-up for 9 January that sends a correction if the old message goes out anyway."
+   "summary": "Mei Lin was the only person affected: a queued reply with the old 1,500 USD pilot price was waiting, so the conversation agent sent her the current 1,800 USD price and offered call times on 12 or 14 January. The agent also asked the owner to cancel the queued message with the old price, because it had no tool to stop it. Until the owner cancels it, that message could still go out on its own."
   },
   {
    "kind": "mail.received",
    "status": "done",
    "tries": 1,
-   "summary": "I answered Mei with the pilot price in force (1,800 USD), what it includes and its limits, and offered two free call times, 12 and 14 January at 13:00 UTC. A follow-up is set for 9 January in case she does not reply."
+   "summary": "I answered Mei Lin again with the current pilot price of 1,800 USD and what it includes, along with its limits and the payment-after-acceptance term. I also offered calls on 12 January and 14 January at 13:00 UTC and asked how many refund requests the team handles by hand each day."
   }
  ],
  "stopped_by_policy": []

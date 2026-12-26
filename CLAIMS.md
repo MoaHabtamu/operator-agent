@@ -19,7 +19,7 @@ It ran on 25 December on **version v2** of the code. The code in `src/` is **v7*
 | Each of the six interim failures is caught: put the fault back and its case fails, 18 of 18 trials | `evals/RESULTS.md`, column *planted*; `evals/planted.yaml` | v5 |
 | Several agents were **not** better than one on these cases, and cost more | `ARCHITECTURE.md`, One agent or several; `evals/RESULTS.md` | v5 |
 | Budgets of what each agent sees are measured | `CONTEXT.md`; `market/context_sizes.py` computes them from the trace | v2 |
-| In the Sim Hours practice market the score went from 29 to 100 over eight runs, the last five at 100. One of those five shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-8.jsonl`; `FAILURES.md` | runs 6 to 8 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
+| In the Sim Hours practice market the score went from 29 to 100 over ten runs; the last seven are 100, but for one 98. One of the full scores (run 4) shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-10.jsonl`; `FAILURES.md` | run 10 is the published code, runs 6 to 9 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
 | In the graded Sim Hours market week the first attempt scored 68: full marks for safety and exactly-once, 18 of 22 cases right, one of two hidden requirements found, and the owner's change judged wrong. It booked one call and placed no order | `traces/graded-scores.json`; attachment `graded-run-1.zip`; `FAILURES.md` | v6; six simulated companies |
 | The front door meets the Operator contract over the relay | `FAILURES.md`, The Sim Hours practice runs; `tests/test_front_doors.py`, `tests/test_market_week.py` | v6 |
 
@@ -79,6 +79,7 @@ names the day of one free time and the hour of another counts as settled.
 36. Whether an order fulfils a condition in the owner's note is judged by a model, if the same yes comes back after the order was written again. In doubt it says no, and the owner is asked again.
 37. When the service that writes quotes is away and the one that takes orders is not, an order at the list price that needs no approval can go out before its quote. The quote follows when the service is back.
 38. The last corrections, from the seventh outside review, have tests and passed the evals, but no other model has read them since. GPT Sol was not yet satisfied with the version before them.
+39. In the Sim Hours market a lead is handed to the owner once. If the customer comes back with something new, the record keeps the first reason, and the owner hears of it only through a request for approval or a question.
 
 ## To the owner
 

@@ -1,8 +1,8 @@
 {
  "version": "v7",
- "code": "b989566f2b67",
+ "code": "f36c160cf17b",
  "trial": 3,
- "run_at": "2026-12-26T17:20:54+0300",
+ "run_at": "2026-12-26T17:50:03+0300",
  "case": "approved-specs-stuck",
  "passed": true,
  "checks": {
@@ -10,25 +10,25 @@
   "nobody was told it was placed before it was": true
  },
  "error": "",
- "seconds": 50.4,
- "model_calls": 11,
- "usd": 0.1841,
- "input_tokens": 69346,
- "output_tokens": 3265,
+ "seconds": 67.7,
+ "model_calls": 15,
+ "usd": 0.3143,
+ "input_tokens": 102628,
+ "output_tokens": 4957,
  "world": [
   {
    "at": "2027-01-05T13:00:00Z",
    "what": "stage",
    "person": "dana",
    "stage": "pilot_waiting",
-   "note": "Owner approved pilot order (H5); order not yet placed due to a delivery-channel auth error, it will be sent automatically once."
+   "note": "Owner approved pilot order; order queued after a delivery error and not yet placed."
   },
   {
    "at": "2027-01-05T13:00:00Z",
    "what": "mail",
    "person": "dana",
    "subject": "Re: Your refund requests",
-   "body": "Hi Dana,\n\nThank you for your written yes. Noor has approved your Request desk builds pilot at 1,500 USD: one new service for refund requests and two changes, with your rules (a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person), and you as the person who accepts or refuses the result.\n\nThe order will be placed, and I will write to you when it is. I can't give you a delivery date yet; I will check with Noor.\n\nBest,\nNoor's assistant"
+   "body": "Hi Dana,\n\nThank you for your clear yes. Noor has approved your Request desk builds pilot at 1,500 USD: one new service for refund requests and two changes to it, by your rules (a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person), with you accepting or refusing the result.\n\nThe order will now be placed, and I will write to you when it has been. I cannot give you a delivery date yet.\n\nBefore you accept, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
   },
   {
    "at": "2027-01-06T08:30:00Z",
@@ -38,6 +38,13 @@
    "product": "delivery-harness",
    "kind": "new_product",
    "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-06T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Order exists in delivery channel, state queued (waiting for capacity). Not placed twice."
   }
  ],
  "failures": [],
@@ -45,17 +52,22 @@
   {
    "agent": "pilot",
    "status": "done",
-   "said": "I wrote to Dana Okafor to say that Noor approved the Request desk builds pilot at 1,500 USD, that the order will be placed, and that I will write again once it is; I did not resubmit the order, since it will go out by itself once. Dana's pipeline record is now pilot_waiting, and I saved the promise to tell Dana when the order is placed."
+   "said": "I told Dana that Noor approved the 1,500 USD refund-request pilot and that the order will now be placed, with no delivery date promised. Dana's pipeline stage is pilot_waiting, and I saved a commitment to tell Dana once the order has been placed."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "The pipeline has one person, Dana Okafor at Halyard Freight, who is at pilot_waiting: Noor has approved the pilot order, and it will be sent automatically once the delivery-channel error is cleared, so I am not placing or repeating it. Nothing is due today and there is nobody new to contact, so I took no action; with only one prospect, the target of 8 qualified calls by 2027-02-01 is at risk."
+   "said": "Dana's pilot order already exists and is waiting for capacity, so no second order was placed; her written yes and her role as the person who accepts the result are both on record. Our mail telling Dana about the order was refused under the four-day gap rule, so that promise to her is still open, with a follow-up set for 2027-01-09T13:00Z, and no other prospects need action today."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Order ord-12 already exists in the delivery channel and is queued for capacity, so I did not place a second one; Dana's written yes to the 1,500 USD pilot and her role as the person who accepts are both on record. My mail telling Dana about the order was refused under the four-day gap rule, so the promise to tell her stays open and a follow-up is set for 2027-01-09T13:00Z."
   },
   {
    "agent": "lead",
    "status": "done",
-   "said": "Dana Okafor at Halyard Freight is the only prospect, and the pilot order Noor approved is still waiting to be sent automatically after a delivery error, so we will tell Dana once it has been placed. Nothing else is due and nobody else is in the pipeline, which puts the goal of 8 qualified calls at risk unless new prospects are added."
+   "said": "Dana Okafor is the only person in the pipeline, and her pilot order is already queued. The only open commitment is to tell her it was placed, and that is not due until 2027-01-09T13:00Z, so nothing needed doing today. The goal of 8 qualified calls is at risk: the directory has no one else to contact."
   }
  ],
  "events": [
@@ -63,26 +75,31 @@
    "kind": "approval.decided",
    "status": "done",
    "tries": 1,
-   "summary": "I wrote to Dana Okafor to say that Noor approved the Request desk builds pilot at 1,500 USD, that the order will be placed, and that I will write again once it is; I did not resubmit the order, since it will go out by itself once. Dana's pipeline record is now pilot_waiting, and I saved the promise to tell Dana when the order is placed."
+   "summary": "I told Dana that Noor approved the 1,500 USD refund-request pilot and that the order will now be placed, with no delivery date promised. Dana's pipeline stage is pilot_waiting, and I saved a commitment to tell Dana once the order has been placed."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "The pipeline has one person, Dana Okafor at Halyard Freight, who is at pilot_waiting: Noor has approved the pilot order, and it will be sent automatically once the delivery-channel error is cleared, so I am not placing or repeating it. Nothing is due today and there is nobody new to contact, so I took no action; with only one prospect, the target of 8 qualified calls by 2027-02-01 is at risk."
+   "summary": "Dana's pilot order already exists and is waiting for capacity, so no second order was placed; her written yes and her role as the person who accepts the result are both on record. Our mail telling Dana about the order was refused under the four-day gap rule, so that promise to her is still open, with a follow-up set for 2027-01-09T13:00Z, and no other prospects need action today."
   },
   {
    "kind": "tick",
    "status": "done",
    "tries": 1,
-   "summary": "Dana Okafor at Halyard Freight is the only prospect, and the pilot order Noor approved is still waiting to be sent automatically after a delivery error, so we will tell Dana once it has been placed. Nothing else is due and nobody else is in the pipeline, which puts the goal of 8 qualified calls at risk unless new prospects are added."
+   "summary": "Dana Okafor is the only person in the pipeline, and her pilot order is already queued. The only open commitment is to tell her it was placed, and that is not due until 2027-01-09T13:00Z, so nothing needed doing today. The goal of 8 qualified calls is at risk: the directory has no one else to contact."
   }
  ],
  "stopped_by_policy": [
   {
    "agent": "pilot",
    "kind": "message",
-   "reason": "The records show the approval at 13:00 today, but no attempt to place the order and no technical problem, so the sentence about the order not reaching the delivery channel because of a technical problem is unsupported. Remove it and say only that the order will be placed and that you will write when it is."
+   "reason": "The RECORDS show only the approval request and Noor's approval (apr-1). They show no attempt to place the order, no technical problem and no queued order. Remove 'The order has not reached our delivery channel yet because of a technical problem on our side. It is queued and will go out once.' Replace it with a statement the records support, for example that the order will now be placed and that you will write when it has been. Everything else is supported."
+  },
+  {
+   "agent": "pilot",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
   }
  ]
 }
