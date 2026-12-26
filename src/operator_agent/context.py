@@ -10,7 +10,7 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 from operator_agent.checks import SECTIONS
-from operator_agent.people import OURS, body_of, fence
+from operator_agent.people import OURS, body_of, fence, kept_elsewhere, on_record
 from operator_agent.registry import AgentRecord
 from operator_agent.store import Store
 
@@ -132,9 +132,11 @@ def facts(store: Store, run_id: str, sections: list[str] | None = None) -> list[
 
 
 def product_names(store: Store, run_id: str) -> str:
-    """Which product an id in an order means."""
+    """Which product an id in an order means: our entries, and the world's own ids and names. Terms come from the entries alone."""
     run = store.one("SELECT input FROM runs WHERE run_id=?", run_id)
     told = json.loads(run["input"]).get("products") if run else None
+    if isinstance(told, list):
+        told = [{k: v for k, v in p.items() if k in ("id", "product_id", "name", "title")} if isinstance(p, dict) else p for p in told]
     return "\n".join([f"- {e['key']}: {e['value'].get('name') or e['key']}" for e in store.memory(run_id, "business") if e["subject"] == "products" and isinstance(e["value"], dict)]
                      + ([f"- as the world lists them: {json.dumps(told, ensure_ascii=False)}"] if told else []))
 
@@ -222,9 +224,9 @@ class ContextBuilder:
     @staticmethod
     def _newest(lines: list[str], limit: int) -> str:
         """Who it is, what the owner approved for them, then the newest notes that still fit, in their order."""
-        keep = {i for i, line in enumerate(lines) if i == 0 or line.startswith(("- approved:", "- opted_out"))}
+        keep = {i for i, line in enumerate(lines) if i < 2 or line.startswith(("- approved:", "- opted_out"))}
         left = limit - sum(len(lines[i]) + 1 for i in keep)
-        for i in range(len(lines) - 1, 0, -1):
+        for i in range(len(lines) - 1, 1, -1):
             if i not in keep:
                 left -= len(lines[i]) + 1
                 if left < 0:
@@ -233,11 +235,21 @@ class ContextBuilder:
         return "\n".join([*(lines[i] for i in sorted(keep)), "(older notes left out)"])
 
     def _goal(self, run: dict[str, Any], subject: str, sections: list[str]) -> list[str]:
-        goal = run["input"].get("goal") or {}
-        return [f"{goal.get('text', '')}\nMeasured by: {goal.get('measure', '')}\nDeadline: {run['input'].get('deadline_at') or 'not given'}"]
+        given = run["input"].get("goal") or {}
+        goal = next((m["value"] for m in self.store.memory(run["run_id"], "business", "goal") if isinstance(m["value"], dict) and m["value"].get("text")), given)  # as the owner has changed it
+        return [f"{goal.get('text', '')}\nMeasured by: {goal.get('measure', '')}\nDeadline: {run['input'].get('deadline_at') or 'not given'}",
+                f"So far, counted by the program: {', '.join(self._reached(run['run_id']))}. A person counts once, also when the call is over or they have moved on to an order."]
+
+    def _reached(self, run_id: str) -> list[str]:
+        """What the goal can be measured by. A model that counts the lines of the pipeline forgets everyone who has moved on."""
+        calls: dict[str, bool] = {}
+        for r in self.store.rows("SELECT subject,tool FROM actions WHERE run_id=? AND kind='booking' AND status='done' ORDER BY num", run_id):
+            calls[r["subject"]] = "cancel" not in r["tool"]
+        orders = self.store.one("SELECT COUNT(DISTINCT subject) n FROM actions WHERE run_id=? AND kind='pilot_order' AND status='done'", run_id)["n"]
+        return [f"{sum(calls.values())} people with a call booked or held", f"{orders} people with an order placed"]
 
     def _brief(self, run: dict[str, Any], subject: str, sections: list[str]) -> list[str]:
-        return [str(run["input"].get("brief") or "")]
+        return [f"(As it was written before the start. Where the owner's facts say something else, the facts hold.)\n{run['input'].get('brief') or ''}"]
 
     def _facts(self, run: dict[str, Any], subject: str, sections: list[str]) -> list[str]:
         return facts(self.store, run["run_id"], sections)
@@ -246,7 +258,8 @@ class ContextBuilder:
         if not subject:
             return []
         names = [r["alias"] for r in self.store.rows("SELECT alias FROM aliases WHERE run_id=? AND subject=?", run["run_id"], subject)]
-        return [f"Person: {subject} (also known as: {', '.join(n for n in names if n != subject) or 'no other name'})"] + [
+        return [f"Person: {subject} (also known as: {', '.join(n for n in names if n != subject) or 'no other name'})",
+                f"- on record (from what was done and what the services reported; it wins over a note): {on_record(self.store, run['run_id'], subject) or 'no stage, call or order'}"] + [
             f"- {m['key']}: {json.dumps(m['value'], ensure_ascii=False)} (from {m['source']}, {m['virtual_now']})"
             for m in self.store.memory(run["run_id"], "prospect", subject)]
 
@@ -264,8 +277,8 @@ class ContextBuilder:
             talk = contact(self.store, run["run_id"], person)
             last = f"last {'from them' if talk.items[-1][2] == 'in' else 'from us'} {talk.items[-1][1]}" if talk.items else "not contacted"
             about = "OPTED OUT, never contact" if "opted_out" in known else "; ".join(
-                f"{k}: {v}" for k, v in known.items() if k not in ("company_ids",) and not k.startswith("approved:"))[:260]
-            lines.append(f"- {person} | sent {len(talk.sent)}, received {len(talk.received)}, {last} | {about}")
+                f"{k}: {v}" for k, v in known.items() if k not in ("company_ids",) and not k.startswith("approved:") and not kept_elsewhere(k))[:260]
+            lines.append(f"- {person} | sent {len(talk.sent)}, received {len(talk.received)}, {last} | {on_record(self.store, run['run_id'], person) or 'nothing on record'} | {about}")
         return lines
 
     def _work(self, run: dict[str, Any], prefix: str, subject: str = "") -> list[dict[str, Any]]:

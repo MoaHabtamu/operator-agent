@@ -425,7 +425,7 @@ async def test_an_approved_discount_allows_its_price_until_the_list_price_change
 
 async def test_the_reviewer_sees_the_date_and_the_calls(tmp_path):
     seen, model = [], Script(conversation=lambda t: [[("calendar_book", {"person_id": "mei@acme.example", "slot": "2026-12-25T14:00:00Z"})], send("mei")])
-    model.reviewer = lambda text: seen.append(text) or {"verdict": "ok", "claims": [{"text": "the call is booked", "fact": "records"}]}
+    model.reviewer = lambda text: seen.append(text) or {"verdict": "ok", "claims": [{"text": "the call is booked", "fact": "records", "quote": "we did calendar_book"}]}
     e = engine(tmp_path, FakeWorld(), model)
     await start(e)
     await event(e, "e1", "mail.received", mail("mei", "Friday at 14:00 is fine"))

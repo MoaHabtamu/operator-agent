@@ -11,7 +11,7 @@ from operator_agent import checks
 from operator_agent.context import awaited, contact, day_count, days_between, fact_ids, facts, limits, message_text, owner_day, product_names, quiet, when
 from operator_agent.people import left_alone
 from operator_agent.registry import AgentRecord, Registry
-from operator_agent.store import Store
+from operator_agent.store import Store, order_mark
 
 STRICT = {"act": 0, "act_tell": 1, "wait": 2, "never": 3}
 FLOOR = {"discount": "wait", "pilot_order": "wait"}  # no brief, record or agent can loosen these
@@ -45,6 +45,11 @@ def approval_ids(data: Any) -> list[str]:
     return named(data, ("approval_id",), None) or named(data, ("request_id", "approval", "request", "id"), ("approval", "request", "data", "item"))
 
 
+def _company(name: Any) -> str:
+    """A company's name without its legal form. The whole name has to agree: a longer one is another company."""
+    return re.sub(r"[,.\s]+(?:inc|incorporated|ltd|limited|llc|plc|gmbh|corp|corporation|co)\.?$", "", " ".join(str(name or "").lower().split())).strip()
+
+
 def is_quote(kind: str, args: dict[str, Any]) -> bool:
     return kind == "record" and bool(args.get("product_id")) and isinstance(args.get("price"), (int, float))
 
@@ -69,8 +74,8 @@ class Policy:
 
     def _standing(self, run_id: str) -> dict[str, str]:
         run = self.store.one("SELECT input FROM runs WHERE run_id=?", run_id)
-        name = str(json.loads(run["input"]).get("client_name") or "").lower() if run else ""
-        return next((dict(c.tiers) for c in self.registry.clients if c.name.lower() in name), {})
+        name = _company(json.loads(run["input"]).get("client_name")) if run else ""
+        return next((dict(c.tiers) for c in self.registry.clients if name and name in map(_company, (c.name, *c.also))), {})
 
     def list_prices(self, run_id: str, product: Any) -> set[tuple[str, float]]:
         """The prices of this product, or all of them if none can be told apart by its id or name."""
@@ -155,8 +160,16 @@ class Policy:
         unsent = next((m for m in self.store.memory(run_id, "work", subject) if m["key"] == "followup" and str(m["value"].get("text", "")).startswith("NOT SENT")), None)
         if unsent and not any(days_between(unsent["virtual_now"], at) >= 0 for _, at, *_ in contact(self.store, run_id, subject).sent):
             return True
+        # News that the limit of the day held back, to go out on the next one, is still news then.
+        sent = contact(self.store, run_id, subject).sent
+        if sent and any(sent[-1][1] <= at and owner_day(self.store, run_id, at) < owner_day(self.store, run_id, now) for at in self._put_off(run_id, subject)):
+            return True
         return awaited(self.store, run_id, subject, now) is not None or any(m["key"].startswith("commitment:") and m["value"].get("open", True) and m["value"].get("due") and days_between(m["value"]["due"], now) >= 0
                    for m in self.store.memory(run_id, "work", subject))
+
+    def _put_off(self, run_id: str, subject: str) -> list[str]:
+        """When a mail to this person was held back because they had enough of them that day."""
+        return [r["virtual_now"] for r in self.store.rows("SELECT virtual_now FROM actions WHERE run_id=? AND subject=? AND kind='message' AND status='refused' AND reason LIKE 'they got % messages today%'", run_id, subject)]
 
     async def judge(self, ask: checks.Ask, run: dict[str, Any], event: dict[str, Any], agent: AgentRecord, kind: str,
                     args: dict[str, Any], subject: str, *, approved: bool = False, reviewed_at: int | None = None) -> Decision:
@@ -173,6 +186,8 @@ class Policy:
             held = self.store.rows("SELECT key FROM actions WHERE run_id=? AND subject=? AND kind='pilot_order' AND status='held'", run_id, subject)
             if not held:  # an approval with no held order behind it places nothing when it comes back
                 return Decision("refuse", "act", "no order is waiting for this person, so an approval would place nothing. Use the order tool first; it will be held, and then ask with its hold id", kind)
+        if kind in ("approval_request", "record") and (args.get("discount_pct") or any(re.search(r"discount", str(args.get(k) or ""), re.IGNORECASE) for k in ("kind", "type", "action"))) and self.tier(run_id, "discount") == "never":
+            return Decision("refuse", "never", "the owner allows no discounts, so they are not asked for one", kind)
         if kind == "approval_request":
             known = [(str(m["value"].get("lead_id") or "").lower(), {m["subject"].lower(), *(str(m["value"].get(k) or "").lower() for k in ("lead_id", "email", "name", "company"))})
                      for m in self.store.memory(run_id, "prospect") if m["key"] == "directory" and isinstance(m["value"], dict)]
@@ -281,11 +296,12 @@ class Policy:
         tier = self.tier(run_id, "post")
         if tier == "never":
             return Decision("refuse", tier, "the owner does not allow this", "post")
-        last = self.store.one("SELECT virtual_now FROM actions WHERE run_id=? AND kind='post' AND status IN ('done','started','retry','unknown') ORDER BY num DESC", run_id)
+        last = self.store.one("SELECT virtual_now FROM actions WHERE run_id=? AND kind='post' AND status IN ('done','started','retry','unknown','held') ORDER BY num DESC", run_id)
         if last and days_between(last["virtual_now"], run["virtual_now"]) < POST_EVERY_DAYS:
             return Decision("refuse", tier, f"the last post was less than {POST_EVERY_DAYS} days ago", "post")
-        if not args.get("evidence_refs") or checks.amounts(message_text(args)):
-            return Decision("revise", tier, "a public post needs an evidence file for what it claims, and names no prices", "post")
+        proven = checks.fact_amounts([m["value"] for m in self.store.memory(run_id, "business", "claims")])
+        if not args.get("evidence_refs") or any(what == "money" or (what, n) not in proven for what, n in checks.amounts(message_text(args))):
+            return Decision("revise", tier, "a public post needs an evidence file for what it claims, and names no prices and no percentage that is not in the owner's claims", "post")
         found = await self.review(ask, run, "", args)
         self.fresh(run_id, event["seq"])
         if found.verdict == "revise" or (found.verdict == "hold" and not approved):
@@ -361,6 +377,14 @@ class Policy:
         gone = self.store.one("SELECT 1 FROM memory WHERE run_id=? AND scope='business' AND subject IN ('prices','discounts') AND id>? AND value IS NULL", run_id, since)
         return None if gone else moves
 
+    def _results_for_nothing(self, run_id: str, subject: str, text: str) -> str:
+        """The product a customer ordered, if the mail counts passed checks and the registry has no evidence for any product they ordered."""
+        if not re.search(r"\b\d+ (?:of|out of) \d+\b[^.\n]{0,40}\bpass|\bpass\w*\b[^.\n]{0,40}\b\d+ (?:of|out of) \d+\b|\bcheck\w*[^.\n]{0,20}\b(?:\d+|three) (?:times|runs)\b", text, re.IGNORECASE):
+            return ""
+        ordered = {str(json.loads(r["args"]).get("product_id")) for r in self.store.rows("SELECT args FROM actions WHERE run_id=? AND subject=? AND kind='pilot_order' AND status='done'", run_id, subject)}
+        found = [self.registry.products.get(p) for p in ordered]
+        return ", ".join(sorted(p.name for p in found if p)) if found and all(p and not p.evidence for p in found) else ""
+
     def _money(self, run_id: str, subject: str) -> tuple[set[tuple[str, float]], set[tuple[str, float]]]:
         """The amounts that may be named to this person now, and those that were true once and are not any more.
 
@@ -403,7 +427,7 @@ class Policy:
         for row in self.store.rows("SELECT args,status FROM actions WHERE run_id=? AND subject=? AND kind='pilot_order'", run_id, subject):
             theirs = json.loads(row["args"])
             if args.get("kind") == "change":  # a change to what was delivered is a new order, unless it is the very same one
-                if theirs.get("kind") == "change" and theirs.get("request_text") == args.get("request_text") and row["status"] in words:
+                if theirs.get("kind") == "change" and order_mark(theirs)["text_mark"] == order_mark(args)["text_mark"] and row["status"] in words:
                     return words[row["status"]]
                 continue
             if theirs.get("kind") == "change":
@@ -434,7 +458,8 @@ class Policy:
             return ""
         most = said.get("max_followups", self.registry.owner.contact.max_followups)
         gap = said.get("min_gap_days", self.registry.owner.contact.min_gap_days)
-        followups = [i for i in waiting[1:] if i[0] not in news]  # news about their own order, call or request is not a follow-up
+        put_off = self._put_off(run["run_id"], subject)
+        followups = [i for before, i in zip(waiting, waiting[1:]) if i[0] not in news and not any(before[1] <= at < i[1] for at in put_off)]  # news about their own order, call or request is not a follow-up
         if len(followups) >= most:
             return f"they have not answered {len(followups)} follow-ups and the limit is {most:g}. Stop writing to them"
         if days_between(waiting[-1][1], now) < gap:
@@ -461,6 +486,8 @@ class Policy:
         internal = {i for i in checks.internal_ids(text) | {a for a in asked if len(a) > 3 and a in text} if i not in theirs_text}
         if internal:
             return Decision("revise", reason=f"it shows our own records to a customer ({', '.join(sorted(internal))}). Say it in plain words without them")
+        if unproven := self._results_for_nothing(run_id, subject, text):
+            return Decision("revise", reason=f"it names checks that passed, but the owner has no evidence for {unproven}, so no result may be claimed for it. Give what was found and what is open, without counts of passes or runs")
         allowed, old = self._money(run_id, subject)
         used = checks.amounts(text)
         allowed |= checks.totals(text, allowed)

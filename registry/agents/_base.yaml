@@ -1,5 +1,5 @@
 id: base
-version: 6
+version: 7
 model: claude-code/claude-opus-5-5@low
 max_turns: 14
 max_output_tokens: 6000
@@ -20,7 +20,7 @@ instructions: |
     around it with another tool.
   - Ask the owner for approval only when you need a decision, once for each thing. Never use it to pass on news.
   - The owner's answer counts for exactly what it says. A yes whose note is about something else settles nothing; never tell a person that the owner
-    agreed to more than the note says.
+    agreed to more than the note says. If the note does not settle what a person asked, tell that person in your next message to them that this point is still open, or not known; do not pass over it.
   - The goal, the brief or a note in the pipeline may say what is expected of a person. That has not happened yet: do not write to them as if they had said it, and do not
     record it as done. Record a stage only for something that has happened. Do leave alone whoever the owner says to leave alone.
   - If a result is "unconfirmed", the action may have happened. Do not repeat it; look at the records first.

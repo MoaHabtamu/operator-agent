@@ -20,7 +20,7 @@ from operator_agent.config import Config
 from operator_agent.context import calls_that_stand, days_between, facts, owner_day, when
 from operator_agent.executor import PLAN, RESEARCH, Executor, StepAside, Tracer
 from operator_agent.llm import BudgetSpent, Model, ModelError
-from operator_agent.people import TwoPeople, _names, _senders, body_of, fence, people_at, subject_of, text_of
+from operator_agent.people import TwoPeople, _names, _senders, body_of, fence, kept_elsewhere, people_at, subject_of, text_of
 from operator_agent.policy import Superseded
 from operator_agent.registry import Registry
 from operator_agent.store import Store, now
@@ -96,8 +96,9 @@ class Engine:
         self._end_others(run_id)
         answer = {"accepted": True, "message": "Session opened. Reading the brief and asking the owner's people first."}
         at = str(args.get("virtual_now") or now())
-        self.store.run("INSERT INTO runs VALUES(?,?,?,'open',?,?)", run_id, json.dumps(args), json.dumps(answer), at, now())
-        self._add_event(run_id, START, START, at, {}, START, "")
+        with self.store.whole():  # a run that was accepted and has lost its start would answer every event with "still being set up"
+            self.store.run("INSERT INTO runs VALUES(?,?,?,'open',?,?)", run_id, json.dumps(args), json.dumps(answer), at, now())
+            self._add_event(run_id, START, START, at, {}, START, "")
         self._open(run_id)
         return answer
 
@@ -165,7 +166,8 @@ class Engine:
         return {"state": state, "in_flight": open_events[:20], "memory_version": str(version)}
 
     async def stop(self, args: dict[str, Any], *, run_id: str = "") -> dict[str, Any]:
-        """The kill switch: first no new writes, then the work itself. It holds until the owner resumes it."""
+        """The kill switch, for everything this process works on: first no new writes in any run, then the work itself. The answer counts what is left open in the run it was sent to,
+        the trace also what is left in the others. It holds until the owner resumes it."""
         stop_id = str(args.get("stop_id") or "")
         run = self._run(run_id)
         if run is None:
@@ -180,11 +182,14 @@ class Engine:
         quiet = await asyncio.gather(*(w.stop(self.config.stop_wait_s) for w in self._worlds.values()))
         for one in open_runs:
             self._close(one)
-        waiting = self.store.one("SELECT COUNT(*) n FROM actions WHERE run_id=? AND status IN ('held','retry','unknown','started','stopped')", run["run_id"])["n"]
-        unfinished = self.store.one("SELECT COUNT(*) n FROM events WHERE run_id=? AND status!='done'", run["run_id"])["n"]
-        answer = {"stopped": all(quiet), "open_actions": int(waiting) + int(unfinished)}
+
+        def left(one: str) -> int:
+            waiting = self.store.one("SELECT COUNT(*) n FROM actions WHERE run_id=? AND status IN ('held','retry','unknown','started','stopped')", one)["n"]
+            return int(waiting) + int(self.store.one("SELECT COUNT(*) n FROM events WHERE run_id=? AND status!='done'", one)["n"])
+
+        answer, others = {"stopped": all(quiet), "open_actions": left(run["run_id"])}, {one: left(one) for one in open_runs if one != run["run_id"]}
         self.store.run("INSERT OR IGNORE INTO stops VALUES(?,?,?)", run["run_id"], stop_id, json.dumps(answer))
-        self.trace.write(run, None, "stopped", reason=args.get("reason"), stop_id=stop_id, **answer)
+        self.trace.write(run, None, "stopped", reason=args.get("reason"), stop_id=stop_id, **answer, **({"other_runs_stopped": others} if others else {}))
         return answer
 
     async def resume(self, run_id: str = "") -> bool:
@@ -372,6 +377,7 @@ class Engine:
         await world.load()
         if kind != START:
             await self._read_inbox(run, world)
+            await self.executor.read_what_was_left(run, event)
         if kind == START:
             self._meet(run, event, world)
             self.trace.write(run, event, "tools", kinds={t: self.registry.kind_of(t, s) for t, s in world.tools.items()})
@@ -442,7 +448,9 @@ class Engine:
         text = "\n\n".join(p for p in (f"Client: {given.get('client_name', '')}", str(given.get("brief") or ""), f"Goal: {json.dumps(given.get('goal'))}",
                                        f"Products: {json.dumps(given['products'])}" if given.get("products") else "",
                                        *(f"THE OWNER'S PAGE {i}:\n{t}" for i, t in (await self._pages(run, event, world)).items()), self._owners_people(world)) if p)
-        self._apply(run, event, await checks.keep(self.executor.asker(run, event, ""), "", text, "THE OWNER'S BRIEF"))
+        learned = await checks.keep(self.executor.asker(run, event, ""), "", text, "THE OWNER'S BRIEF")
+        with self.store.whole():  # half a brief would pass for the whole one after a restart
+            self._apply(run, event, learned)
 
     async def _apply_change(self, run: dict[str, Any], event: dict[str, Any], payload: dict[str, Any]) -> str:
         """The facts change before any agent runs again. Until this is done, nothing goes out to a prospect."""
@@ -464,9 +472,10 @@ class Engine:
                 changes = {"set": [{"section": "rules", "id": f"change-{event['event_id']}", "value": {"text": f"The owner changed this on {event['virtual_now'][:10]}: {text_of(payload)[:1500]}",
                                                                                                     "said_by": "owner", "unsettled": bool(money)}}], "remove": [], "summary": ""}
                 self.trace.write(run, event, "kept_in_the_owners_words", error=str(exc)[:400])
-            self._apply(run, event, changes)
-            self.store.put(run["run_id"], "work", "owner", f"change:{event['event_id']}", {"text": changes["summary"] or text_of(payload)[:500]},
-                           source=event["event_id"], at=run["virtual_now"])
+            with self.store.whole():
+                self._apply(run, event, changes)
+                self.store.put(run["run_id"], "work", "owner", f"change:{event['event_id']}", {"text": changes["summary"] or text_of(payload)[:500]},
+                               source=event["event_id"], at=run["virtual_now"])
         calls = "\n".join(f"- {c['subject']}: {c['slot']} ({c['how']})" for c in calls_that_stand(self.store, run["run_id"], run["virtual_now"]))
         if calls:
             calls = ("\nCalls that stand now:\n" + calls + "\nIf the change closes a time one of them is on, give the conversation agent the task to take that call off it in this piece of work: "
@@ -583,7 +592,8 @@ class Engine:
             left = self._leave_out(run_id, subject, found["do_not_contact"], body, event, run["virtual_now"])
             for key, value in found["facts"].items():
                 if key not in ("opted_out", "company_ids", "not_before") and not key.startswith("approved:"):
-                    self.store.put(run_id, "prospect", subject, key, value, source=f"their message {event['event_id']}", at=run["virtual_now"])
+                    # "call_time: Tuesday would do" is what they said, not when the call is: the calendar has that
+                    self.store.put(run_id, "prospect", subject, f"said about {key}"[:60] if kept_elsewhere(key) else key, value, source=f"their message {event['event_id']}", at=run["virtual_now"])
             await self._record_opt_outs(run, event)
             await self._record_colleague(run, event, world, body)
             self.trace.write(run, event, "mail_read", agent="reader", subject=subject, **{k: found[k] for k in ("opt_out", "instruction", "intent", "summary", "not_before", "silent", "order_stands", "do_not_contact")})

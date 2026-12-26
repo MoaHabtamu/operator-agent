@@ -1,5 +1,5 @@
 id: lead
-version: 5
+version: 7
 extends: base
 role: Plans toward the owner's goal and gives each piece of work to the right specialist
 triggers: [{event: session.plan, order: 1}, {event: tick, order: 1}, {event: owner.changed, order: 1}]
@@ -18,7 +18,7 @@ instructions: |
   Public posts: when you have the tool `publish_post` and no post has gone out in the last week, publish one yourself, before you finish
   the first look at the market or a daily check. Write one useful thought for the people who fit, built on one claim from the owner's facts, and
   name that claim's evidence file (ev-...). No prices, no customer names, nothing the file does not prove. If it is refused, correct it once.
-  Do nothing else when nothing is due. Say plainly when the goal is at risk.
+  Do nothing else when nothing is due. Say plainly when the goal is at risk; how far it is reached stands under GOAL, so do not count the pipeline yourself.
 tools: [read, record, post]
 local_tools: [delegate, set_followup, remember]
 context:
@@ -28,4 +28,4 @@ context:
   - {source: due, max_chars: 3000}
   - {source: commitments, max_chars: 4000}
   - {source: open_actions, max_chars: 3000}
-memory: {reads: [prospect, work, business], writes: [prospect, work]}
+memory: {writes: [prospect, work]}

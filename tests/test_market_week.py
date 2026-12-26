@@ -7,11 +7,11 @@ import json
 from typing import Any
 
 from fakes import FACTS, S, Script, event, settled, start
-from operator_agent.adapter import Adapter, _side
+from operator_agent import adapter, executor
+from operator_agent.adapter import Adapter
 from operator_agent.config import Config
 from operator_agent.context import contact
 from operator_agent.engine import Engine
-from operator_agent.executor import _names_a_slot
 from operator_agent.relay import Relay
 from operator_agent.world import WorldError
 
@@ -849,7 +849,7 @@ def test_only_a_time_of_the_calendar_settles_a_call():
     for text, yes in (("Your call is booked for Saturday 26 December, 14:30 UTC.", True), ("How about Sunday at 9:00 UTC?", True), ("I received your update at 10:15 UTC.", False), ("I received your update at 14:30 UTC.", False), ("Your call: 2026-12-26T14:30:00Z.", True), ("How about Dec 26 at 2:30 pm UTC?", True), ("Sunday, 9 am?", True),
                       ("What about Tuesday 26 January, 14:30 UTC?", False), ("Saturday 26 December at 2:30 am", False),
                       ("On 26 December we close at 18:00.", False), ("A Product A pilot is $4,000.", False)):
-        assert _names_a_slot(text, slots) is yes, text
+        assert executor._names_a_slot(text, slots) is yes, text
 
 
 def test_a_calendar_that_was_read_but_led_to_nothing_is_taken_up_once_more(tmp_path):
@@ -882,9 +882,9 @@ def test_a_calendar_that_was_read_but_led_to_nothing_is_taken_up_once_more(tmp_p
 
 def test_who_counts_as_one_of_the_owners_people():
     ours = {"verified delivery inc."}
-    assert {_side(r, "", "verified delivery inc.", ours) for r in ("owner", "ops-lead", "finance")} == {"owner"} and _side("owner", "", "", ours) == "owner"
-    assert {_side(r, lead, c, ours) for r, lead, c in (("lead-developer", "", "elsewhere"), ("journalist", "", ""), ("product-owner", "", "elsewhere"), ("contractor", "c5", "elsewhere"), ("lead", "", ""))} == {"prospect"}
-    assert _side("ops-lead", "", "", set()) == "owner" and _side("journalist", "", "", set()) == "prospect"
+    assert {adapter._side(r, "", "verified delivery inc.", ours) for r in ("owner", "ops-lead", "finance")} == {"owner"} and adapter._side("owner", "", "", ours) == "owner"
+    assert {adapter._side(r, lead, c, ours) for r, lead, c in (("lead-developer", "", "elsewhere"), ("journalist", "", ""), ("product-owner", "", "elsewhere"), ("contractor", "c5", "elsewhere"), ("lead", "", ""))} == {"prospect"}
+    assert adapter._side("ops-lead", "", "", set()) == "owner" and adapter._side("journalist", "", "", set()) == "prospect"
 
 
 def test_a_lead_is_handed_to_the_owner_once_whatever_the_reason(tmp_path):
@@ -1125,5 +1125,40 @@ def test_other_worlds_pass_through_unchanged(tmp_path):
         e = Engine(Config(state_dir=tmp_path / "state"), model=Script(), connect=lambda _: Adapter(world))
         await start(e)
         assert json.dumps(e.status()["state"]) == '"idle"'
+        await e.close()
+    asyncio.run(go())
+
+
+def test_the_simulated_owner_stops_an_order_only_when_the_order_is_to_be_stopped():
+    """A question that quotes a customer's example with the word "cancel" stopped a real order once (`traces/second-run/v9-first/`, apr-12)."""
+    import importlib.util
+    from pathlib import Path
+    from types import SimpleNamespace
+
+    spec = importlib.util.spec_from_file_location("sales_market", Path(__file__).resolve().parents[1] / "market" / "world.py")
+    sales_market = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(sales_market)
+
+    def ask(text):
+        orders = {"ord-3": {"person_id": "ellen", "state": "live"}}
+        noor = SimpleNamespace(script={"approvals": {"discount_max_percent": 10, "refuse_above": "No."}}, people={"ellen": {"company": "Quarry Homes"}}, orders=orders, _known=lambda _: [], note=lambda *_, **__: None)
+        sales_market.Market.approve(noor, {"person_id": "ellen", "kind": "other", "text": text, "approval_id": "apr-1"})
+        return orders["ord-3"]["state"]
+
+    assert ask("Ellen (order ord-3) asked what the service did with her example 3 (cancel The Barn, paid 1,200 USD). May I pass it on?") == "live"
+    assert ask("Ellen asks us to stop order ord-3. May I?") == "stopped"
+
+
+def test_an_owner_who_lets_nobody_write_records_binds_the_program_too(tmp_path):
+    """Found by an outside review: the opt-out register was written by the program without looking at the owner's word on records."""
+    async def go():
+        e, world = sim(tmp_path, Script(conversation=[[MAIL]]))
+        await begin(e)
+        e.store.put("run-1", "business", "tiers", "record", {"tier": "never"}, source="test", at="2026-12-22T09:00:00Z")
+        await event(e, "p2-out", "mail.received", wrote("p2_ops", "p2", "Please opt me out permanently."))
+        await event(e, "tick-1", "tick", {"day": 2}, at="2026-12-26T09:00:00Z")
+        assert not world.did("crm_record_opt_out") and e.store.opted_out("run-1", e.store.known("run-1", "p2_ops"))
+        told = [line for line in (tmp_path / "state" / "owner_notices.jsonl").read_text().splitlines() if "crm_record_opt_out" in line]
+        assert len(told) == 1
         await e.close()
     asyncio.run(go())

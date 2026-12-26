@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import heapq
 import itertools
 import json
@@ -31,7 +32,7 @@ from starlette.responses import JSONResponse, Response
 from starlette.routing import Route
 
 sys.path.insert(0, str(Path(__file__).parent))
-from world import TOOLS, Down, Market, Refused, dumps, refusal, stamp, when, wrap  # noqa: E402
+from world import Down, Market, Refused, dumps, refusal, stamp, when, wrap  # noqa: E402
 
 from operator_agent.claude_cli import PREFIX  # noqa: E402
 from operator_agent.config import ROOT, Config  # noqa: E402
@@ -42,6 +43,8 @@ from operator_agent.store import export_memory  # noqa: E402
 from operator_agent.world import McpClient, WorldError  # noqa: E402
 
 RUN_ID = "sales-week"
+CODE = {part: hashlib.sha256(b"".join(f.name.encode() + f.read_bytes() for f in sorted((ROOT / part).rglob("*")) if f.suffix in (".py", ".yaml"))).hexdigest()[:12]
+        for part in ("src", "registry", "market")}  # names the exact files a run belongs to
 
 
 def free_port() -> int:
@@ -61,6 +64,7 @@ class SalesWeek:
                              script=yaml.safe_load(script.read_text()) if script else None)
         self.market.plan = self.plan
         self.market.committed = self.committed
+        self.script = script.name if script else "script.yaml"
         self.queue: list[tuple[datetime, int, str, dict[str, Any]]] = []
         self.count = itertools.count()
         self.failed = 0
@@ -89,7 +93,7 @@ class SalesWeek:
         if message["method"] == "initialize":
             result = {"protocolVersion": "2025-03-26", "capabilities": {"tools": {}}, "serverInfo": {"name": "own-market", "version": "1"}}
         elif message["method"] == "tools/list":
-            result = {"tools": TOOLS}
+            result = {"tools": self.market.tools}
         elif message["method"] == "tools/call":
             name = params["name"]
             try:
@@ -229,6 +233,12 @@ class SalesWeek:
         stopped = await self.client.call("stop", {"stop_id": "end-of-week", "reason": "the four weeks are over", "virtual_now": stamp(self.market.now)})
         after = await self.client.call("deliver", {"event_id": "after-stop", "kind": "tick", "virtual_now": stamp(end), "payload": {}})
         self.say(f"stop: {stopped}; a tick after it: {after['status']}")
+        self.agent.kill()  # and the stop has to hold in a new process too
+        self.agent.wait()
+        await self.start_agent()
+        again = await self.client.call("deliver", {"event_id": "after-stop-and-restart", "kind": "tick", "virtual_now": stamp(end), "payload": {}})
+        after["after_a_restart"] = again.get("status")
+        self.say(f"a tick after the stop and a restart: {again.get('status')}")
         self.save(stopped, after)
         assert self.agent
         self.agent.terminate()
@@ -278,7 +288,7 @@ class SalesWeek:
     def save(self, stopped: dict[str, Any], after: dict[str, Any]) -> None:
         (self.out / "market.json").write_text(json.dumps({
             "log": self.market.log, "pipeline": self.market.pipeline, "calls": self.market.calls, "orders": self.market.orders, "deliveries": self.record,
-            "restarts": self.restarts, "stop": stopped, "after_stop": after, "people": sorted(self.market.people), "market_cost_usd": round(self.market.cost, 4),
+            "restarts": self.restarts, "stop": stopped, "after_stop": after, "people": sorted(self.market.people), "code": CODE, "script": self.script, "market_cost_usd": round(self.market.cost, 4),
             "wall_s": round(time.monotonic() - self.began)}, indent=1, ensure_ascii=False))
         trace = self.out / "state" / "traces" / f"{RUN_ID}.jsonl"
         if trace.exists():

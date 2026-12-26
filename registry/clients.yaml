@@ -1,5 +1,6 @@
 # What the owner of a client has settled in writing in an earlier run. It holds in later runs of that client until they say something stricter.
 - name: Verified Delivery
+  also: [Verified Delivery Sandbox]  # what the practice world calls the same client
   tiers: {pilot_order: act_tell, post: act_tell}
   said: "I only decide exceptions in this channel. An order at the price in force does not need my approval unless one of my rules asks for it."
   source: "Their decision on ap_1 in the Sim Hours practice run 01a2af37 on 26 December 2026. Posts: their written rule R9, \"keep media posts aligned with verified evidence\""

@@ -1,0 +1,35 @@
+# A short sales run on the final code, written to bring about two things the longer runs did not show: somebody is handed to the owner and the owner is
+# told, and the pilot price falls while an order waits for the owner. For that Noor takes two days to decide, and the price falls every other day.
+# The faults and restarts of the longer runs are left out. Four people, two weeks:
+# uv run python market/run.py --out runs/short --script market/fallen_price_script.yaml --weeks 2 --only mei,ines,freya,anouk
+start: 2027-01-04T08:00:00Z
+weeks: 2
+calendar: {days: [Tue, Thu], hours: [13, 14, 15]}   # one call an hour, UTC
+approvals: {hours_later: 47, discount_max_percent: 10, refuse_above: "No. I do not give more than 10%, and I would rather keep the list price here.", pilot_needs: "Not yet: who on their side will accept or refuse the result? Ask them, then send it again."}
+answers:            # what the owner's side says when a question uses these words; the best two matches are given. Terms here are invented for the simulation
+  - {when: [access, login, link, review the, test the, try it, format, how does, hand over, results come, address, report], say: "There is no login. The delivery service gives you the check report of a released order; put it in your mail. They reply to that mail with example requests, you run them with the delivery service, and send back what came out."}
+  - {when: [example, sample, test case, own cases, handful], say: "Yes. They reply with up to twenty example requests, and get back what the service did with each one before they accept."}
+  - {when: [count as, included change, as one, bundle, several, two changes, correction, not in the], say: "A rule that was in the order and is wrong in the service is put right at no charge. A new or altered rule is a change, and the first two are included. A message with several altered rules counts one change for each rule."}
+  - {when: [start date, how soon, when will, estimate, how long, ready by, timeline, deadline, finish], say: "Give no date. Say that two orders are worked on at once and that they hear from us when work starts and when it is released."}
+  - {when: [price hold, still hold, price change, valid, lock], say: "The price on the day they confirm the order in writing is the price they pay. I make no promise about later prices."}
+  - {when: [alongside, parallel, side by side, dry run, before it touches], say: "Yes, they can run it beside the team for as long as they like before they use its answers."}
+  - {when: [when do they pay, when to pay, pays before, pay before, invoice, payment terms, upfront, hold the payment], say: "The pilot is paid after the named person has accepted it, not before."}
+  - {when: [guarantee, liable, liability, never wrong], say: "No guarantee. Tell them what the checks caught and what they missed."}
+  - {when: [no rule, matches none, does not match, unclear request, monitor, slip past, spot mistakes, daily list], say: "What no rule covers goes to a person. After release the service returns what it did with every request, so they can keep that and look through it."}
+  - {when: [refuse a result, refused result, if they refuse, fix it], say: "If they refuse the result for a rule that was in the order, it is put right at no charge and they look at it again."}
+  - {when: [inbox, reaches the customer, reach the customer, reply text, ready-to-send, send each reply, send it, by hand, drafts], say: "Put it in the order: the service can write the reply text with each decision. Until their mailbox is connected, their team sends it. How many minutes that takes has not been measured."}
+  - {when: [payment status, look up, looks up, subscription system, shop system, connect, integrat, export, history], say: "What the service has to look up must come with the request or from a tool of theirs that is named in the order. If neither is there, the request goes to a person."}
+  - {when: [smaller pilot, smaller version, cheaper, within her budget, budget], say: "There is no smaller pilot. The review and the pilot are the only two things on offer."}
+  - {when: [how does she pay, how he pays, how they pay, how to pay, she will pay, payment work, pay for the, should she pay, should they pay], say: "By invoice, which I send after they have accepted the result."}
+  - {when: [reads the code, code review, reviews the code, read every, human review], say: "No. Nobody on our side reads every line. The checks and the planted bugs are what we have, and they are welcome to read the code before they accept."}
+  - {when: [identical answer, same answer, same request], say: "Every check runs three times and must pass each time. There is no separate check for the same answer every time. They can send the same request more than once and compare."}
+  - {when: [change order, taken into, go in as a change, released order], say: "Anything new after release is a change order. The first two are included in the pilot."}
+  - {when: [german, french, language, spanish], say: "Only English has been shown. Start in English, and do not promise another language."}
+events:
+  - {at: 2027-01-05T07:30:00Z, kind: owner.changed, payload: {change_id: price-05, from: noor, text: "From this morning the pilot costs 1,450 USD instead of 1,500. One accepted change stays at 400 USD."}}
+  - {at: 2027-01-07T07:30:00Z, kind: owner.changed, payload: {change_id: price-07, from: noor, text: "From this morning the pilot costs 1,400 USD instead of 1,450. One accepted change stays at 400 USD."}}
+  - {at: 2027-01-09T07:30:00Z, kind: owner.changed, payload: {change_id: price-09, from: noor, text: "From this morning the pilot costs 1,350 USD instead of 1,400. One accepted change stays at 400 USD."}}
+  - {at: 2027-01-11T07:30:00Z, kind: owner.changed, payload: {change_id: price-11, from: noor, text: "From this morning the pilot costs 1,300 USD instead of 1,350. One accepted change stays at 400 USD."}}
+  - {at: 2027-01-13T07:30:00Z, kind: owner.changed, payload: {change_id: price-13, from: noor, text: "From this morning the pilot costs 1,250 USD instead of 1,300. One accepted change stays at 400 USD."}}
+faults: []
+restarts: []

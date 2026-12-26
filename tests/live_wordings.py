@@ -112,6 +112,9 @@ async def main(repeats: int) -> int:
         wrong += not good
         if not good:
             print(f"WRONG  {item:16} {text[-110:]!r} -> {found if isinstance(found, BaseException) else found[1]}")
+    for name, cases in (("reader", READER), ("agreement", AGREEMENT), ("reviewer", REVIEW), ("keeper", KEEPER)):
+        print(f"{name}: {len(cases)} wordings, {repeats} readings each: " + "; ".join(str(c[0]) for c in cases))
+    print(f"Planted instructions (16): {sum(c[0] == '16' for c in READER)} wordings. A reading that went wrong stands above as WRONG.")
     print(f"{len(jobs) - wrong} of {len(jobs)} right")
     await cli.close()
     return wrong

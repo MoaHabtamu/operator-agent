@@ -1,5 +1,5 @@
 id: conversation
-version: 12
+version: 13
 extends: base
 role: Answers people who wrote to us, truthfully, and moves them to a call, a pilot or a clean no
 triggers: [{event: mail.received, order: 1}, {event: call.updated, order: 1}]
@@ -52,4 +52,4 @@ context:
   - {source: thread, max_chars: 9000}
   - {source: commitments, max_chars: 2500}
   - {source: open_actions, max_chars: 2000}
-memory: {reads: [prospect, business, work], writes: [prospect, work]}
+memory: {writes: [prospect, work]}

@@ -2,12 +2,15 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
+import re
 import sqlite3
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
-from typing import Any
+from typing import Any, Iterator
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS runs(run_id TEXT PRIMARY KEY, input TEXT NOT NULL, answer TEXT NOT NULL, state TEXT NOT NULL,
@@ -58,6 +61,20 @@ class Store:
     def run(self, sql: str, *args: Any) -> int:
         return self.db.execute(sql, args).lastrowid or 0
 
+    @contextmanager
+    def whole(self) -> Iterator[None]:
+        """All of it is written or none of it, also when the process dies in between. One inside another belongs to the outer one."""
+        if self.db.in_transaction:
+            yield
+            return
+        self.db.execute("BEGIN IMMEDIATE")
+        try:
+            yield
+            self.db.execute("COMMIT")
+        except BaseException:
+            self.db.execute("ROLLBACK")
+            raise
+
     # Memory: an entry is never edited. A newer one replaces it and keeps its source and time.
     def put(self, run_id: str, scope: str, subject: str, key: str, value: Any, *, source: str, at: str) -> int:
         text = json.dumps(value, ensure_ascii=False, sort_keys=True)
@@ -67,18 +84,13 @@ class Store:
         )
         if live and live["value"] == text:
             return int(live["id"])
-        self.db.execute("BEGIN IMMEDIATE")
-        try:
+        with self.whole():
             new = self.run(
                 "INSERT INTO memory(run_id,scope,subject,key,value,source,virtual_now,written_at) VALUES(?,?,?,?,?,?,?,?)",
                 run_id, scope, subject, key, text, source, at, now(),
             )
             if live:
                 self.run("UPDATE memory SET replaced_by=? WHERE id=?", new, live["id"])
-            self.db.execute("COMMIT")
-        except BaseException:
-            self.db.execute("ROLLBACK")
-            raise
         return new
 
     def drop(self, run_id: str, scope: str, subject: str, key: str, *, source: str, at: str) -> bool:
@@ -110,22 +122,55 @@ class Store:
         return [json.loads(r["value"]) for r in found]
 
     def forget(self, run_id: str, subject: str) -> int:
-        """Erase a person: what is remembered, what both sides wrote, and the transcripts of the work on them. What stays is that they
-        opted out, so it can still be honoured, and that a message or order was sent, without its words, so that nothing is sent twice."""
-        self.db.execute("BEGIN IMMEDIATE")
-        try:
+        """Erase a person: what is remembered, what both sides wrote, and the transcripts of the work on them, with those of the lead and of research,
+        which name everyone. What stays is that they opted out, without their words, the addresses by which that is honoured, that a message was sent,
+        without its text, and which product an order was for, so that nothing is sent twice. The summaries of events that concern nobody in particular are emptied too: they name
+        people. In what is kept about others, such as a colleague's messages, the person's name is taken out."""
+        called = self._names(run_id, subject)
+        with self.whole():
+            orders = {r["key"]: order_mark(json.loads(r["args"])) for r in self.rows(
+                "SELECT key,args FROM actions WHERE run_id=? AND subject=? AND kind='pilot_order' AND status NOT IN ('held','retry','started')", run_id, subject)}
             count = self.db.execute(
                 "UPDATE memory SET value='null', source='forgotten', forgotten_at=? "
                 "WHERE run_id=? AND scope IN ('prospect','work') AND subject=? AND key!='opted_out' AND forgotten_at IS NULL",
                 (now(), run_id, subject)).rowcount
-            self.run("UPDATE events SET payload='{}', summary='' WHERE run_id=? AND subject=? AND status='done'", run_id, subject)
-            self.run("UPDATE actions SET args='{}', result=NULL WHERE run_id=? AND subject=? AND status NOT IN ('held','retry','started')", run_id, subject)
-            self.run("UPDATE agent_runs SET messages='[]', result='' WHERE run_id=? AND subject=? AND status='done'", run_id, subject)
-            self.db.execute("COMMIT")
-        except BaseException:
-            self.db.execute("ROLLBACK")
-            raise
+            for row in self.rows("SELECT id, value FROM memory WHERE run_id=? AND scope='prospect' AND subject=? AND key='opted_out' AND value IS NOT NULL", run_id, subject):
+                stands = (json.loads(row["value"]) or {}).get("order_stands") is True
+                self.run("UPDATE memory SET value=? WHERE id=?", json.dumps({"order_stands": True} if stands else {}), row["id"])
+            self.run("UPDATE events SET payload='{}', summary='', answer=json_set(answer, '$.summary', '') WHERE run_id=? AND subject=? AND status='done'", run_id, subject)
+            self.run("UPDATE events SET summary='', answer=json_set(answer, '$.summary', '') WHERE run_id=? AND subject='' AND status='done'", run_id)
+            self.run("UPDATE events SET payload='{}' WHERE run_id=? AND kind LIKE '%.ignored'", run_id)  # a second copy of a mail is kept under nobody's name
+            self.run("UPDATE actions SET args='{}', result=NULL, reason=CASE WHEN reason LIKE 'decided in %' THEN reason ELSE '' END WHERE run_id=? AND subject=? AND status NOT IN ('held','retry','started')", run_id, subject)
+            self.run("UPDATE agent_runs SET messages='[]', result='' WHERE run_id=? AND subject IN (?, '') AND status='done'", run_id, subject)
+            # finished work on others is never read again, so a transcript in which this person stands, for example in a list of everybody, is emptied whole
+            self.run("UPDATE agent_runs SET messages='[]' WHERE run_id=? AND status='done' AND instr(messages, ?) > 0", run_id, subject)
+            for key, mark in orders.items():
+                self.run("UPDATE actions SET args=? WHERE key=?", json.dumps(mark), key)
+            if called:
+                self.db.create_function("without", 1, lambda text: called.sub("[forgotten]", text) if isinstance(text, str) else text)
+                self.run("UPDATE memory SET value=without(value) WHERE run_id=? AND scope!='business' AND subject!=?", run_id, subject)
+                self.run("UPDATE events SET payload=without(payload), summary=without(summary), answer=without(answer) WHERE run_id=? AND status='done' AND kind!='owner.changed'", run_id)
+                self.run("UPDATE actions SET args=without(args), result=without(result), reason=without(reason) WHERE run_id=? AND subject!=? AND status NOT IN ('held','retry','started')", run_id, subject)
+                self.run("UPDATE agent_runs SET messages=without(messages), result=without(result) WHERE run_id=? AND status='done'", run_id)
         return count
+
+    def _names(self, run_id: str, subject: str) -> re.Pattern[str] | None:
+        """The names of a person, to take out of what is kept about others. A first name counts only if nobody else in the run has it."""
+        found: dict[str, set[str]] = {}
+        for r in self.rows("SELECT scope,subject,key,value FROM memory WHERE run_id=? AND value IS NOT NULL AND (scope='prospect' AND key IN ('directory','name','contact_name') OR scope='business' AND subject='people')", run_id):
+            value = json.loads(r["value"])
+            name = " ".join(str((value.get("name") if isinstance(value, dict) else value) or "").split())
+            if 2 < len(name) < 60:
+                found.setdefault(r["subject"] if r["scope"] == "prospect" else "", set()).add(name)
+        mine, others = found.pop(subject, set()), {word for names in found.values() for n in names for word in (n, n.split()[0])}
+        words = {n for n in mine if n not in others} | {n.split()[0] for n in mine if len(n.split()[0]) > 2} - others
+        words |= {r["alias"] for r in self.rows("SELECT alias FROM aliases WHERE run_id=? AND subject=? AND alias LIKE '%@%'", run_id, subject)}
+        return re.compile(r"(?:(?<!\w)|(?<=\\[nrt]))(?:" + "|".join(re.escape(w) for w in sorted(words, key=len, reverse=True)) + r")(?!\w)") if words else None
+
+    def naming(self, run_id: str, words: list[str]) -> dict[str, int]:
+        """How many rows of each table still hold one of these words. To check a forgetting with."""
+        tables = {"memory": "value", "events": "payload||summary||COALESCE(answer,'')", "actions": "args||reason||COALESCE(result,'')", "agent_runs": "messages||COALESCE(result,'')", "aliases": "alias"}
+        return {t: self.one(f"SELECT COUNT(*) n FROM {t} WHERE run_id=? AND ({' OR '.join(f'({text}) LIKE ?' for _ in words)})", run_id, *(f"%{w}%" for w in words))["n"] for t, text in tables.items()}
 
     def facts_version(self, run_id: str) -> int:
         row = self.one("SELECT COALESCE(MAX(id),0) v FROM memory WHERE run_id=? AND scope='business'", run_id)
@@ -181,6 +226,12 @@ class Store:
         if day:
             sql, args = sql + " AND virtual_day=?", [*args, day]
         return float(self.one(sql, *args)["c"])
+
+
+def order_mark(args: dict[str, Any]) -> dict[str, Any]:
+    """What has to stay of an order so that the same one is not placed twice: the product, and a mark of the text instead of the text."""
+    mark = {k: args[k] for k in ("product_id", "product", "kind") if args.get(k)}
+    return {**mark, "text_mark": args.get("text_mark") or hashlib.sha256(str(args.get("request_text") or "").encode()).hexdigest()[:16]}
 
 
 def export_memory(db: Path, run_id: str, folder: Path) -> None:

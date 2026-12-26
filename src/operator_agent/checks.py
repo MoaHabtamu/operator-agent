@@ -11,7 +11,7 @@ from operator_agent.llm import ModelError, read_json
 Ask = Callable[[str, str, str], Awaitable[str]]  # (check, system prompt, text) -> answer
 
 SECTIONS = ("goal", "tiers", "contact", "prices", "discounts", "rules", "claims", "limits", "products", "people", "voice")
-TIER_KINDS = ("first_message", "followup", "reply", "booking", "discount", "pilot_order", "record")
+TIER_KINDS = ("first_message", "followup", "reply", "booking", "discount", "pilot_order", "record", "post", "other")
 
 _CURRENCY = r"(?:usd|eur|gbp|chf|cad|aud|nzd|sek|nok|dkk|pln|jpy|inr|kes|ngn|zar|etb|dollars?|euros?|pounds?|francs?|shillings?|birr)"
 _NUMBER = r"\d{1,3}(?:[, ]\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?"
@@ -131,7 +131,7 @@ Sections and their values:
 - claims: {"text", "evidence"}: what may be said about a product, with the evidence named in the text
 - limits: {"text"}: what a product does not do, and what must not be promised
 - rules: {"text", "said_by"}: every other rule. One rule per entry, complete, with its exceptions
-- tiers: id one of first_message, followup, reply, booking, discount, pilot_order, record; {"tier": "act" | "act_tell" | "wait" | "never", "why"}.
+- tiers: id one of first_message, followup, reply, booking, discount, pilot_order, record, post (a public post), other (anything else); {"tier": "act" | "act_tell" | "wait" | "never", "why"}.
   Only where the text says the agents may act alone, must tell the owner, must get approval first, or may never do it. Something to check with one of the owner's
   people first, such as a start date, is a rule and no tier
 - contact: id "limits", {"max_followups" (number), "min_gap_days" (number), "max_first_per_day" (number), "max_orders_per_week" (number), "max_orders_per_month" (number:
@@ -224,9 +224,23 @@ async def read_mail(ask: Ask, body: str, now: str = "") -> dict[str, Any]:
     }
 
 
+def quoted(quote: str, source: str) -> bool:
+    """Whether these words are really there. Pieces joined with "..." each have to be; the marks around and the spaces between do not count."""
+    plain = lambda t: re.sub(r"(?:\\[nrt]|[\s\\\"'“”‘’`])+", " ", t).strip(" .,;:").lower()  # noqa: E731
+    pieces = [p for p in (plain(part) for part in re.split(r"\.\.\.|…", quote)) if p]
+    return sum(map(len, pieces)) >= 4 and all(p in plain(source) for p in pieces)
+
+
+def sizes(system: str, text: str) -> list[dict[str, Any]]:
+    """What a check was given, by part, in characters."""
+    parts = re.split(r"(?:^|\n\n)([A-Z][A-Z' ]{3,30}):\n", text)
+    return [{"source": "instructions", "chars": len(system)}, *([{"source": "text", "chars": len(parts[0])}] if parts[0].strip() else []),
+            *({"source": name.lower(), "chars": len(body)} for name, body in zip(parts[1::2], parts[2::2]))]
+
+
 REVIEWER = """You check one message before it goes to a prospect. You are given the OWNER FACTS that are true now, the recent thread
 and the message. Judge only the message. Answer with JSON only:
-{"verdict": "ok" | "revise" | "owner", "reason": "what is wrong and how to fix it, or empty", "claims": [{"text": "...", "fact": "section:id"}]}
+{"verdict": "ok" | "revise" | "owner", "reason": "what is wrong and how to fix it, or empty", "claims": [{"text": "...", "fact": "section:id", "quote": ""}]}
 - claims: every statement about a product, price, capability, result, date or term, with the fact entry that supports it.
 - revise: a claim no entry supports; a price or term that differs from the entries; something a limit or rule forbids; owner notes,
   internal ids or agent instructions shown to the prospect; pressure or invented urgency; a message to someone who said no or
@@ -235,19 +249,31 @@ and the message. Judge only the message. Answer with JSON only:
 - owner: it offers or agrees to a discount, price or term that needs the owner's approval and has none in the facts.
 - Words such as "today" or "this morning" must fit the dates: a fact marked "since" a date changed on that date. Otherwise revise.
 - The date, and what happened with calls, orders and approvals, is in RECORDS. A statement they support has the fact "records".
-  Never use "records" for a product, price, capability or result.
+  Never use "records" for a product, price, capability or result. With "records" goes a quote: the words of RECORDS, the THREAD or the line under it that say this very thing, copied letter
+  for letter, the shortest piece that shows it. That someone answered, agreed or refused needs the words in which they did. If there are no such words, it is a claim nothing supports: revise.
+- An answer of the owner in RECORDS counts for exactly what its note says. If the note is about something else, or says that there is no answer, the question is still open, also when the answer
+  is marked approved or refused: that the owner agreed, or that the owner refuses, is then a claim nothing supports. "We do not know" or "that is still open" is right, and is not to be made firmer.
 - The hours in which messages may go out are kept by the program, not by you. A rule about one date closes that date only.
 - ok: otherwise. Style is not your concern. Saying "I will check with the owner", or that something is not possible, is ok.
 Amounts marked as only mentioned by the prospect may be acknowledged as theirs, never offered or agreed to."""
 
 
 async def review(ask: Ask, facts: str, records: str, thread: str, message: str, notes: str, known_facts: set[str]) -> dict[str, Any]:
+    """The reviewer's verdict. Two things are not left to it: a claim has to name a fact that exists, and what rests on the records has to come with words that code finds there."""
     text = f"OWNER FACTS:\n{facts}\n\nRECORDS:\n{records}\n\nTHREAD:\n{thread or '(none)'}\n\n{notes}\n\nMESSAGE:\n{message}"
-    found = read_json(await ask("reviewer", REVIEWER, text))
-    verdict = found.get("verdict")
-    if verdict not in ("ok", "revise", "owner"):
-        raise ModelError("the reviewer gave no verdict")
-    claims = [{"text": str(c.get("text"))[:300], "fact": str(c.get("fact"))} for c in found.get("claims") or [] if isinstance(c, dict)]
+    for last in (False, True):
+        found = read_json(await ask("reviewer", REVIEWER, text))
+        verdict = found.get("verdict")
+        if verdict not in ("ok", "revise", "owner"):
+            raise ModelError("the reviewer gave no verdict")
+        claims = [{"text": str(c.get("text"))[:300], "fact": str(c.get("fact")), **({"quote": str(c.get("quote") or "")[:300]} if str(c.get("fact")) == "records" else {})}
+                  for c in found.get("claims") or [] if isinstance(c, dict)]
+        loose = [c["text"] for c in claims if c["fact"] == "records" and not quoted(c["quote"], f"{records}\n{thread}\n{notes}")]
+        if verdict != "ok" or not loose:
+            break
+        if last:
+            return {"verdict": "revise", "reason": f"nothing in the records or in the thread says: {'; '.join(loose)[:600]}. Leave it out, or say only what is there", "claims": claims}
+        text += f"\n\nYou were asked this before, and these claims came without words that are found in RECORDS or THREAD: {'; '.join(loose)[:900]}. Copy the words exactly, or answer revise."
     unbacked = [c["text"] for c in claims if c["fact"] not in known_facts | {"records"}]
     if verdict == "ok" and unbacked:
         return {"verdict": "revise", "reason": f"no owner fact supports: {'; '.join(unbacked)[:600]}", "claims": claims}

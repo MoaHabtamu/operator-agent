@@ -33,7 +33,6 @@ class ContextSource(Strict):
 
 
 class MemoryScopes(Strict):
-    reads: list[Literal["prospect", "work", "business"]] = []
     writes: list[Literal["prospect", "work", "business"]] = []
 
 
@@ -143,7 +142,8 @@ class RuleRecord(Strict):
 class ClientRecord(Strict):
     """What a client's owner has settled in writing in an earlier run, and still holds in the next one."""
 
-    name: str  # found in the client name of a run
+    name: str  # the whole client name of a run, without a legal form such as Inc.
+    also: list[str] = []  # other whole names of the same client
     tiers: dict[str, Tier]
     said: str
     source: str

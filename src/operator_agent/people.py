@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from typing import Any
 
@@ -168,6 +169,64 @@ def _deep_body(value: Any, depth: int = 0) -> str:
 
 _ID_NAMES = ("personid", "contactid", "leadid", "prospectid", "id", "person")
 _MAIL_NAMES = ("email", "emailaddress", "mail", "mailaddress", "workemail", "address")
+
+
+# What the calendar, the orders, the record and the owner's facts already say. A note under such a name would be a second place for it, and it gets old.
+_KEPT_ELSEWHERE = re.compile(r"(?:(?:pipeline_)?stage|status|(?:call|meeting|order|pilot|project|delivery)(?:_(?:time|date|status|state|booked|scheduled|outcome|result|confirmation|id))?|ordered|price(?:_told|_change|_quoted)?|follow_?up"
+                             r"|(?:current|latest|present|new|overall)_(?:stage|status|state|price)|(?:call|order|pilot|project|delivery|start_date)_(?:agreed|confirmed|approved|yes|go_ahead|placed|released|accepted|current|status))")
+
+
+def kept_elsewhere(key: str) -> bool:
+    return bool(_KEPT_ELSEWHERE.fullmatch(re.sub(r"\W+", "_", key.strip().lower())))
+
+
+def on_record(store: Store, run_id: str, subject: str) -> str:
+    """Stage, call and orders of a person, read from what was done and what the services reported. Nobody writes this down a second time."""
+    stage, call, orders = "", "", {}
+    for r in store.rows("SELECT kind,tool,args,result,virtual_now FROM actions WHERE run_id=? AND subject=? AND status='done' AND kind IN ('record','booking','pilot_order') ORDER BY num", run_id, subject):
+        args, result = json.loads(r["args"]), _object(r["result"])
+        if r["kind"] == "record" and args.get("stage"):
+            stage = f"stage {args['stage']} (written {r['virtual_now'][:10]})"
+        elif r["kind"] == "booking":
+            call = f"call {'cancelled' if 'cancel' in r['tool'] else 'booked for ' + str(args.get('slot') or args.get('start') or args.get('start_at') or 'a time in the calendar')}"
+        elif r["kind"] == "pilot_order":
+            orders[str(result.get("order_id") or r["virtual_now"])] = [str(args.get("product_id") or args.get("product") or "order"), "a change, " if args.get("kind") == "change" else "", f"ordered {r['virtual_now'][:10]}"]
+    for r in store.rows("SELECT kind,payload,virtual_now FROM events WHERE run_id=? AND subject=? AND kind IN ('call.updated','delivery.updated') ORDER BY seq", run_id, subject):
+        said = _object(r["payload"])
+        state = str(said.get("status") or said.get("state") or "")
+        if state and r["kind"] == "call.updated" and state not in ("booked", "rescheduled"):
+            call = f"call {state} (told {r['virtual_now'][:10]})"
+        elif state and str(said.get("order_id")) in orders:
+            orders[str(said["order_id"])][2] = f"{state} since {r['virtual_now'][:10]}"
+    return "; ".join([p for p in (stage, call) if p] + [f"{what}: {change}{state}" for what, change, state in orders.values()])
+
+
+def _object(text: str | None) -> dict[str, Any]:
+    try:
+        found = json.loads(text or "{}")
+    except ValueError:
+        return {}
+    return found if isinstance(found, dict) else {}
+
+
+def only_theirs(store: Store, run_id: str, about: str, found: Any) -> Any:
+    """What a specialist gets of a list of everybody: the person it works on and others at that person's company. The rest is left out and counted."""
+    if not isinstance(found, dict) or not about:
+        return found
+    company = lambda who: {str(c).strip().lower() for m in store.memory(run_id, "prospect", who) if m["key"] in ("directory", "company_ids")  # noqa: E731
+                           for c in (m["value"] if isinstance(m["value"], list) else [m["value"].get("company"), m["value"].get("company_id"), m["value"].get("lead_id")] if isinstance(m["value"], dict) else []) if c}
+    out, mine = dict(found), company(about)
+    for name, rows in found.items():
+        if not isinstance(rows, list) or not all(isinstance(r, dict) for r in rows):
+            continue
+        named = [next((s for k, v in r.items() if re.sub(r"[^a-z]", "", str(k).lower()) in _ID_NAMES and isinstance(v, (str, int)) and (s := store.known(run_id, str(v)))), "") for r in rows]
+        if not any(named):
+            continue  # not a list of people, or nobody knows yet who any of them is
+        # An entry that nobody can place stays only while it may still be this person's own, or when it names their company.
+        kept = [r for r, who in zip(rows, named) if who == about or (mine & company(who) if who else about not in named or mine & {str(v).strip().lower() for v in r.values()})]
+        if len(kept) < len(rows):
+            out[name], out["left_out"] = kept, f"{len(rows) - len(kept)} entries that are not about this person or their company"
+    return out
 
 
 def listed_people(found: Any, depth: int = 0) -> list[tuple[str, str, dict[str, Any]]]:

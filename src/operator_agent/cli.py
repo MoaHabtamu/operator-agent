@@ -68,9 +68,8 @@ def main() -> None:
         if args.command == "resume":
             print("resumed" if asyncio.run(engine.resume()) else "nothing to resume")
         else:
-            run = engine._run()
-            who = engine.store.known(run["run_id"], args.person) if run else ""
-            print(f"erased {engine.store.forget(run['run_id'], who)} entries" if run and who else "nobody by that name")
+            found = [(r["run_id"], who) for r in engine.store.rows("SELECT run_id FROM runs") if (who := engine.store.known(r["run_id"], args.person))]  # in every run
+            print(f"erased {sum(engine.store.forget(*one) for one in found)} entries. Copies outside the database, such as the trace and exported memory, are yours to delete" if found else "nobody by that name")
 
 
 if __name__ == "__main__":

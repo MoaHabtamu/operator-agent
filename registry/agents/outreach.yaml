@@ -1,5 +1,5 @@
 id: outreach
-version: 3
+version: 4
 extends: base
 role: First messages and follow-ups that lead to a qualified call
 triggers: []
@@ -15,4 +15,4 @@ context:
   - {source: subject_memory, max_chars: 5000}
   - {source: thread, max_chars: 6000}
   - {source: commitments, max_chars: 2000}
-memory: {reads: [prospect, business], writes: [prospect, work]}
+memory: {writes: [prospect, work]}
