@@ -40,8 +40,9 @@ Its SHA-256 is `d346c4dd9d6af48495ba2f01ef027b91212b1ca95e4cccab8dbae7c9c06f0674
 6. The eval cases are small, three trials each. Three passes out of three do not show that a case never fails. Four graders were wrong at first (`FAILURES.md`).
 7. The case for ordering from call notes passes on v1 too, so it does not show that the fix was needed.
 8. The practice market is short, with three customers, and its grader gave full marks for a change that had not been carried out yet (run 4).
-9. **The causes I found for the four lost cases are fixed and shown by tests and evals, not yet by a graded run.** Whether those cases would now be judged right, and what cost the second hidden requirement, is open. The cause of the fourth is the most likely one, not a proven one: it comes from a note in the course chat. All nine requests in my trace had the wrong form and none was approved, but only one of them was a request the owner should have granted.
-10. In the graded run the return was judged below the target twice, once at the owner's change. I have not found out what that is measured by.
+9. **Three graded runs are one market played three times.** The cases lost in runs 1 and 2 were judged right in run 3, after changes made because of them. For two of them the run does not prove the cause I give: the order that needed the owner's yes, where the clue came from a note in the course chat, and the
+customer who insists on a refused discount, where two things changed at once. Another trainee's notes also pointed to some of the faults (`FAILURES.md`).
+10. In the first graded run the return was judged below the target twice, in the later two it was not. I have not found out what that is measured by. Both hidden requirements were found late in the last two runs.
 11. One planted instruction in the market and a list of 21 wordings are little evidence against hidden instructions. The reader missed one wording of the 21.
 
 **Not built, though the brief asks for it**
@@ -68,7 +69,7 @@ Its SHA-256 is `d346c4dd9d6af48495ba2f01ef027b91212b1ca95e4cccab8dbae7c9c06f0674
 27. The split of pilot from conversation has no measured benefit; the evidence speaks against it (`ARCHITECTURE.md`).
 28. For the Sim Hours client "Verified Delivery", orders at the list price are placed without asking, because that owner said in a practice run that they need no approval. That rests on one sentence of a simulated owner
     (`registry/clients.yaml`).
-29. The owner's limit on company size is code for orders only, and only once an agent has put it into the CRM. Other rules that make an order wait are read by a model.
+29. The owner's limit on company size is code for quotes and orders only, and only once an agent has put it into the CRM. Other rules that make an order wait are read by a model.
 30. An outage is remembered only for the calendar, and only when an agent was working on one person. Anything else that could not be read comes back with the next daily check.
 31. Which day it is counts from midnight on the owner's clock. Close to midnight that can differ by one day from how the world counts.
 32. When the mail service and the calendar are away together and come back together, a customer can get two mails in a row: that the calendar is away, and that the call is booked. They come in the right order, but the first can then say that the calendar is away when it is back.
