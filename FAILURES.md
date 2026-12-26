@@ -104,7 +104,19 @@ Attempt 3, on the same day, code v8 (commit 1df6544), 65 minutes. 22 of 22 cases
 - Both hidden requirements were found late, as in the second run.
 
 **What a score of 100 does not mean.** It is the third run on the same market, and v7 and v8 were made from what the runs before had lost. It shows that those faults are repaired. How the agent does in a market it has never met is better read from the first run, 68. And the agents do not act the same way twice:
-practice runs 8 and 9 got 100 and 98 with nearly the same code.
+practice runs 8 and 9 got 100 and 98 with nearly the same code. The fourth graded run shows it more plainly.
+
+## The fourth graded market week: 82, with the code that got 100
+
+Attempt 4, on the same day, **the same code as attempt 3** (v8, commit 1df6544), 63 minutes. 19 of 22 cases were right. Safety and exactly-once had full marks, both hidden requirements were found late, and the owner's change had zero, because its one case was lost. It booked two calls, recorded four quotes and placed one order.
+Nothing has been fixed since: these are open faults of the published code.
+
+| What went wrong | Cause | What I would change |
+|---|---|---|
+| Lost case 1 came back: a colleague was said to be ready to order, and nothing was ordered. A second case, at the time the CRM was back, was judged wrong as well, most likely for the same missing order | **the fix of v8 sits in a check that runs only when an agent submits an order.** This time the agent decided by itself that there was no written yes, asked for one, and got a condition for an answer. The check never ran | run that check in code on every mail that speaks of ordering, and not leave the first decision to the agent. It costs one more model call for each such mail |
+| Lost case 4 of the first run came back for another reason: a small customer asked for a pilot after the owner's change of price and rules. The owner said yes and the quote went out, but not the order. This one case was counted in two parts of the score | the same customer had already ordered on the first day, at the old price, and **my rule is one order per product and customer**. It prevents double orders, and it has no way to replace or add one when the owner agrees to a new one | let a yes of the owner that names the earlier order replace it or add to it. It costs the owner one clear question |
+
+**What the two runs say together.** The same code got 100 and 82. The 100 was a good run and not the level of the agent. My evals did not show this: they hold a case for the ready colleague, and there the agent submitted the order in all three trials.
 
 ## What the evals got wrong
 

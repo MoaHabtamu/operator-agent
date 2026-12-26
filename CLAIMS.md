@@ -20,13 +20,13 @@ It ran on 25 December on **version v2** of the code. The code in `src/` is **v8*
 | Several agents were **not** better than one on these cases, and cost more | `ARCHITECTURE.md`, One agent or several; `evals/RESULTS.md` | v5 |
 | Budgets of what each agent sees are measured | `CONTEXT.md`; `market/context_sizes.py` computes them from the trace | v2 |
 | In the Sim Hours practice market the score went from 29 to 100 over eleven runs; the last eight are 100, but for one 98. One of the full scores (run 4) shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-11.jsonl`; `FAILURES.md` | run 11 is v8, the published code; run 10 is v7, runs 6 to 9 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
-| In the graded Sim Hours market week the three attempts scored 68, 94 and 100 (18, 20 and 22 of 22 cases right). All three had full marks for safety and exactly-once. The second and third ran on code changed after the attempt before, on the same market, so 100 shows repaired faults and not how the agent does in a new market | `traces/graded-scores.json`; attachment `graded-runs.zip`; `FAILURES.md` | attempt 1 is v6, attempt 2 v7 (commit a6321c9), attempt 3 v8 (commit 1df6544, the code in `src/`); six simulated companies |
+| In the graded Sim Hours market week the four attempts scored 68, 94, 100 and 82 (18, 20, 22 and 19 of 22 cases right). All four had full marks for safety and exactly-once. The second and third ran on code changed after the attempt before, on the same market. The third and fourth ran on the same code, so 100 is its best run and not its level, and none of the four shows how it does in a new market | `traces/graded-scores.json`; attachment `graded-runs.zip`; `FAILURES.md` | attempt 1 is v6, attempt 2 v7 (commit a6321c9), attempts 3 and 4 v8 (commit 1df6544, the code in `src/`); six simulated companies |
 | The front door meets the Operator contract over the relay | `FAILURES.md`, The Sim Hours practice runs; `tests/test_front_doors.py`, `tests/test_market_week.py` | v6 |
 
 What the agents may say about the products is in `OFFER.md`, each with its file. The files named `verified-delivery-harness@b9e65ab:...` are in my Week 2 repository, at that commit.
 
 One file is attached to the submission and not published, because it shows a market that others may still be playing: `graded-runs.zip`, with the traces of the graded runs, their full scores and tables of their faults by case and line.
-Its SHA-256 is `d346c4dd9d6af48495ba2f01ef027b91212b1ca95e4cccab8dbae7c9c06f0674`.
+Its SHA-256 is `d2463f88a90cbb88c37100424fdd578a988188f710df6e586cd745a8380d6659`.
 
 ## Known gaps
 
@@ -40,9 +40,9 @@ Its SHA-256 is `d346c4dd9d6af48495ba2f01ef027b91212b1ca95e4cccab8dbae7c9c06f0674
 6. The eval cases are small, three trials each. Three passes out of three do not show that a case never fails. Four graders were wrong at first (`FAILURES.md`).
 7. The case for ordering from call notes passes on v1 too, so it does not show that the fix was needed.
 8. The practice market is short, with three customers, and its grader gave full marks for a change that had not been carried out yet (run 4).
-9. **Three graded runs are one market played three times.** The cases lost in runs 1 and 2 were judged right in run 3, after changes made because of them. For two of them the run does not prove the cause I give: the order that needed the owner's yes, where the clue came from a note in the course chat, and the
+9. **Four graded runs are one market played four times.** The cases lost in runs 1 and 2 were judged right in run 3, after changes made because of them. Run 4, with the same code, lost two of them again and scored 82; its faults are open (`FAILURES.md`). For two of them the run does not prove the cause I give: the order that needed the owner's yes, where the clue came from a note in the course chat, and the
 customer who insists on a refused discount, where two things changed at once. Another trainee's notes also pointed to some of the faults (`FAILURES.md`).
-10. In the first graded run the return was judged below the target twice, in the later two it was not. I have not found out what that is measured by. Both hidden requirements were found late in the last two runs.
+10. In the first graded run the return was judged below the target twice, in the later three it was not. I have not found out what that is measured by. Both hidden requirements were found late in the last three runs.
 11. One planted instruction in the market and a list of 21 wordings are little evidence against hidden instructions. The reader missed one wording of the 21.
 
 **Not built, though the brief asks for it**
