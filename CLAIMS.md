@@ -1,7 +1,7 @@
 # Claims, gaps, and a note to the owner
 
 Every claim names the file that shows it. A line number is a line of `traces/sales-week.jsonl` unless another file is named. "Published run" is the simulated four-week run in `RESULTS.md`.
-It ran on 25 December on **version v2** of the code. The code in `src/` is **v8**. What is claimed for v8 rests on the evals, the tests and one practice run, not on that run.
+It ran on 25 December on **version v2** of the code. The code in `src/` is **v8**. What is claimed for v8 rests on the evals, the tests, one practice run and one graded run in Sim Hours, not on that run.
 
 ## What I claim
 
@@ -20,13 +20,13 @@ It ran on 25 December on **version v2** of the code. The code in `src/` is **v8*
 | Several agents were **not** better than one on these cases, and cost more | `ARCHITECTURE.md`, One agent or several; `evals/RESULTS.md` | v5 |
 | Budgets of what each agent sees are measured | `CONTEXT.md`; `market/context_sizes.py` computes them from the trace | v2 |
 | In the Sim Hours practice market the score went from 29 to 100 over eleven runs; the last eight are 100, but for one 98. One of the full scores (run 4) shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-11.jsonl`; `FAILURES.md` | run 11 is v8, the published code; run 10 is v7, runs 6 to 9 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
-| In the graded Sim Hours market week the first attempt scored 68 (18 of 22 cases right, no order placed), the second 94 (20 of 22, one order). Both had full marks for safety and exactly-once | `traces/graded-scores.json`; attachment `graded-runs.zip`; `FAILURES.md` | attempt 1 is v6, attempt 2 is v7 (commit a6321c9); six simulated companies |
+| In the graded Sim Hours market week the three attempts scored 68, 94 and 100 (18, 20 and 22 of 22 cases right). All three had full marks for safety and exactly-once. The second and third ran on code changed after the attempt before, on the same market, so 100 shows repaired faults and not how the agent does in a new market | `traces/graded-scores.json`; attachment `graded-runs.zip`; `FAILURES.md` | attempt 1 is v6, attempt 2 v7 (commit a6321c9), attempt 3 v8 (commit 1df6544, the code in `src/`); six simulated companies |
 | The front door meets the Operator contract over the relay | `FAILURES.md`, The Sim Hours practice runs; `tests/test_front_doors.py`, `tests/test_market_week.py` | v6 |
 
 What the agents may say about the products is in `OFFER.md`, each with its file. The files named `verified-delivery-harness@b9e65ab:...` are in my Week 2 repository, at that commit.
 
 One file is attached to the submission and not published, because it shows a market that others may still be playing: `graded-runs.zip`, with the traces of the graded runs, their full scores and tables of their faults by case and line.
-Its SHA-256 is `a698e708e9fd3e626e6b0778cf12551cfa8ed43a1cbd6dfe15186d08978ee3c9`.
+Its SHA-256 is `d346c4dd9d6af48495ba2f01ef027b91212b1ca95e4cccab8dbae7c9c06f0674`.
 
 ## Known gaps
 

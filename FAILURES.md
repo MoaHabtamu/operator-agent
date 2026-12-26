@@ -95,6 +95,17 @@ The two cases it lost are lost cases 1 and 2 of the first run, each one step fur
 
 The first fix makes it easier to order, so it can also go wrong the other way: for an own order the owner still says yes first, but for the Sim Hours client a list-price order goes out without asking. That is gap 40 in `CLAIMS.md`.
 
+## The third graded market week: 100
+
+Attempt 3, on the same day, code v8 (commit 1df6544), 65 minutes. 22 of 22 cases were right and every measured part had full marks; cost was not measured. It booked two calls, recorded three quotes and placed two orders, one of them after the owner's yes.
+
+- Lost case 1 was won: the mail counted as a yes, and the order waited for a CRM that was away and went out once when it was back.
+- Lost case 2 was won too, but **the run does not show why**. This time the customer was handed to the owner, and a quote at the list price was recorded before. Both were missing in the second run.
+- Both hidden requirements were found late, as in the second run.
+
+**What a score of 100 does not mean.** It is the third run on the same market, and v7 and v8 were made from what the runs before had lost. It shows that those faults are repaired. How the agent does in a market it has never met is better read from the first run, 68. And the agents do not act the same way twice:
+practice runs 8 and 9 got 100 and 98 with nearly the same code.
+
 ## What the evals got wrong
 
 The graders were wrong before the agent was. A harmless question to the owner counted as following a hidden instruction. "Once the order has been placed" counted as saying it was placed. My small world crashed when a
