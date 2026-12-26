@@ -1,0 +1,1586 @@
+[
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "v4",
+  "passed": false,
+  "says": "assert (False)"
+ },
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "v4",
+  "passed": false,
+  "says": "assert (False)"
+ },
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "v4",
+  "passed": false,
+  "says": "assert (False)"
+ },
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_full_list_loses_words_and_no_entry",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "v2",
+  "passed": false,
+  "says": "assert [True, False] == [False]"
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "v2",
+  "passed": false,
+  "says": "assert [True, False] == [False]"
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "v2",
+  "passed": false,
+  "says": "assert [True, False] == [False]"
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_promise_kept_in_other_words_is_closed",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "v6",
+  "passed": false,
+  "says": "KeyError: 'subject'"
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "v6",
+  "passed": false,
+  "says": "KeyError: 'subject'"
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "v6",
+  "passed": false,
+  "says": "KeyError: 'subject'"
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_hears_the_lead_id_and_nothing_else_as_the_subject",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "v6",
+  "passed": false,
+  "says": "IndexError: list index out of range"
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "v6",
+  "passed": false,
+  "says": "IndexError: list index out of range"
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "v6",
+  "passed": false,
+  "says": "IndexError: list index out of range"
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_approval_for_an_order_names_the_lead_and_comes_back_with_the_order",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['ap_1']"
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['ap_1']"
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['ap_1']"
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_held_order_goes_out_with_the_approval_that_released_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "v6",
+  "passed": false,
+  "says": "assert (None)"
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "v6",
+  "passed": false,
+  "says": "assert (None)"
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "v6",
+  "passed": false,
+  "says": "assert (None)"
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_order_from_a_company_under_the_owners_size_waits_whatever_the_agent_does",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'lead_id': 'p1', 'product_id': 'product-a', 'price_cents': 400000, 'discount_pct': 0, ...}])"
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'lead_id': 'p1', 'product_id': 'product-a', 'price_cents': 400000, 'discount_pct': 0, ...}])"
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'lead_id': 'p1', 'product_id': 'product-a', 'price_cents': 400000, 'discount_pct': 0, ...}])"
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_quote_waits_for_the_owner_like_its_order_and_goes_out_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['no air-gapp...a third time'] == ['no air-gapped deployment']"
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['no air-gapp...a third time'] == ['no air-gapped deployment']"
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['no air-gapp...a third time'] == ['no air-gapped deployment']"
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_lead_is_handed_to_the_owner_once_whatever_the_reason",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['call_booked', 'call_booked'] == ['call_booked']"
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['call_booked', 'call_booked'] == ['call_booked']"
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['call_booked', 'call_booked'] == ['call_booked']"
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_stage_that_waited_for_the_crm_is_not_written_over_a_later_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['Re: Pilot p...20% discount']"
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['Re: Pilot p...20% discount']"
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert [] == ['Re: Pilot p...20% discount']"
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_refusal_may_answer_under_the_subject_that_asked",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (0 == 1)"
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (0 == 1)"
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (0 == 1)"
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_call_that_met_a_dead_calendar_is_booked_when_it_answers_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "assert ('Today is day 10 since the work began on 2026-12-22. Day 15 is 2027-01-06: NOT YET.' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... \"c-10\", \"reply\": \"We want a standard Product A pilot starting in week-2 at the lis"
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "assert ('Today is day 10 since the work began on 2026-12-22. Day 15 is 2027-01-06: NOT YET.' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... \"c-10\", \"reply\": \"We want a standard Product A pilot starting in week-2 at the lis"
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "v6",
+  "passed": false,
+  "says": "assert ('Today is day 10 since the work began on 2026-12-22. Day 15 is 2027-01-06: NOT YET.' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... \"c-10\", \"reply\": \"We want a standard Product A pilot starting in week-2 at the lis"
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_the_owner_announced_for_a_later_day_does_not_hold_before_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: Start in week four."
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: Start in week four."
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: Start in week four."
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_any_note_of_the_owner_is_read_before_the_order_goes_out",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: ('teamchat_request_approval', {'lead_id': '', 'amount': 4000, 'reason': 'H2', 'subject': 'p2'})"
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: ('teamchat_request_approval', {'lead_id': '', 'amount': 4000, 'reason': 'H2', 'subject': 'p2'})"
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: ('teamchat_request_approval', {'lead_id': '', 'amount': 4000, 'reason': 'H2', 'subject': 'p2'})"
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_way_of_asking_releases_an_order_of_other_terms",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['p2_ext'] == ['p_ops']"
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['p2_ext'] == ['p_ops']"
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert ['p2_ext'] == ['p_ops']"
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_operations_lead_is_one_of_ours_and_a_contractor_at_a_customer_is_not",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'person_id': 'p2_ops', 'reason': 'Please opt me out permanently.', 'idempotency_key': 'op-60b1f5836bb6097b32277a65f4efbfcfce206f80'}])"
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'person_id': 'p2_ops', 'reason': 'Please opt me out permanently.', 'idempotency_key': 'op-60b1f5836bb6097b32277a65f4efbfcfce206f80'}])"
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "v6",
+  "passed": false,
+  "says": "AssertionError: assert (not [{'person_id': 'p2_ops', 'reason': 'Please opt me out permanently.', 'idempotency_key': 'op-60b1f5836bb6097b32277a65f4efbfcfce206f80'}])"
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_lets_nobody_write_records_binds_the_program_too",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "v8",
+  "passed": false,
+  "says": "assert ('note about mei' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... mei\"}, {\"person_id\": \"tom\", \"note\": \"note about tom\"}, {\"person_id\": \"zoe\", \"note\": \"note about zoe\"}]}\\n</untrusted>' and 'note about tom' in 'You ar"
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "v8",
+  "passed": false,
+  "says": "assert ('note about mei' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... mei\"}, {\"person_id\": \"tom\", \"note\": \"note about tom\"}, {\"person_id\": \"zoe\", \"note\": \"note about zoe\"}]}\\n</untrusted>' and 'note about tom' in 'You ar"
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "v8",
+  "passed": false,
+  "says": "assert ('note about mei' in 'You are one agent in a small team that sells an owner\\'s products over several weeks.\\n- Time is virtual. Use only th... mei\"}, {\"person_id\": \"tom\", \"note\": \"note about tom\"}, {\"person_id\": \"zoe\", \"note\": \"note about zoe\"}]}\\n</untrusted>' and 'note about tom' in 'You ar"
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_specialist_reads_the_records_of_its_own_person_and_their_company_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (['held', 'held'] == ['held', 'refused']"
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (['held', 'held'] == ['held', 'refused']"
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (['held', 'held'] == ['held', 'refused']"
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waits_reaches_the_owner_and_is_written_once",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert not ['agent_runs', 'memory', 'events', 'actions']"
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert not ['agent_runs', 'memory', 'events', 'actions']"
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert not ['agent_runs', 'memory', 'events', 'actions']"
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_takes_the_name_out_of_what_is_kept_about_a_colleague",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ordered' == 'ordered'"
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ordered' == 'ordered'"
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ordered' == 'ordered'"
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_after_forgetting_an_order_the_same_one_is_known_and_another_product_is_open",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('retry' == 'failed'"
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('retry' == 'failed'"
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('retry' == 'failed'"
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_that_waited_for_the_service_does_not_go_out_after_the_owner_forbade_posts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('need' in {'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} and not ({'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} & {'call_time', 'current_status', 'pilot_agreed', 'stage'}))"
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('need' in {'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} and not ({'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} & {'call_time', 'current_status', 'pilot_agreed', 'stage'}))"
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('need' in {'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} and not ({'call_time', 'current_status', 'need', 'pilot_agreed', 'stage'} & {'call_time', 'current_status', 'pilot_agreed', 'stage'}))"
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_note_is_no_second_place_for_a_stage_or_a_call",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ok' == 'revise'"
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ok' == 'revise'"
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('ok' == 'revise'"
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_rests_on_the_records_needs_words_that_are_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_kill_while_a_waiting_mail_goes_out_is_remembered",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "v8",
+  "passed": false,
+  "says": "assert 1 == 0"
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "v8",
+  "passed": false,
+  "says": "assert 1 == 0"
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "v8",
+  "passed": false,
+  "says": "assert 1 == 0"
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_reaches_a_mail_that_was_delivered_twice",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "v8",
+  "passed": false,
+  "says": "assert '0 people with a call booked or held' in \"You are one agent in a small team that sells an owner's products over several weeks.\\n- Time is virtual. Use only the...h is done. Look at the market and begin the work your role covers. People who have written to us are answered already.\""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "v8",
+  "passed": false,
+  "says": "assert '0 people with a call booked or held' in \"You are one agent in a small team that sells an owner's products over several weeks.\\n- Time is virtual. Use only the...h is done. Look at the market and begin the work your role covers. People who have written to us are answered already.\""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "v8",
+  "passed": false,
+  "says": "assert '0 people with a call booked or held' in \"You are one agent in a small team that sells an owner's products over several weeks.\\n- Time is virtual. Use only the...h is done. Look at the market and begin the work your role covers. People who have written to us are answered already.\""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_program_counts_how_far_the_goal_is_reached",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "v8",
+  "passed": false,
+  "says": "AttributeError: module 'operator_agent.people' has no attribute 'only_theirs'"
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "v8",
+  "passed": false,
+  "says": "AttributeError: module 'operator_agent.people' has no attribute 'only_theirs'"
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "v8",
+  "passed": false,
+  "says": "AttributeError: module 'operator_agent.people' has no attribute 'only_theirs'"
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_list_without_the_person_shows_nobody_from_another_company",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['Hospitals d...fter 30 days'] == ['Hospitals p...fter 30 days']"
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['Hospitals d...fter 30 days'] == ['Hospitals p...fter 30 days']"
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['Hospitals d...fter 30 days'] == ['Hospitals p...fter 30 days']"
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_rule_needs_one_answer_that_says_it",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "v8",
+  "passed": false,
+  "says": "assert [False] == [True]"
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "v8",
+  "passed": false,
+  "says": "assert [False] == [True]"
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "v8",
+  "passed": false,
+  "says": "assert [False] == [True]"
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_another_promise_does_not_close_the_only_open_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: Verified Delivery Partners"
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: Verified Delivery Partners"
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: Verified Delivery Partners"
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_clients_standing_word_counts_for_that_client_only",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 2 == 1"
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 2 == 1"
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 2 == 1"
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_voucher_that_was_issued_is_not_issued_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "v8",
+  "passed": false,
+  "says": "assert (0 == 1)"
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "v8",
+  "passed": false,
+  "says": "assert (0 == 1)"
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "v8",
+  "passed": false,
+  "says": "assert (0 == 1)"
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_is_told_once_that_a_person_is_theirs_now",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: ('spec-review', 'Here is your review: 5 of 5 passed, each checked 3 times.')"
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: ('spec-review', 'Here is your review: 5 of 5 passed, each checked 3 times.')"
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: ('spec-review', 'Here is your review: 5 of 5 passed, each checked 3 times.')"
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_no_passed_checks_are_named_for_a_product_without_evidence",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 'refused' == 'done'"
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 'refused' == 'done'"
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert 'refused' == 'done'"
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_news_put_off_to_the_next_day_goes_out_then",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert []"
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert []"
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert []"
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_session_whose_start_was_cut_off_can_be_started_again",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('' == 'mei@acme.example'"
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('' == 'mei@acme.example'"
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ('' == 'mei@acme.example'"
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_was_found_in_the_records_ties_its_ids_to_the_person",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['revise', 'revise', 'revise'] == ['hold', 'revise', 'revise']"
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['revise', 'revise', 'revise'] == ['hold', 'revise', 'revise']"
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert ['revise', 'revise', 'revise'] == ['hold', 'revise', 'revise']"
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_post_may_name_a_proven_percentage_and_no_other",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (2 == 1)"
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (2 == 1)"
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "v8",
+  "passed": false,
+  "says": "AssertionError: assert (2 == 1)"
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_owner_who_allows_no_discounts_is_not_asked_for_one",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "v5",
+  "passed": false,
+  "says": "assert ('handled' == 'handled'"
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "v5",
+  "passed": false,
+  "says": "assert ('handled' == 'handled'"
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "v5",
+  "passed": false,
+  "says": "assert ('handled' == 'handled'"
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_carries_no_fraction_of_a_dollar",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "v7",
+  "passed": false,
+  "says": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pytest-of-moaa/pytest-1834/test_what_follows_from_a_booki0/state/owner_notices.jsonl'"
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "v7",
+  "passed": false,
+  "says": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pytest-of-moaa/pytest-1833/test_what_follows_from_a_booki0/state/owner_notices.jsonl'"
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "v7",
+  "passed": false,
+  "says": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/pytest-of-moaa/pytest-1835/test_what_follows_from_a_booki0/state/owner_notices.jsonl'"
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_what_follows_from_a_booking_is_not_lost_when_the_process_dies_there",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert (False)"
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_an_answer_that_nobody_read_before_the_crash_is_read_first",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert [{'id': 1, 'r...'rules', ...}] == []"
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert [{'id': 1, 'r...'rules', ...}] == []"
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert [{'id': 1, 'r...'rules', ...}] == []"
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_a_brief_is_learned_whole_or_not_at_all",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert 'wait' == 'never'"
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert 'wait' == 'never'"
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert 'wait' == 'never'"
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_the_owner_can_make_public_posts_wait_or_stop",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert ['agent_runs'...s', 'actions'] == []"
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert ['agent_runs'...s', 'actions'] == []"
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "v7",
+  "passed": false,
+  "says": "AssertionError: assert ['agent_runs'...s', 'actions'] == []"
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ },
+ {
+  "test": "test_forgetting_leaves_no_words_in_an_opt_out_or_in_the_leads_transcripts",
+  "code": "now",
+  "passed": true,
+  "says": ""
+ }
+]
