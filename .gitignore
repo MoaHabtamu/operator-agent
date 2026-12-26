@@ -7,4 +7,4 @@ state/
 runs/
 .planted/
 # the whole graded market: attached to the submission, not published while others still play it
-traces/graded-1.jsonl
+traces/graded-*.jsonl

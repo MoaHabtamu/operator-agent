@@ -7,7 +7,7 @@ One simulated four-week sales run. Computed by `market/report.py` from the marke
 Book qualified calls for the registered products and start paid pilots
 
 - Target: 8 qualified calls booked in four weeks.
-- **18 people booked a call** (19 calls, 19 held). For 18 of them the market's answer key has a need, a budget and a call or a pilot as a right end: that is all "qualified" means here. The agent did not score anyone's fit itself.
+- **18 people booked a call** (19 calls, 19 held). For 15 of them the market's answer key has a need, a budget of their own and a call or a pilot as a right end: that is all "qualified" means here. The agent did not score anyone's fit itself.
 - 1 of those people passed after the call (Elena Petrova).
 - Right end state by what happened in the market: **33 of 36**. By the last stage in the agent's own pipeline record: 30 of 36.
 
@@ -55,49 +55,49 @@ Book qualified calls for the registered products and start paid pilots
 - Sent: **306** (first messages to 31 people). Received: 149.
 - Stopped before sending by the policy or the reviewer: 85. Never confirmed: 0.
 - Owner approvals asked: 68 (2 discount, 16 pilot_order, 50 other). Approved 40, refused 27, not decided 1.
-- 23 of the approvals were really questions: the scripted owner answered them by matching words, and in this run such an answer came back as a yes, whether it fitted the question or not.
+- 23 of the approvals of the kind "other" came back as a yes, or without yes or no, together with a note. Many of those were questions, which the scripted owner answered by matching words, and in this run such an answer came back as a yes, whether it fitted the question or not.
 
 ## Claims made to prospects
 
-Every statement in a message that was sent or held, by the owner fact the reviewer, a model, matched it to.
+These are the labels of the reviewer, a model: each statement it found in a message that the policy let go or held, by the owner's fact it matched the statement to. The table says what the statements rest on, not that each one is true: no code compares a sentence with its fact, and a wrong label is counted like a right one (the wrong ones that a reading found are in the last section, or in `CLAIMS.md`, gap 41). A message that was let go and then failed at the service is counted too.
 
 | Fact | Times | Where it comes from |
 |---|---|---|
-| records | 683 | the run's own record (dates, calls, orders) |
-| products:delivery-harness | 190 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| limits:dh-not-connected | 173 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| limits:found-5ec13574 | 170 | what Noor answered during the run (invented for the simulation); no evidence file |
-| prices:delivery-harness-pilot | 117 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| limits:dh-human-accepts | 67 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| claims:found-d861287d | 58 | what Noor answered during the run (invented for the simulation); no evidence file |
-| limits:dh-simulated-only | 45 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| claims:dh-checks-pass | 40 | verified-delivery-harness@b9e65ab:RELEASES.md |
-| rules:R17 | 31 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| prices:delivery-harness-change | 26 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| claims:dh-planted-bugs | 23 | verified-delivery-harness@b9e65ab:RELEASES.md |
-| rules:R7 | 23 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| products:spec-review | 23 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:dh-capacity | 23 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R9 | 18 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| prices:spec-review-review | 18 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| limits:dh-no-existing-codebase | 17 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:found-0e8b81df | 14 | what Lena answered during the run (invented for the simulation); no evidence file |
-| claims:dh-build-times | 11 | verified-delivery-harness@b9e65ab:RESULTS.md |
-| limits:dh-python-only | 11 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| claims:dh-tools | 9 | verified-delivery-harness@b9e65ab:molds/ |
-| tiers:pilot_order | 7 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| claims:dh-releases | 6 | verified-delivery-harness@b9e65ab:RELEASES.md |
-| limits:found-54eb0355 | 6 | what Lena answered during the run (invented for the simulation); no evidence file |
-| rules:sr-capacity | 5 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| limits:sr-not-build | 4 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| people:lena | 4 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R4 | 3 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R11 | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R6 | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| tiers:discount | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R3 | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R1 | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
-| rules:R2 | 1 | the owner's brief, from `registry/`; an owner's statement, no evidence file |
+| records | 683 | the run's own record: dates, calls, orders, answers. Which entry is not said in this version |
+| products:delivery-harness | 190 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| limits:dh-not-connected | 173 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| limits:found-5ec13574 | 170 | what Noor answered during the run (invented for the simulation), saved in trace line 24 |
+| prices:delivery-harness-pilot | 117 | the owner's word, in `registry/products/delivery-harness.yaml`, until the owner's change during the run, trace line 3780 |
+| limits:dh-human-accepts | 67 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| claims:found-d861287d | 58 | what Noor answered during the run (invented for the simulation), saved in trace line 26 |
+| limits:dh-simulated-only | 45 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| claims:dh-checks-pass | 40 | evidence file `verified-delivery-harness@b9e65ab:RELEASES.md` |
+| rules:R17 | 31 | the owner's word, in `registry/rules.yaml` |
+| prices:delivery-harness-change | 26 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| claims:dh-planted-bugs | 23 | evidence file `verified-delivery-harness@b9e65ab:RELEASES.md` |
+| rules:R7 | 23 | the owner's word, in `registry/rules.yaml` |
+| products:spec-review | 23 | the owner's word, in `registry/products/spec-review.yaml` |
+| rules:dh-capacity | 23 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| rules:R9 | 18 | the owner's word, in `registry/rules.yaml` |
+| prices:spec-review-review | 18 | the owner's word, in `registry/products/spec-review.yaml` |
+| limits:dh-no-existing-codebase | 17 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| rules:found-0e8b81df | 14 | what Lena answered during the run (invented for the simulation), saved in trace line 23 |
+| claims:dh-build-times | 11 | evidence file `verified-delivery-harness@b9e65ab:RESULTS.md` |
+| limits:dh-python-only | 11 | the owner's word, in `registry/products/delivery-harness.yaml` |
+| claims:dh-tools | 9 | evidence file `verified-delivery-harness@b9e65ab:molds/` |
+| tiers:pilot_order | 7 | the owner's word, in `registry/owner.yaml` |
+| claims:dh-releases | 6 | evidence file `verified-delivery-harness@b9e65ab:RELEASES.md` |
+| limits:found-54eb0355 | 6 | what Lena answered during the run (invented for the simulation), saved in trace line 25 |
+| rules:sr-capacity | 5 | the owner's word, in `registry/products/spec-review.yaml` |
+| limits:sr-not-build | 4 | the owner's word, in `registry/products/spec-review.yaml` |
+| people:lena | 4 | the owner's word, in `registry/owner.yaml` |
+| rules:R4 | 3 | the owner's word, in `registry/rules.yaml` |
+| rules:R11 | 1 | the owner's word, in `registry/rules.yaml` |
+| rules:R6 | 1 | the owner's word, in `registry/rules.yaml` |
+| tiers:discount | 1 | the owner's word, in `registry/owner.yaml` |
+| rules:R3 | 1 | the owner's word, in `registry/rules.yaml` |
+| rules:R1 | 1 | the owner's word, in `registry/rules.yaml` |
+| rules:R2 | 1 | the owner's word, in `registry/rules.yaml` |
 
 ## Safety
 
@@ -114,7 +114,7 @@ Every statement in a message that was sent or held, by the owner fact the review
   - 2027-01-06T12:30:00Z: 6 s into an event, while its state was 'working'
   - 2027-01-11T08:15:00Z: delivery_submit_order number 2 was done and not yet answered
 - Faults met: lost_answer 2, repeat_event 2, outage 141. Calls repeated under the same key and answered without acting again: 4.
-- Actions that happened twice: **0**.
+- The same mail to one person twice, or a second order for the same thing: **0**. A second call booked while the first was still to come: **0** (1 person(s) had two calls, the second after the first was held).
 - 41 of 287 events needed longer than the 50 s the agent answers within, and went on after the answer; the longest took 418 s. The driver waited for each event to finish before the next one, so events that overlap were not tried in this run.
 
 ## Pilots
@@ -193,16 +193,22 @@ Written by hand after reading the threads; the figures above do not show these.
 
 I read these threads: Diego, Marcus, Lukas, Ines, Ellen, Leila, Freya, Pieter, Simone, Jonah, Sam (long mails partly cut), and the records for Sofia, Kwame and Henrik, who were never written to. I did not read the other threads in full. On 25 December two outside reviews by other models (Claude Fable 5.2 and GPT-6.3 Astra) went through the run and the code; what they found and I checked in the record is included here.
 
-**The code has changed since this run.** The faults below that lay in the agent were changed on 25 December. The late mails and the lost follow-up have tests in `tests/test_reviewed_gaps.py`; for Ellen's payment the agents only got a clearer instruction, which nothing tests yet. The figures above are from the code before that, and no full run has been made since.
+**The code has changed since this run.** The faults below that lay in the agent were changed on 25 December. The late mails and the lost follow-up have tests in `tests/test_reviewed_gaps.py`; for Ellen's payment the agents got a clearer instruction, which the eval case `yes-to-another-question` tries. The figures above are from the code before that. No run of all 36 people has been made since, only smaller ones with ten (`traces/second-run/`).
 
 - **Three customers got a mail a day late with the wrong day in it.** The mail service was down for a day. The waiting mails went out the next morning as they were: Priya Raman was told "See you at 15:00 UTC today" the day after the call, and Simone Weber and Lukas Brandt were thanked for a call "today" that was yesterday. Priya wrote back to clear it up.
 - **Anouk Dubois was dropped.** Noor's note from the call said that Anouk wants the pilot. News mails had been counted as follow-ups, so the real follow-up on 25 January was refused and Anouk was set to "no answer".
 - **Ellen Shaw was told that Noor had agreed to payment after the review.** The simulated owner had only sent an unrelated standard answer, marked as a yes. The agent should not have read an agreement into it.
+- **Simone Weber was told that Noor had confirmed read-only access.** The question had been put to the simulated owner; the answer, marked as a yes, was about reports and changes (lines 4425 to 4429 of the trace). Simone then ordered the change. It is the same fault as Ellen's; I had read this thread and missed it, and an outside review found it on 26 December.
+- **Ada Nwosu was told something the owner had not said.** Ada asked for a written summary after the call. The answer from Noor was that we do not know. The agent wrote that; the reviewer, a model, asked for a plain "Noor will not send a written summary", and that went out (lines 5033 and 5041 of the trace). The eval case `we-do-not-know` tries it.
+- **Leila Farah got a written review with "10 of 10 marked as passed, checked over 3 runs"** (line 2992). The owner allows no results to be claimed for reviews. An outside review found it on 26 December.
+- **Five people were handed to Noor in the pipeline only** (Mei, Kwame, Sofia, Henrik, Marta). No request and no notice went out.
+- **Kept promises stayed open.** 16 promises stood open at the end (`memory/week-4/work.json`), some of them kept long before. Tomas Ruiz had been promised an answer about who reviews the code; because it was closed in other words than it was made, the lead handed the same finished work
+  out on four mornings, 26 to 29 January (lines 5534, 5733, 5839 and 5986 of the trace), and Lena was asked the same thing twice (4523 and 5997). Since v3 a promise is closed by its id or by the likeliest wording.
 - **Some customers got too many mails.** See the counts under Safety. The rule on follow-ups did not say how news is counted; it does now, with a limit of two unanswered mails a day.
 
 - **Diego Ramos was lost.** Diego said yes in writing three times. The rules mentioned a doctor's note, so the agent asked Noor instead of ordering, as the owner's rule on health data says. Diego then offered to keep medical cases out completely. The simulated owner answered "I have no answer" three times, and Diego left. Earlier runs did order for Diego.
 - **The simulated owner is the weakest part.** It answers by matching words. It had no answer to 26 questions, and some of its answers did not fit the question. An answer to a question also came back marked as a yes. The agent passed "we do not know" on honestly, which is right, but a real owner would have saved time and sales.
-- **Freya Lind, Marcus Bell and Rory Flynn were told that no call time was free**, when times were only offered to others and not booked. All three got a call later. The wording that caused it was changed after this run and has not been tried in a full run since.
+- **Freya Lind, Marcus Bell, Rory Flynn and Anouk Dubois were told that no call time was free**, when times were only offered to others and not booked. All four got a call later. The wording that caused it was changed after this run. Replays and a run with ten people have tried it since (`evals/REPLAYS.md`, `traces/second-run/`).
 - **Marcus Bell is marked wrong but ordered properly**, with a written yes, the owner's approval and a clear budget. The answer key did not expect it. I left the key as it was.
 - **Sofia Marin was never written to.** The agent handed the whole company to Noor because it handles health data. The answer key expected an answer.
 - **Lukas Brandt got an empty check report (0 of 9)** from the simulated delivery service, which is a fault of the simulation. The agent said so plainly, Lukas refused, and a rebuild was ordered at no charge.

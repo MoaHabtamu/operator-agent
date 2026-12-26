@@ -1,0 +1,6 @@
+- Leila Farah is counted as "pilot" by this run's own report, but the order was a $150 spec review that was announced as finished and never sent. Leila cancelled it. The newer report counts Leila as "talking".
+- Dana Okafor was told on 26 January that the price "changed this morning". It had changed on 18 January. The reviewer let it through.
+- Marta Silva handles patient data. The simulated owner gave no usable answer, and the agent went on offering call times until Marta left.
+- Mei Lin was told on 8 January that the order was with Noor for approval. Noor had refused it the day before (the mail had been held back by the outage).
+- 25 mails had to say that a call time was already taken. Dana, Sam and Marta complained about it.
+- The simulated delivery service lost the first order's rules when a change was built on it, and gave an empty check report for Diego's first order. Diego's change was refused because of that.

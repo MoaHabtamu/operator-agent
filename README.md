@@ -8,7 +8,9 @@ A small team of agents that sells the products its owner registers, over weeks, 
 | `OFFER.md`, `RULES.md` | what is sold and by which rules; generated from `registry/` |
 | `ARCHITECTURE.md`, `CONTEXT.md`, `AUTONOMY.md` | the parts, what each agent sees, what it may do alone |
 | `RESULTS.md` | one simulated four-week run, with its faults, on an older version of the code |
-| `evals/README.md`, `evals/RESULTS.md`, `FAILURES.md` | 24 small cases with real models, run on every version, and what went wrong |
+| `traces/short-run/README.md` | four people on the code as published: a hand-over and a falling price |
+| `traces/second-run/README.md` | ten of those people, played by the old code and by the new |
+| `evals/README.md`, `evals/RESULTS.md`, `FAILURES.md` | 28 small cases with real models, run on every version, and what went wrong |
 
 The prices in `registry/products/` are placeholders. All customers, owners and deliveries are simulated.
 
@@ -21,8 +23,8 @@ The prices in `registry/products/` are placeholders. All customers, owners and d
     export OPERATOR_RELAY_KEY_FILE=~/.config/operator-agent/relay.key
     uv run operator-agent relay                 # connect out to Sim Hours; no public address needed
     uv run python tests/live_smoke.py <folder>  # a short session with real models
-    uv run python tests/live_wordings.py 3      # many wordings read by the real checks, three times each
-    uv run python evals/run.py --versions v8 --k 3   # the eval cases on the code in src/, real models
+    uv run python tests/live_wordings.py 3      # many wordings read by the real checks, three times each: evals/wordings.txt
+    uv run python evals/run.py --versions v9 --k 3   # the eval cases on the code in src/, real models
     uv run python evals/run.py --report         # overwrites evals/RESULTS.md, from evals/results/
 
 ### The sales week

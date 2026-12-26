@@ -4,69 +4,59 @@
 
 A world (Sim Hours, or my own in `market/`) calls five tools: `describe`, `start_session`, `deliver`, `status`, `stop` (`engine.py`). Each event is saved first, then worked on, one at a time for each run.
 
-| Agent | Woken by | Tools it may use | Can reach a customer |
+| Agent | Woken by | Tools | Reaches customers |
 |---|---|---|---|
 | **research** | the start | read, ask the owner's people, records | no |
-| **lead** | the plan after the start, ticks, an owner's change | read, records, public posts, `delegate` | no |
+| **lead** | the start, ticks, an owner's change | read, records, public posts, `delegate` | no |
 | **outreach** | the lead | read, mail, records, ask for approval | yes |
-| **conversation** | a mail, news about a call | the same, plus bookings and `hand_over` | yes |
-| **pilot** | news about a delivery, a hand-over | read, mail, orders, records, ask for approval | yes |
+| **conversation** | a mail, news about a call, the owner's answer to its request | the same, plus bookings, questions to the owner's people, tools nobody has sorted, `hand_over` | yes |
+| **pilot** | news about a delivery, a hand-over, the owner's answer to its request | read, mail, orders, records, ask for approval, tools nobody has sorted | yes |
 
-Four **checks** use a model but have no tools: the *keeper* turns the owner's words into entries, the *reader* reads each mail before any agent does, the *reviewer* reads each message before
-it leaves, and the *agreement* check looks for the customer's own written yes before an order.
+Four **checks** use a model but have no tools: the *keeper* turns the owner's words into entries, the *reader* reads each mail before any agent does, the *reviewer* reads each message before it leaves, the *agreement* check looks for the customer's own written yes before an order.
 
-**How work moves.** Event → code (opt-outs, duplicates, what still waits) → the agent its entry names → each action through `policy.py` → written down → sent → its result written down. The lead hands
-work out as one task for one person, and up to four run side by side. A specialist sees that one person only (`CONTEXT.md`).
+**How work moves.** Event → code (opt-outs, duplicates, what still waits) → the agent its entry names → each action of an agent through `policy.py` (what the program writes by itself, an entry in an opt-out register, asks only for the owner's word on records) → written down → sent → its result written down. The lead hands work out as one task for one person; up to four run side by side. A specialist's context holds that person only; what it could still look up is in `CONTEXT.md`.
 
-**One loop runs every agent** (`executor.py`). There is no agent framework: the parts that matter here (write down before sending, one key for each action, go on after a crash) had to be mine to be
-tested, and the loop is one file.
+**One loop runs every agent** (`executor.py`), without a framework: writing down before sending, one key for each action and going on after a crash had to be mine to be tested.
 
-**Worlds differ.** Tools are sorted into kinds by name and fields (`registry/tools.yaml`), so the policy speaks of "a message" or "an order" and not of one service. `adapter.py` translates the Sim Hours market,
-where mail goes through channels, money is in cents and people answer only when asked in person.
-
-**Orders** go to the order tool the world offers. The `delivery_channel` in a product's entry says which contract that is, but no code reads it: my Week 2 harness has not been connected, and every delivery so far was simulated.
+**Worlds differ.** Tools are sorted into kinds by name and fields (`registry/tools.yaml`); what cannot be sorted waits for the owner. `adapter.py` translates the Sim Hours market. Orders go to the order tool the world offers. No code reads the `delivery_channel` of a product: my Week 2 harness is not connected.
 
 ## One agent or several
 
-I ran the first 18 eval cases, three times each, with the five agents and with all roles, tools and context in one agent (`evals/one-agent/`; figures from `evals/RESULTS.md`, code v5).
+Every eval case ran three times with five agents and with all roles in one (`evals/one-agent/`, code v5; tables in `evals/RESULTS.md`).
 
-| Three trials of each case | Five agents | One agent |
+| | Five agents | One agent |
 |---|---|---|
-| Trials passed | 54 of 54 | 54 of 54 |
-| 17 cases about one person: cost, time, model calls | $0.150, 34 s, 7.9 | $0.130, 30 s, 7.0 |
-| Seven people on one morning: cost, time, model calls | $1.00, 78 s, 44 | **$0.52**, 104 s, 16 |
+| Trials passed | 70 of 84 | 69 of 84 |
+| 27 cases with one piece of work: cost, time, model calls | $0.178, 38 s, 8.5 | $0.162, 34 s, 7.5 |
+| Seven people on one morning | $1.00, 78 s, 44 | **$0.52**, 104 s, 16 |
 
-**The split did not buy better results.** On small cases one agent is as good and about 13% cheaper; on a busy morning it costs half and takes a third longer. What each choice rests on:
+**The split did not buy better results.** Then I merged one agent at a time and played the cases in which it acts:
 
-| Choice | Reason | Measured effect | Would I keep it |
+| Choice | Reason | Measured effect | Keep it? |
 |---|---|---|---|
-| Lead apart from specialists | many people at once; the planner holds no text a stranger wrote | 78 s instead of 104 s, for twice the money | yes: Sim Hours gives an event two minutes |
-| Research apart | it may write business facts; an agent that reads customers' mail may not | no difference in passes | yes, for the separate right to write |
-| Pilot apart from conversation | only one agent can order at all | no difference in passes; one more hand-over, about 7% more calls | **the evidence speaks against it.** The approval rule and the agreement check hold the line without it |
-| Outreach apart from conversation | shorter context: no owner's tiers or people | no difference in passes | could be merged |
-| Checks apart from the writer | a reviewer that wrote the text defends it | with a guard removed, its case fails: 18 of 18 planted trials failed | yes |
+| Lead apart from specialists | many people at once; it plans from one line per person | 78 s instead of 104 s, for twice the money | only where many people are due at once |
+| Research apart | it may write business facts; an agent that reads customers' mail may not | 3/3 both ways; $0.320, merged into the lead $0.295 | yes, for the separate right to write |
+| Pilot apart from conversation | only one agent can order | 12/12 both ways; $0.201, merged $0.195 | **the evidence speaks against it**: the approval rule and the agreement check hold without it |
+| Outreach apart from conversation | shorter context | 9/9 both ways; 6,044 input tokens a model call, merged 7,007; $0.481, merged $0.488 | could be merged: shorter, but no better |
+| Reviewer apart from the writer | a writer defends its own text | nine cases: 26/27 with it, 24/27 without; $0.238 against $0.148. Without it a late mail with the wrong day went out three times out of three | yes, for that fault; it is the dearest check, and it was wrong at least twice in the published run |
 
-The cases are small. In the four-week run the pilot agent's thread was shortened in 81 of 99 pieces of work, and there a single context would be larger still; I have not measured one agent over four weeks.
+The cases are small. One agent over four weeks was not measured.
 
 ## How a run persists and resumes
 
-Everything is in one SQLite file: events, actions, transcripts, memory, model calls. A transcript is saved after each model answer and each result. An action is saved as "started" before it is sent, with a key made
-from its place in the work. After a crash the same event goes on from its saved step; an action that was "started" is sent again only if the service honours the key, otherwise it is marked *unconfirmed* and looked
-up in the records. The published run was killed three times, once between an order and its answer: 0 repeated actions (`RESULTS.md`, `traces/`). A lock keeps a second process off the same state. A stop is saved before
-anything else, so a restart stays stopped until the owner runs `resume`.
+Everything is in one SQLite file: events, actions, transcripts, memory, model calls. A transcript is saved after each model answer and each result. An action is saved as "started" before it is sent, with a key made from its place in the work. After a crash the event goes on from its saved step; a started action is sent again only if the service honours the key, otherwise it is looked up in the records or marked *unconfirmed*. The published run was killed three times, once between an order and its answer: 0 repeated actions (`RESULTS.md`). A stop is saved before anything else, so a restart stays stopped until the owner runs `resume`.
 
 ## Policy tiers
 
-`act`, `act_tell` (do it and tell the owner), `wait`, `never`. The defaults are in `registry/owner.yaml`, the brief or a change can alter them, and discounts and orders never go below `wait`. One exception:
-`registry/clients.yaml` holds what a client's owner has settled in writing in an earlier run, with the source. What can never happen is checked before what may be approved. `AUTONOMY.md` lists every line.
+`act`, `act_tell` (do it and tell the owner), `wait`, `never`: defaults in `registry/owner.yaml`, altered by the brief or a change. Discounts and orders never go below `wait`, with one exception: what a client's owner settled in writing in an earlier run (`registry/clients.yaml`). What can never happen is checked before what may be approved. Every line is in `AUTONOMY.md`.
 
 ## How something new enters
 
 | New | What is added | Shown by |
 |---|---|---|
-| **Product** | one file in `registry/products/` | *Spec review* has no line of code. In week 4 it was sold and ordered (`RESULTS.md`, order ord-4 for Leila) |
-| **Rule of the owner** | one entry in `registry/rules.yaml`, or simply the owner's words in a run | the price change on day 15 of the published run |
-| **Agent** | one file in `registry/agents/`: role, model, tools, context with budgets, memory rights, triggers | the one-agent version in `evals/one-agent/` is only such a file |
+| **Product** | one file in `registry/products/` | *Spec review* has no line of code in the agent (the simulated owner has one, to answer its approvals). It was sold, ordered and accepted in the published run (`RESULTS.md`, ord-4) |
+| **Rule of the owner** | one entry in `registry/rules.yaml`, or the owner's words in a run | the price change on day 15 of the published run |
+| **Agent** | one file in `registry/agents/`: role, model, tools, context with budgets, memory rights, triggers | `evals/one-agent/` is only such files, for v5 |
 | **Client's standing word** | one entry in `registry/clients.yaml` | Verified Delivery |
 
 `operator-agent check` refuses an entry that does not fit its schema, a second lead, or an unknown kind of tool.

@@ -1,5 +1,9 @@
 {
  "what": "Sim Hours \"market-week-practice\", ungraded practice; scores and misses copied from the debriefs, answers from the relay log",
+ "baseline": {
+  "composite": 47,
+  "from": "the field `baseline` of the debriefs of runs 8 and 9"
+ },
  "runs": [
   {
    "run": 1,

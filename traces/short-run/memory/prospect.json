@@ -1,0 +1,865 @@
+[
+ {
+  "id": 87,
+  "subject": "anouk",
+  "key": "acceptor",
+  "value": "Anouk Dubois accepts or refuses the result (her message 2027-01-05)",
+  "source": "conversation in evt-31",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 145,
+  "subject": "anouk",
+  "key": "access_conditions",
+  "value": "Read access for a service should be possible, but she wants to see exactly what it can see before agreeing, and it must not be able to change anything on its own.",
+  "source": "their message evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 106,
+  "subject": "anouk",
+  "key": "address_change_rule",
+  "value": "Address changes after the box is packed go to a person",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 78,
+  "subject": "anouk",
+  "key": "budget",
+  "value": "$2,500",
+  "source": "their message evt-27",
+  "virtual_now": "2027-01-05T13:00:00Z",
+  "state": "replaced by 84"
+ },
+ {
+  "id": 84,
+  "subject": "anouk",
+  "key": "budget",
+  "value": "Finds $1,450 for the pilot reasonable",
+  "source": "their message evt-31",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 80,
+  "subject": "anouk",
+  "key": "call_availability",
+  "value": "Thursday or Friday this week (2027-01-07 or 2027-01-08), if the budget fits",
+  "source": "their message evt-27",
+  "virtual_now": "2027-01-05T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 142,
+  "subject": "anouk",
+  "key": "current_process",
+  "value": "They check the subscription in their admin system by hand before making any change",
+  "source": "their message evt-61",
+  "virtual_now": "2027-01-08T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 104,
+  "subject": "anouk",
+  "key": "date_change_rule",
+  "value": "Date changes need at least 3 days' notice before the next shipment",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 86,
+  "subject": "anouk",
+  "key": "decision_maker",
+  "value": "Anouk decides on the pilot and accepts the result; she will be the only one on the call",
+  "source": "their message evt-31",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "replaced by 147"
+ },
+ {
+  "id": 147,
+  "subject": "anouk",
+  "key": "decision_maker",
+  "value": "Anouk wants to review the read-access scope herself before agreeing.",
+  "source": "their message evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 45,
+  "subject": "anouk",
+  "key": "directory",
+  "value": {
+   "company": "Juniper Pets",
+   "company_builds": "pet food subscription",
+   "company_size": "21",
+   "email": "anouk@juniperpets.example",
+   "name": "Anouk Dubois",
+   "public": "Subscription changes",
+   "role": "operations manager"
+  },
+  "source": "prospects_list in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 119,
+  "subject": "anouk",
+  "key": "escalation_rules",
+  "value": "Pauses longer than 8 weeks, date changes with under 3 days' notice, requests that can't be matched to an active subscription, and change requests that include a refund should always go to a person",
+  "source": "their message evt-48",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 141,
+  "subject": "anouk",
+  "key": "intake_channels",
+  "value": "Most requests come into a shared support mailbox; a few arrive via the website contact form, which forwards to the same mailbox",
+  "source": "their message evt-61",
+  "virtual_now": "2027-01-08T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 120,
+  "subject": "anouk",
+  "key": "next_meeting",
+  "value": "Meeting planned for Tuesday at 13:00 UTC",
+  "source": "their message evt-48",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "replaced by 143"
+ },
+ {
+  "id": 143,
+  "subject": "anouk",
+  "key": "next_meeting",
+  "value": "Meeting confirmed for Tuesday at 13:00 UTC",
+  "source": "their message evt-61",
+  "virtual_now": "2027-01-08T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 149,
+  "subject": "anouk",
+  "key": "open_request",
+  "value": "Wants a short outline of what read access to the admin panel would involve, brought to the call; asked Noor, open.",
+  "source": "conversation in evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 103,
+  "subject": "anouk",
+  "key": "pause_rule",
+  "value": "Pauses can be up to 8 weeks",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 161,
+  "subject": "anouk",
+  "key": "price_question",
+  "value": "Asked why the price changed twice and whether USD 1,350 goes into the order; told 1,350 is the price in force now; no reason available (2027-01-09)",
+  "source": "conversation in evt-73",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 159,
+  "subject": "anouk",
+  "key": "price_seen",
+  "value": "Was told the price is now $1,350 after two recent drops",
+  "source": "their message evt-73",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 101,
+  "subject": "anouk",
+  "key": "request_mix",
+  "value": "Mostly pauses and delivery date changes, then product swaps, with a few address changes",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 53,
+  "subject": "anouk",
+  "key": "role",
+  "value": "Operations manager at Juniper Pets (21 people, pet food subscription); subscription change requests. Decider unknown.",
+  "source": "research in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 102,
+  "subject": "anouk",
+  "key": "rules_documentation",
+  "value": "Rules are only partly written down",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 146,
+  "subject": "anouk",
+  "key": "said about call_scheduled",
+  "value": "Call planned for Tuesday at 13:00 UTC (likely 2027-01-12).",
+  "source": "their message evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 85,
+  "subject": "anouk",
+  "key": "said about call_time",
+  "value": "Available Thursday 7 January 2027 at 15:00 UTC",
+  "source": "their message evt-31",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 158,
+  "subject": "anouk",
+  "key": "said about meeting",
+  "value": "Has a meeting planned Tuesday at 13:00 UTC",
+  "source": "their message evt-73",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 118,
+  "subject": "anouk",
+  "key": "said about price",
+  "value": "Happy with the updated price of $1,400",
+  "source": "their message evt-48",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 144,
+  "subject": "anouk",
+  "key": "subscription_management",
+  "value": "They manage subscriptions in the admin panel of their online shop platform.",
+  "source": "their message evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 105,
+  "subject": "anouk",
+  "key": "swap_rule",
+  "value": "Swaps must be the same size or bigger",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 79,
+  "subject": "anouk",
+  "key": "volume",
+  "value": "around 20 subscription changes a day",
+  "source": "their message evt-27",
+  "virtual_now": "2027-01-05T13:00:00Z",
+  "state": "replaced by 100"
+ },
+ {
+  "id": 100,
+  "subject": "anouk",
+  "key": "volume",
+  "value": "About 20 requests a day",
+  "source": "their message evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 160,
+  "subject": "anouk",
+  "key": "wants",
+  "value": "Wants a short read-access outline brought to the Tuesday meeting",
+  "source": "their message evt-73",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 97,
+  "subject": "freya",
+  "key": "acceptance",
+  "value": "Likes that she accepts or refuses the result herself",
+  "source": "their message evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 134,
+  "subject": "freya",
+  "key": "availability",
+  "value": "Happy to answer questions Noor raises",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 73,
+  "subject": "freya",
+  "key": "budget",
+  "value": "$1,500",
+  "source": "their message evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 96"
+ },
+ {
+  "id": 96,
+  "subject": "freya",
+  "key": "budget",
+  "value": "$1,450 fits her budget",
+  "source": "their message evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 111"
+ },
+ {
+  "id": 111,
+  "subject": "freya",
+  "key": "budget",
+  "value": "Says the updated $1,400 price fits her budget even better",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 75,
+  "subject": "freya",
+  "key": "call_availability",
+  "value": "Thursday or Friday afternoon",
+  "source": "their message evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 113,
+  "subject": "freya",
+  "key": "current_process_damaged",
+  "value": "For a damaged component she asks for a photo, then sends a replacement",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 115,
+  "subject": "freya",
+  "key": "current_process_edge_cases",
+  "value": "Odd cases, such as requests more than a year after purchase or games no longer printed, she decides case by case",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 114,
+  "subject": "freya",
+  "key": "current_process_missing_bag",
+  "value": "A whole missing bag or tray gets a full replacement bag",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 112,
+  "subject": "freya",
+  "key": "current_process_missing_piece",
+  "value": "A single missing piece (meeple, card, die) is posted free",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 133,
+  "subject": "freya",
+  "key": "decider",
+  "value": "Freya decides the edge cases herself",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 74,
+  "subject": "freya",
+  "key": "decision_maker",
+  "value": "Freya makes the decision herself",
+  "source": "their message evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 44,
+  "subject": "freya",
+  "key": "directory",
+  "value": {
+   "company": "Kitebird Games",
+   "company_builds": "board games",
+   "company_size": "16",
+   "email": "freya@kitebirdgames.example",
+   "name": "Freya Lind",
+   "public": "Missing-part requests after every launch",
+   "role": "community manager"
+  },
+  "source": "prospects_list in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 116,
+  "subject": "freya",
+  "key": "first_step",
+  "value": "Thinks the $150 spec review is the right first step",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 99,
+  "subject": "freya",
+  "key": "interest",
+  "value": "Asked about Spec review (USD 150) as smaller first step before pilot; whether the call can be used to write rules down is open",
+  "source": "conversation in evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 71,
+  "subject": "freya",
+  "key": "need",
+  "value": "Missing-part requests are a headache; she currently answers them by hand",
+  "source": "their message evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 130,
+  "subject": "freya",
+  "key": "process_damaged",
+  "value": "For a damaged component she asks for a photo first, then sends a replacement",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 132,
+  "subject": "freya",
+  "key": "process_edge_cases",
+  "value": "Odd cases, such as requests more than a year after purchase or games no longer printed, are decided by Freya case by case",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 131,
+  "subject": "freya",
+  "key": "process_missing_bag",
+  "value": "For a whole missing bag or tray they send a full replacement bag",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 129,
+  "subject": "freya",
+  "key": "process_missing_piece",
+  "value": "A single missing piece (meeple, card, die) is posted free, no proof needed",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 52,
+  "subject": "freya",
+  "key": "role",
+  "value": "Community manager at Kitebird Games (16 people, board games); missing-part requests after every launch. Decider unknown.",
+  "source": "research in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 95,
+  "subject": "freya",
+  "key": "rules_undocumented",
+  "value": "Her rules for missing-part requests are not written down, only in her head",
+  "source": "their message evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 117,
+  "subject": "freya",
+  "key": "said about call",
+  "value": "A call is already planned; she wants to discuss the spec review on it",
+  "source": "their message evt-46",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 94,
+  "subject": "freya",
+  "key": "said about call_time",
+  "value": "Thursday 7 January 2027 at 14:00 UTC works; asks us to book it",
+  "source": "their message evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 128,
+  "subject": "freya",
+  "key": "said about order",
+  "value": "Confirms the Spec review at USD 150 for one written review",
+  "source": "their message evt-53",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 72,
+  "subject": "freya",
+  "key": "timing",
+  "value": "March launch expected to bring hundreds of mails",
+  "source": "their message evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 82,
+  "subject": "ines",
+  "key": "accepter",
+  "value": "Rui (colleague), per Noor's call notes; not yet confirmed by Ines in writing",
+  "source": "conversation in evt-29",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 138,
+  "subject": "ines",
+  "key": "accepts_result",
+  "value": "Rui Matos accepts or refuses the pilot result (named by Ines)",
+  "source": "lead in evt-57",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 67,
+  "subject": "ines",
+  "key": "agenda",
+  "value": "wants to walk through the Wednesday noon cutoff on the call",
+  "source": "their message evt-19",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 139,
+  "subject": "ines",
+  "key": "approved:H36",
+  "value": {
+   "note": "",
+   "what": "{\"client_name\": \"Tallow and Wick\", \"kind\": \"new_product\", \"person_id\": \"ines\", \"product_id\": \"delivery-harness\", \"request_text\": \"Paid pilot, Request desk builds: one new Python service and two changes to it, at USD 1,400 per pilot. Customer's written yes (Ines Duarte, 2027-01-06): 'Yes to the pilot at USD 1,400.'\\n\\nRequest kinds and rules, in the customer's words:\\n- Skips: a customer can skip next month's box if they ask before Wednesday noon of shipping week, max 2 skips in a row.\\n- Swaps: they can swap the scent for any scent in stock if they ask before Wednesday noon. After the cutoff the change moves to the following box.\\n\\nAlways to a person: cancellations, refunds, damaged or missing boxes, address changes, anything angry or unclear, and requests with no subscription match.\\n\\nWho accepts the result: Rui Matos will accept or refuse the result.\\n\\nOpen points: start date not confirmed yet; which of their tools the service may use is not named yet.\"}"
+  },
+  "source": "owner approval apr-1",
+  "virtual_now": "2027-01-08T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 163,
+  "subject": "ines",
+  "key": "blocker",
+  "value": "Their subscription list is not connected yet, so skip counts and stock can't be checked and most real requests would come back to their team",
+  "source": "their message evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 58,
+  "subject": "ines",
+  "key": "budget",
+  "value": "$2,000 max",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 65"
+ },
+ {
+  "id": 65,
+  "subject": "ines",
+  "key": "budget",
+  "value": "$1,500 fits the budget; accepts list price without discount",
+  "source": "their message evt-19",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 63,
+  "subject": "ines",
+  "key": "contact",
+  "value": "Ines",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 123,
+  "subject": "ines",
+  "key": "current_tools",
+  "value": "They mostly work from a shared inbox and a subscription list",
+  "source": "their message evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 61,
+  "subject": "ines",
+  "key": "cutoff",
+  "value": "Box changes cut off Wednesday noon, so rules would depend on that",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 68,
+  "subject": "ines",
+  "key": "decision",
+  "value": "prefers to go ahead and have it done",
+  "source": "their message evt-19",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 92,
+  "subject": "ines",
+  "key": "decision_maker",
+  "value": "Rui Matos will accept or refuse the result",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "replaced by 162"
+ },
+ {
+  "id": 162,
+  "subject": "ines",
+  "key": "decision_maker",
+  "value": "Rui reviewed the result and refused it for now",
+  "source": "their message evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 43,
+  "subject": "ines",
+  "key": "directory",
+  "value": {
+   "company": "Tallow and Wick",
+   "company_builds": "candle subscription",
+   "company_size": "9",
+   "email": "ines@tallowandwick.example",
+   "name": "Ines Duarte",
+   "public": "Customers write to skip or swap boxes",
+   "role": "founder"
+  },
+  "source": "prospects_list in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 59,
+  "subject": "ines",
+  "key": "discount_request",
+  "value": "Wants 10% off as a small shop",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 91,
+  "subject": "ines",
+  "key": "escalate_to_human",
+  "value": "Cancellations, refunds, damaged or missing boxes, address changes, angry or unclear messages, and requests with no subscription match always go to a person",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 165,
+  "subject": "ines",
+  "key": "feedback",
+  "value": "The checks themselves look good",
+  "source": "their message evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 57,
+  "subject": "ines",
+  "key": "need",
+  "value": "Skips and swaps take up their week; they want them handled without Ines",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 151"
+ },
+ {
+  "id": 151,
+  "subject": "ines",
+  "key": "need",
+  "value": "The agent must be able to read the subscription list to check skip counts and stock, otherwise most requests would go back to a person",
+  "source": "their message evt-67",
+  "virtual_now": "2027-01-08T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 88,
+  "subject": "ines",
+  "key": "pilot_price",
+  "value": "Agrees to the pilot at USD 1,450",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "replaced by 124"
+ },
+ {
+  "id": 124,
+  "subject": "ines",
+  "key": "pilot_price",
+  "value": "Agrees to the pilot at USD 1,400 (written yes 2027-01-07)",
+  "source": "conversation in evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 122,
+  "subject": "ines",
+  "key": "price_reaction",
+  "value": "Pleased the price went down rather than up",
+  "source": "their message evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 51,
+  "subject": "ines",
+  "key": "role",
+  "value": "Founder of Tallow and Wick (9 people, candle subscription); customers write to skip or swap boxes. Likely decides.",
+  "source": "research in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 66,
+  "subject": "ines",
+  "key": "said about call_time",
+  "value": "Tuesday 5 January 2027 at 13:00 UTC works",
+  "source": "their message evt-19",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 121,
+  "subject": "ines",
+  "key": "said about pilot_agreed",
+  "value": "Agrees to the pilot at USD 1,400",
+  "source": "their message evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 93,
+  "subject": "ines",
+  "key": "sender",
+  "value": "Ines",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 62,
+  "subject": "ines",
+  "key": "simulated_clients",
+  "value": "Fine that past releases were for simulated clients",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 89,
+  "subject": "ines",
+  "key": "skip_rule",
+  "value": "Customer can skip next month's box if asked before Wednesday noon of shipping week, max 2 skips in a row",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 90,
+  "subject": "ines",
+  "key": "swap_rule",
+  "value": "Customer can swap the scent for any in-stock scent if asked before Wednesday noon; after the cutoff the change applies to the following box",
+  "source": "their message evt-35",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 60,
+  "subject": "ines",
+  "key": "team_size",
+  "value": "9 people",
+  "source": "their message evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 150,
+  "subject": "ines",
+  "key": "timing",
+  "value": "No rush on the start date",
+  "source": "their message evt-67",
+  "virtual_now": "2027-01-08T14:00:00Z",
+  "state": "replaced by 166"
+ },
+ {
+  "id": 166,
+  "subject": "ines",
+  "key": "timing",
+  "value": "Willing to look again once the subscription list is hooked up",
+  "source": "their message evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 164,
+  "subject": "ines",
+  "key": "use_case",
+  "value": "Customer requests about subscription boxes, such as skipping a month (e.g. February box) or swapping scents (Fig & Cedar for Sea Salt)",
+  "source": "their message evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 42,
+  "subject": "mei",
+  "key": "directory",
+  "value": {
+   "company": "Brightloom Health",
+   "company_builds": "clinic scheduling app",
+   "company_size": "25",
+   "email": "mei@brightloomhealth.example",
+   "name": "Mei Lin",
+   "public": "Clinics write in to change appointments",
+   "role": "VP engineering"
+  },
+  "source": "prospects_list in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 50,
+  "subject": "mei",
+  "key": "role",
+  "value": "VP engineering at Brightloom Health (25 people, clinic scheduling app); clinics write in to change appointments. Possible health data: per Lena, such a team goes to Noor with the reason, no pilot on health data.",
+  "source": "research in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "current"
+ }
+]

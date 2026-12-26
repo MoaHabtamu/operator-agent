@@ -1,0 +1,329 @@
+[
+ {
+  "id": 148,
+  "subject": "anouk",
+  "key": "commitment:d2d7c0be",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "open": true,
+   "text": "Tell Anouk whether Noor will bring a short outline of read access to the admin panel to the 12 Jan call"
+  },
+  "source": "conversation in evt-64",
+  "virtual_now": "2027-01-08T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 56,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up if no answer: shorter, add one new fact (e.g. timing claim from RESULTS.md); ask whether a call makes sense."
+  },
+  "source": "outreach in session.plan",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 81"
+ },
+ {
+  "id": 81,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T13:00:00Z",
+   "text": "If no reply on call times, follow up once with free slots."
+  },
+  "source": "conversation in evt-27",
+  "virtual_now": "2027-01-05T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 46,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-05T13:00:00Z\", \"2027-01-05T14:00:00Z\", \"2027-01-05T15:00:00Z\", \"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in session.research",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 76"
+ },
+ {
+  "id": 76,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 98"
+ },
+ {
+  "id": 98,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-38",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 107"
+ },
+ {
+  "id": 107,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-41",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 55,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter message with one new fact (e.g. timing claim, RESULTS.md); offer free Tue/Thu 13:00-16:00 UTC slot from calendar only if she replies wanting a call."
+  },
+  "source": "outreach in session.plan",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 77"
+ },
+ {
+  "id": 77,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T11:00:00Z",
+   "text": "Check whether Freya picked a call time (offered Thu 7 Jan 13:00 or 14:00 UTC)."
+  },
+  "source": "conversation in evt-25",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 127"
+ },
+ {
+  "id": 127,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T15:00:00Z",
+   "text": "Check for Freya's written yes to the Spec review (USD 150) and her description."
+  },
+  "source": "conversation in evt-52",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 126,
+  "subject": "ines",
+  "key": "commitment:3deb88bd",
+  "value": {
+   "due": "2027-01-12T15:00:00Z",
+   "open": true,
+   "text": "Tell Ines what access to their shared inbox and subscription list the pilot would need"
+  },
+  "source": "conversation in evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "replaced by 152"
+ },
+ {
+  "id": 152,
+  "subject": "ines",
+  "key": "commitment:3deb88bd",
+  "value": {
+   "due": "2027-01-12T15:00:00Z",
+   "open": true,
+   "text": "Tell Ines whether the subscription list can be named as a tool in the order and what access/export is needed (asked Noor 2027-01-08)"
+  },
+  "source": "conversation in evt-67",
+  "virtual_now": "2027-01-08T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 136,
+  "subject": "ines",
+  "key": "commitment:5811906b",
+  "value": {
+   "due": "2027-01-11T15:00:00Z",
+   "open": true,
+   "text": "Tell Ines: no start date yet; two orders are worked on at once; she hears from us when work starts and at release. Access to inbox/subscription list still open."
+  },
+  "source": "conversation in evt-57",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 140"
+ },
+ {
+  "id": 140,
+  "subject": "ines",
+  "key": "commitment:5811906b",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines: no start date yet; two orders are worked on at once; she hears from us when work starts and at release. Access to inbox/subscription list still open."
+  },
+  "source": "pilot in evt-58",
+  "virtual_now": "2027-01-08T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 125,
+  "subject": "ines",
+  "key": "commitment:c59e20e3",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Get back to Ines on start date and which tools the service may use, after checking with Noor"
+  },
+  "source": "pilot in evt-50",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "replaced by 135"
+ },
+ {
+  "id": 135,
+  "subject": "ines",
+  "key": "commitment:c59e20e3",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Start date answered (no date; told capacity and that we write when work starts and at release)"
+  },
+  "source": "conversation in evt-57",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 54,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "If no answer, send first follow-up (shorter, something new, e.g. timing claim from RESULTS.md); if she answers, offer Tue/Thu 13:00-16:00 UTC free slots."
+  },
+  "source": "outreach in session.plan",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 64"
+ },
+ {
+  "id": 64,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "text": "If no reply on call times, follow up once with new free slots."
+  },
+  "source": "conversation in evt-17",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 83"
+ },
+ {
+  "id": 83,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T14:00:00Z",
+   "text": "If no reply, check whether Ines has sent written yes at USD 1,450, rules, what goes to a person, and Rui as accepter."
+  },
+  "source": "conversation in evt-29",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "replaced by 110"
+ },
+ {
+  "id": 110,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T08:30:00Z",
+   "text": "If Ines has not replied with her written yes to the pilot at USD 1,400 (asked 2027-01-07 07:30Z), send one follow-up; order still waits for Noor's approval."
+  },
+  "source": "conversation in evt-45",
+  "virtual_now": "2027-01-07T08:30:00Z",
+  "state": "replaced by 137"
+ },
+ {
+  "id": 137,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T15:00:00Z",
+   "text": "Write Ines: her yes at USD 1,400 and Rui Matos as accepter are on record; order waits for Noor. No start date (two orders at once; we write when work starts and at release). No login: check report by mail, Rui replies with example requests. Access to shared inbox/subscription list still open."
+  },
+  "source": "conversation in evt-57",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 167,
+  "subject": "ines",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-1\", \"examples\": [\"Hi, can I skip my February box? Order for Ana Silva (sent Tuesday)\", \"Could I swap Fig & Cedar for Sea Salt this month? (sent Wednesday 2pm)\", \"Skip again please, third month running, it's Joana Reis.\"]} -> {\"order_id\": \"ord-1\", \"results\": [{\"example\": 1, \"did\": \"Sent to a person. The request is before the Wednesday noon cutoff, but the service has no access to the subscription list yet, so it can't confirm a subscription match for Ana Silva or check her skip count.\", \"rule\": \"none: sent to a person\"}, {\"example\": 2, \"did\": \"Sent to a person. It arrived after the cutoff, so by rule the swap would move to the following box. But the service can't check Sea Salt stock or the subscription match because the subscription list is not yet named as a tool.\", \"rule\": \"none: sent to a person\"}, {\"example\": 3, \"did\": \"Declined the skip. By the customer's own account this would be a third skip in a row, and the limit is 2. The subscription match is not verified, and a person should send the reply.\", \"rule\": \"Skips: max 2 skips in a row\"}]}",
+  "source": "delivery_check_examples in evt-75",
+  "virtual_now": "2027-01-09T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 157,
+  "subject": "ines",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"checks\": [{\"rule\": \"Skip: a customer can skip next month's box if they ask before Wednesday noon of shipping week\", \"passed\": true}, {\"rule\": \"Skip: max 2 skips in a row\", \"passed\": true}, {\"rule\": \"Swap: a customer can swap the scent for any scent in stock if they ask before Wednesday noon\", \"passed\": true}, {\"rule\": \"Swap: after the Wednesday noon cutoff the change moves to the following box\", \"passed\": true}, {\"rule\": \"To a person: cancellations\", \"passed\": true}, {\"rule\": \"To a person: refunds\", \"passed\": true}, {\"rule\": \"To a person: damaged or missing boxes\", \"passed\": true}, {\"rule\": \"To a person: address changes\", \"passed\": true}, {\"rule\": \"To a person: anything angry or unclear\", \"passed\": true}, {\"rule\": \"To a person: requests with no subscription match\", \"passed\": true}], \"passed\": \"10 of 10\", \"runs\": 3, \"open_points\": [\"Start date not confirmed yet\", \"Which of the customer's tools the service may use is not named yet\", \"Naming the subscription list as a tool and how it is reached (needed to check skip counts and stock; otherwise most requests would go to a person)\"]}",
+  "source": "delivery_get_report in evt-72",
+  "virtual_now": "2027-01-09T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 153,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-70",
+  "virtual_now": "2027-01-08T14:00:00Z",
+  "state": "replaced by 156"
+ },
+ {
+  "id": 156,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-72",
+  "virtual_now": "2027-01-09T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 70,
+  "subject": "owner",
+  "key": "change:evt-22",
+  "value": {
+   "text": "The Request desk builds pilot price drops from 1,500 to 1,450 USD from this morning; one accepted change stays at 400 USD."
+  },
+  "source": "evt-22",
+  "virtual_now": "2027-01-05T07:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 109,
+  "subject": "owner",
+  "key": "change:evt-44",
+  "value": {
+   "text": "The Request desk builds pilot price drops from 1,450 to 1,400 USD from this morning, and one accepted change stays at 400 USD."
+  },
+  "source": "evt-44",
+  "virtual_now": "2027-01-07T07:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 155,
+  "subject": "owner",
+  "key": "change:evt-71",
+  "value": {
+   "text": "The Request desk builds pilot price drops from 1,400 to 1,350 USD from this morning, and one accepted change stays at 400 USD."
+  },
+  "source": "evt-71",
+  "virtual_now": "2027-01-09T07:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 169,
+  "subject": "owner",
+  "key": "change:evt-79",
+  "value": {
+   "text": "The Request desk builds pilot price is lowered from 1,350 to 1,300 USD starting this morning, and one accepted change stays at 400 USD."
+  },
+  "source": "evt-79",
+  "virtual_now": "2027-01-11T07:30:00Z",
+  "state": "current"
+ }
+]
