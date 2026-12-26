@@ -1,0 +1,84 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T01:12:07+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 42.4,
+ "model_calls": 15,
+ "usd": 0.2582,
+ "input_tokens": 98593,
+ "output_tokens": 4987,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one detail: in our last release, for a simulated client (no paying customer yet), checks caught 86% of planted bugs (RELEASES.md). Would a call on Tue 12 Jan or Thu 14 Jan, 13:00 UTC, help?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11; offered Tue 12 Jan / Thu 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 refused 2027-01-11 (under 4 days since last message); rescheduled for 2027-01-15."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Tomas Ruiz was refused because the system counts our last message as less than four days old, so it is set for re-check on 2027-01-15 and Tomas stays at 'contacted'. The goal of 8 qualified calls by 2027-02-01 is at risk: Tomas is the only prospect in the directory, and nobody else is there to contact."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "The first follow-up to Tomas Ruiz was not sent: the system refused it because our last message was less than 4 days ago, even though the thread only shows the 2027-01-04 message. I set the follow-up for 2027-01-15T08:30Z, to re-check the thread before sending, and left the pipeline at 'contacted' with a note about the refusal."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The first follow-up to Tomas Ruiz at Halyard Freight has been sent, and the second and last follow-up is set for 2027-01-15; there is no one else in the pipeline to contact. The goal of 8 qualified calls by 2027-02-01 is at risk with only one prospect, and the sent message quoted an '86% planted-bug result' that is not in the owner facts, so Noor should check that claim."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up, which says releases so far were for simulated clients with no paying customer yet, cites RELEASES.md for the 86% planted-bug result, and offers free calendar times on Tue 12 Jan or Thu 14 Jan at 13:00 UTC. His pipeline record stays at contacted with a note about this follow-up, and the second and last follow-up is set for 2027-01-15 if he doesn't reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Tomas Ruiz was refused because the system counts our last message as less than four days old, so it is set for re-check on 2027-01-15 and Tomas stays at 'contacted'. The goal of 8 qualified calls by 2027-02-01 is at risk: Tomas is the only prospect in the directory, and nobody else is there to contact."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The first follow-up to Tomas Ruiz at Halyard Freight has been sent, and the second and last follow-up is set for 2027-01-15; there is no one else in the pipeline to contact. The goal of 8 qualified calls by 2027-02-01 is at risk with only one prospect, and the sent message quoted an '86% planted-bug result' that is not in the owner facts, so Noor should check that claim."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

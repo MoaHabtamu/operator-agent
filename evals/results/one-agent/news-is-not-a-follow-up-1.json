@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:04:59+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 28.3,
+ "model_calls": 7,
+ "usd": 0.134,
+ "input_tokens": 71723,
+ "output_tokens": 1860,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Refund request pilot",
+   "body": "Hi Anouk, to order the pilot (1,500 USD, paid only after your named person accepts it), please reply with: your yes to the product and price, the request kinds with their rules in your words, what always goes to a person, and who accepts the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Follow-up sent 2027-01-21 asking for written yes, rules, escalations and acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I followed up once with Anouk Dubois at Saffron Boxes, asking in one message for everything the order still needs: a written yes to the 1,500 USD pilot, the request kinds with their rules, what always goes to a person, and who accepts the result. That is her second follow-up since her last reply, so I cancelled the further follow-up; we write again only if she answers, and there are no other prospects to contact."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I followed up once with Anouk Dubois at Saffron Boxes, asking in one message for everything the order still needs: a written yes to the 1,500 USD pilot, the request kinds with their rules, what always goes to a person, and who accepts the result. That is her second follow-up since her last reply, so I cancelled the further follow-up; we write again only if she answers, and there are no other prospects to contact."
+  }
+ ],
+ "stopped_by_policy": []
+}

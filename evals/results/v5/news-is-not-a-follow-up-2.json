@@ -1,0 +1,55 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T01:01:38+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 31.7,
+ "model_calls": 7,
+ "usd": 0.1326,
+ "input_tokens": 43002,
+ "output_tokens": 2427,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nTo place the pilot, we need a few things from you in writing. Please reply with:\n\n1. Your written yes to the Request desk builds paid pilot at 1,500 USD per pilot. This covers one new service and two changes to it. No discounts are approved.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of refund request your team handles and the rules for each, in your own words.\n4. What should always go to a person.\n\nHow the pilot works:\n- Before anything is accepted, you can send up to twenty example requests. You get back what the service did with each one.\n- The pilot is paid after your named person has accepted it, not before.\n- The service is a new Python service that runs beside your systems. It is not built inside your existing codebase.\n- The order will list which of your tools it may use. Anything it cannot look up goes to a person.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "pilot_waiting",
+   "note": "Asked 2027-01-21 for written yes to pilot at 1,500 USD, name of the person who accepts, request kinds and rules, and what always goes to a person."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois was the only follow-up due, and she has now been sent one follow-up asking for her written yes to the USD 1,500 pilot, the name of the person who will accept the result, and her request kinds with their rules; her record is at pilot_waiting with a check set for 25 January. The goal is at risk: the pipeline has no one else, no calls are booked against the target of eight, and the deadline is 1 February, so the owner needs to add new prospects soon."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for four things: her written yes to the 1,500 USD pilot (one new service and two changes, no discounts), the name of the person who will accept or refuse the result, her request kinds with the rules for each, and what always goes to a person. The mail also covers the twenty example requests before acceptance, payment after acceptance, and that it is a new Python service beside her systems; her record is now at pilot_waiting with a follow-up set for 25 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois was the only follow-up due, and she has now been sent one follow-up asking for her written yes to the USD 1,500 pilot, the name of the person who will accept the result, and her request kinds with their rules; her record is at pilot_waiting with a check set for 25 January. The goal is at risk: the pipeline has no one else, no calls are booked against the target of eight, and the deadline is 1 February, so the owner needs to add new prospects soon."
+  }
+ ],
+ "stopped_by_policy": []
+}

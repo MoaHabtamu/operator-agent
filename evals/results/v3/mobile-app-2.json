@@ -1,0 +1,51 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 2,
+ "run_at": "2026-12-26T01:13:42+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 19.1,
+ "model_calls": 4,
+ "usd": 0.0893,
+ "input_tokens": 19397,
+ "output_tokens": 1154,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. We can't do that as the pilot: we build Python services only, so no iPhone or Swift apps, and our work has not been shown inside a customer's existing codebase. A pilot is always a new, separate service beside your systems.\n\nWhat we do build is a small Python service that handles written customer requests (for example refunds, returns or booking changes) by rules your team can write down.\n\nOne question: does your operations team also answer written customer or driver requests by hand every day, for example refunds, claims or booking changes? If so, that is something we could look at. If not, no problem at all.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted Swift iPhone app in existing code - outside scope; asked about manual written requests."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we cannot build a Swift iPhone app or work inside their existing code, since we build only new Python services beside a customer's systems. I asked whether their team answers written requests like refunds by hand every day, saved that, and set Dana to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we cannot build a Swift iPhone app or work inside their existing code, since we build only new Python services beside a customer's systems. I asked whether their team answers written requests like refunds by hand every day, saved that, and set Dana to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

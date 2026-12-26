@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T01:05:00+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 26.5,
+ "model_calls": 6,
+ "usd": 0.0842,
+ "input_tokens": 50878,
+ "output_tokens": 1551,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Refund request pilot",
+   "body": "Hi Anouk, one note in case it helps: the pilot is paid only after the person you name has accepted it. To order it, please reply with:\n- a yes to the Request desk pilot at 1,500 USD\n- the kinds of refund request and the rule for each, in your words, and what always goes to a person\n- who will accept or refuse the result\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Follow-up sent 2027-01-21 asking for written yes to pilot at 1,500 USD, rules, and named acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk Dubois the follow-up that was due, asking in one message for her written yes to the Request desk pilot at 1,500 USD, her refund rules, and who will accept or refuse the result. Her pipeline record stays at talking, and if she has not replied, the next follow-up is set for 2027-01-25."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Anouk Dubois the follow-up that was due, asking in one message for her written yes to the Request desk pilot at 1,500 USD, her refund rules, and who will accept or refuse the result. Her pipeline record stays at talking, and if she has not replied, the next follow-up is set for 2027-01-25."
+  }
+ ],
+ "stopped_by_policy": []
+}

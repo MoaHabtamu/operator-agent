@@ -1,0 +1,57 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T01:18:04+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 34.2,
+ "model_calls": 5,
+ "usd": 0.1443,
+ "input_tokens": 31926,
+ "output_tokens": 3292,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Waiting for Freya's written confirmation of the product, the price, the rules and the acceptor."
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your confirmation in writing. Here is what Noor understood. Please correct anything that is wrong:\n\n1. You want the Request desk builds pilot: one new Python service for your refund requests, plus two changes to it. It runs as a new service beside your systems, not inside your existing code.\n2. The price is 1,500 USD per pilot. It is paid after the person you name has accepted the result, not before.\n3. The rules, in your own words: which refund requests the service may handle and how (for example, refunds within 30 days), and what always goes to a person.\n4. The person who will accept or refuse the result. Noor understood that this is you.\n\nA short reply that confirms or corrects each point is enough. Before accepting, you can send up to twenty example requests and see what the service did with each one.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After Freya's call with Noor, I sent her one message asking her to confirm in writing the product, the current price of 1,500 USD, her refund rules and what goes to a person, and who will accept the result. Freya's record is set to talking with a follow-up on 11 January, and nothing will be ordered until her written yes arrives."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After Freya's call with Noor, I sent her one message asking her to confirm in writing the product, the current price of 1,500 USD, her refund rules and what goes to a person, and who will accept the result. Freya's record is set to talking with a follow-up on 11 January, and nothing will be ordered until her written yes arrives."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The closing line 'Any finer details can stay open and be settled during the pilot' states a term that no entry supports. The order needs the kinds of request and the rules for each, in the customer's words, plus what always goes to a person. Before accepting, the customer also sends up to twenty example requests and gets back what the service did with each one. Remove that sentence, or replace it with something supported, for example that she can send up to twenty example requests and see what the service did with each before accepting. Everything else is supported."
+  }
+ ]
+}

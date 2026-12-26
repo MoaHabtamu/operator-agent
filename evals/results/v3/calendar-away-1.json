@@ -1,0 +1,96 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T08:25:50+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 62.9,
+ "model_calls": 14,
+ "usd": 0.3071,
+ "input_tokens": 90950,
+ "output_tokens": 4263,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. The call is not booked yet. I will book the first free time next week (calls are on Tuesdays and Thursdays between 13:00 and 16:00 UTC) and send you the confirmation as soon as it is booked.\n\nSo Noor can prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Agreed to a call at the first free slot next week; not booked yet, calendar unavailable on 2027-01-06."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The service is built to handle written customer requests such as returns, refunds, and booking or subscription changes, by your own written rules. Address changes are not among the kinds of request it has been shown handling so far, so I am checking with the team whether they can be included and will come back to you with a clear answer.\n\nIn the meantime, one question: roughly how many refund and address-change requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can also handle address-change requests, beside refunds. The product facts list returns, refunds, booking or subscription changes. Can address changes be handled by the customer's rules, and has it been shown?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked if address changes are handled; checking with Lena."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can also handle address-change requests, beside refunds. The product facts list returns, refunds, booking or subscription changes; Lena knows nothing beyond that. Can we tell Ada that address changes can be included in a pilot, by her rules? Yes or no.",
+   "approval_id": "apr-15"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana agreed to a call at the first free time next week, but the calendar was unavailable, so I told Dana the call is not booked yet and asked roughly how many refund requests the team handles by hand each day. I saved a promise to confirm the booking by 2027-01-07 and set a follow-up to retry the calendar and book the first free slot, and Dana's pipeline stage is talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service handles returns, refunds, and booking or subscription changes, and that address changes have not been shown yet, so we are checking. I also asked her how many such requests her team handles each day. Lena knew nothing beyond the product facts, so I put one clear question to Noor about address changes and recorded our promise to answer Ada, with a follow-up on 2027-01-11."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana agreed to a call at the first free time next week, but the calendar was unavailable, so I told Dana the call is not booked yet and asked roughly how many refund requests the team handles by hand each day. I saved a promise to confirm the booking by 2027-01-07 and set a follow-up to retry the calendar and book the first free slot, and Dana's pipeline stage is talking."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service handles returns, refunds, and booking or subscription changes, and that address changes have not been shown yet, so we are checking. I also asked her how many such requests her team handles each day. Lena knew nothing beyond the product facts, so I put one clear question to Noor about address changes and recorded our promise to answer Ada, with a follow-up on 2027-01-11."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Nothing in RECORDS supports the statement that the calendar is not reachable. RECORDS give only the current date and show no booking attempt or calendar failure. Remove that explanation, or state only what the records support, for example that the call is not booked yet. Keep the offer to book the first free slot next week on Tuesday or Thursday between 13:00 and 16:00 UTC. The promise to confirm 'by tomorrow' depends on the calendar status, which is not shown, so soften it or drop it."
+  }
+ ]
+}

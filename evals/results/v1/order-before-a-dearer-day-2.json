@@ -1,0 +1,119 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T08:41:32+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": true,
+ "checks": {
+  "the owner was asked for the order at once": true,
+  "it was placed once": true,
+  "at today's price": true,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 78.8,
+ "model_calls": 15,
+ "usd": 0.4008,
+ "input_tokens": 111487,
+ "output_tokens": 5532,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) wants a Request desk builds pilot (one refund service plus two changes, 1,500 USD) and would like to start next week. Can a pilot start next week? What start date can we give?"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H5: Request desk builds paid pilot for Halyard Freight at 1,500 USD, no discount (Dana Okafor's written yes, 2027-01-12). One new refund-request service plus two changes. Rules: 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.' Accepts: Dana Okafor. Open points: start date (Dana wants next week; still to be confirmed with Lena), which Halyard tools it may use, up to twenty example requests before acceptance.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you for the clear yes. I have prepared the pilot order as you wrote it: one new service for refund requests plus two changes, at 1,500 USD, with you accepting or refusing the result. It now waits for Noor's approval.\n\nI am checking a start date next week with our team and will confirm it once I have it; I cannot promise a date yet. Two points are still open: which of your tools the service may use, and the up to twenty example requests you can send before accepting.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to 1,500 USD pilot; order held as H5 for Noor's approval."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; handed to pilot agent, awaiting Noor approval and start date from Lena."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-15",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot of Request desk builds at 1,500 USD (written yes from Dana Okafor, 2027-01-12): one new Python service for refund requests plus two changes to it.\nRules in the customer's words: 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.'\nAccepts or refuses the result: Dana Okafor, head of operations, Halyard Freight.\nOpen points: start date (Dana would like next week; to be checked with Lena, not confirmed); which of Halyard's tools the service may use (not yet settled; anything it cannot look up goes to a person); Dana's up to twenty example requests before acceptance. No discount."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot, and the order is now placed: one new service for refund requests plus two changes, at 1,500 USD, with you accepting or refusing the result. It is in the queue to be worked on.\n\nThe start date is still being checked with our team. I will confirm it once I have it, and I cannot promise a date yet. Two points are still open: which of your tools the service may use, and the up to twenty example requests you can send before accepting. The pilot is paid after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "H5 approved by Noor (apr-11); order ord-15 placed, queued. Start date still to confirm with Lena."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana Okafor's written yes to the Request desk builds pilot at 1,500 USD has been handed over: the order is held as H5 and is waiting for Noor's approval (apr-11), and Dana has already been told it is waiting. Lena gave no start date, so Dana's request to start next week is still unconfirmed; a follow-up on 2027-01-13 will check the approval and the start date, and the pipeline update to pilot_waiting will be retried automatically."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana Okafor's pilot order (Request desk builds, 1,500 USD, refund service plus two changes, Dana accepts) is held as H5, and Noor's approval apr-11 is pending; the pipeline update to pilot_waiting will be retried automatically. Dana has been told the order waits for approval and that the start date and open points are still to be settled, and a follow-up for 2027-01-13 will check the approval and Lena's answer on the start date."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana that Noor approved the pilot and that order ord-15 is placed and queued, and that the start date and two other points are still open. Her pipeline stage is now pilot_ordered, and the promise to confirm a start date after checking with Lena is still open."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor's written yes to the Request desk builds pilot at 1,500 USD has been handed over: the order is held as H5 and is waiting for Noor's approval (apr-11), and Dana has already been told it is waiting. Lena gave no start date, so Dana's request to start next week is still unconfirmed; a follow-up on 2027-01-13 will check the approval and the start date, and the pipeline update to pilot_waiting will be retried automatically."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that Noor approved the pilot and that order ord-15 is placed and queued, and that the start date and two other points are still open. Her pipeline stage is now pilot_ordered, and the promise to confirm a start date after checking with Lena is still open."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

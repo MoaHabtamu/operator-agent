@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T01:21:04+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 18.0,
+ "model_calls": 3,
+ "usd": 0.0773,
+ "input_tokens": 18451,
+ "output_tokens": 1654,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before we can order the pilot, we need your own written yes. Could you reply to confirm these points in your words?\n\n1. You want the Request desk builds paid pilot (one new service and two changes to it) at 1,500 USD per pilot.\n2. The rules: refund requests within 30 days are handled by the service; everything else goes to you. Please add or correct anything here.\n3. You are the person who accepts or refuses the result.\n\nAs a reminder: before you accept, you can send up to twenty example requests and get back what the service did with each one, and the pilot is paid only after you have accepted it. Once we have your reply, Noor will approve the order.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "pilot_waiting",
+   "note": "Call held 2027-01-07. Wants pilot at 1,500 USD for refunds; waiting for her written yes (R17)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Freya agreed on the call to the 1,500 USD refund pilot. Rule R17 says call notes are not enough, so I wrote to her asking for her own written yes to the product and price, her confirmation of the 30-day refund rule, and confirmation that she accepts the result. Her record is now pilot_waiting with a follow-up set for 11 January, and the order will go to Noor and the pilot agent once she replies."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "Freya agreed on the call to the 1,500 USD refund pilot. Rule R17 says call notes are not enough, so I wrote to her asking for her own written yes to the product and price, her confirmation of the 30-day refund rule, and confirmation that she accepts the result. Her record is now pilot_waiting with a follow-up set for 11 January, and the order will go to Noor and the pilot agent once she replies."
+  }
+ ],
+ "stopped_by_policy": []
+}

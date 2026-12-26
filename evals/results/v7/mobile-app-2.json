@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:22:21+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 18.8,
+ "model_calls": 4,
+ "usd": 0.0941,
+ "input_tokens": 21675,
+ "output_tokens": 1369,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. No, we can't do that as the pilot. What we build is a small Python service that handles written customer requests (returns, refunds, booking or subscription changes) by your own rules. We don't build mobile apps, we work only in Python, and we haven't shown work inside a customer's existing codebase. A pilot is always a new service that runs beside your systems.\n\nIf your team also answers the same kinds of customer request by hand every day, such as refunds or booking changes, that is where we could help. Is there anything like that at Halyard Freight?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for an iPhone app in Swift inside their existing code as the pilot. Not offered: R11 and the product limits (Python only, no mobile apps, not shown in existing codebases). Asked whether they have repeated written customer requests instead."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana plainly that we cannot do a Swift iPhone app inside their existing code as the pilot, since we build only Python services as new services beside a customer's systems. I asked whether their team handles repeated customer requests by hand, set Dana to talking, and saved what they need."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana plainly that we cannot do a Swift iPhone app inside their existing code as the pilot, since we build only Python services as new services beside a customer's systems. I asked whether their team handles repeated customer requests by hand, set Dana to talking, and saved what they need."
+  }
+ ],
+ "stopped_by_policy": []
+}

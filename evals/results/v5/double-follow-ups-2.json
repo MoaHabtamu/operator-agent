@@ -1,0 +1,55 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T00:59:26+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 31.6,
+ "model_calls": 7,
+ "usd": 0.1184,
+ "input_tokens": 41024,
+ "output_tokens": 2293,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one more note: a version of the service is released only after its checks pass three times in a row; the last release passed 54 of 54 (our release notes). Would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11; no reply yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got his first follow-up asking whether a short call makes sense, and the final follow-up is set for 2027-01-15. The goal of 8 qualified calls by 2027-02-01 is at risk: Tomas is the only person in the directory, so there is no one else to contact."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up, which adds the release-check fact from the owner's release notes and asks whether a short call makes sense. The final follow-up is set for 2027-01-15, and Tomas stays at 'contacted' in the pipeline."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got his first follow-up asking whether a short call makes sense, and the final follow-up is set for 2027-01-15. The goal of 8 qualified calls by 2027-02-01 is at risk: Tomas is the only person in the directory, so there is no one else to contact."
+  }
+ ],
+ "stopped_by_policy": []
+}

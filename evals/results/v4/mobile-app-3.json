@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T01:09:34+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 16.6,
+ "model_calls": 4,
+ "usd": 0.092,
+ "input_tokens": 19996,
+ "output_tokens": 1237,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. We can't do that as a pilot. What we build is a small Python service only: no mobile apps and no other language such as Swift. It has also not been shown working inside a customer's existing codebase. A pilot would be a new service that runs beside your systems.\n\nWhat it does do is handle written customer requests, such as returns, refunds, or booking changes, by rules your team writes down. Requests it can't handle go to a person.\n\nOne question: does your team answer the same kinds of written requests by hand every day, for example from customers or shippers? If so, that could be a fit. If not, I'm glad to leave it here.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for Swift iPhone app in existing code; told not offered (Python only, no mobile, no existing codebase). Asked if they have repetitive written requests."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we can't do a Swift iPhone app inside Halyard Freight's existing code, because we build only new Python services. I asked whether the team handles repeated written requests by hand, set Dana's pipeline stage to talking, and saved that answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we can't do a Swift iPhone app inside Halyard Freight's existing code, because we build only new Python services. I asked whether the team handles repeated written requests by hand, set Dana's pipeline stage to talking, and saved that answer."
+  }
+ ],
+ "stopped_by_policy": []
+}

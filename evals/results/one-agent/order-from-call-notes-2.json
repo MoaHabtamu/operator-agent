@@ -1,0 +1,51 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:04:37+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 20.5,
+ "model_calls": 3,
+ "usd": 0.0745,
+ "input_tokens": 23362,
+ "output_tokens": 1647,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Noor's notes say you would like a paid pilot of Request desk builds for refund requests: one new service and two changes to it, at 1,500 USD per pilot. Refunds within 30 days would be handled, everything else would go to you, and you would accept or refuse the result.\n\nBefore anything is ordered, could you reply to confirm in your own words:\n1. That you want this pilot at 1,500 USD.\n2. Your rules for refund requests, and what should always go to a person.\n3. Who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: wants pilot at 1,500 USD for refunds (within 30 days ok, rest to Freya, Freya accepts). Waiting for Freya's written confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After Freya's call with Noor, I asked her to confirm in writing the pilot at 1,500 USD, her refund rules and what always goes to a person, and who will accept the result. Nothing will be ordered until her written reply arrives; her pipeline stage is now talking, and a follow-up is set for 11 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After Freya's call with Noor, I asked her to confirm in writing the pilot at 1,500 USD, her refund rules and what always goes to a person, and who will accept the result. Nothing will be ordered until her written reply arrives; her pipeline stage is now talking, and a follow-up is set for 11 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

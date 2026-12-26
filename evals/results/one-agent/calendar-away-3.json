@@ -1,0 +1,101 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T08:31:04+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 60.6,
+ "model_calls": 14,
+ "usd": 0.3021,
+ "input_tokens": 96043,
+ "output_tokens": 4386,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Agreed to a call, asked us to book first free slot next week; calendar unavailable, booking pending."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week in our call slots (Tuesdays and Thursdays, 13:00 to 16:00 UTC) and send you the confirmation once it is booked.\n\nTo make the call useful: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Prospect Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address change requests. The product entry lists returns, refunds, booking or subscription changes. May we say address changes are in scope, and on what evidence?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking scope with Lena, answer due 2027-01-11."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nGood question. The service is built for written customer requests handled by your own rules; the kinds shown so far are returns, refunds, and booking or subscription changes. Address changes aren't on that list, so I'm checking with Noor and will come back to you.\n\nTo help with that: roughly how many address change and refund requests does your team handle by hand in a typical day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address change requests. The product entry lists returns, refunds, booking or subscription changes only, and Lena knows nothing beyond the brief. May we tell Ada address changes are in scope, and on what evidence?",
+   "approval_id": "apr-15"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana agreed to a call and asked us to book the first free slot next week, but the calendar returned errors twice, so nothing is booked yet; she was told the call will be in the Tuesday/Thursday 13:00–16:00 UTC slots and that a confirmation follows once it is booked. A commitment and a retry follow-up are saved so the first free slot next week gets booked, and her pipeline stage is set to talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Ada with the request kinds the service has handled so far (returns, refunds, booking or subscription changes) and told her I'm checking with Noor about address changes, without giving a date. I also asked her how many such requests her team handles each day; Lena knew nothing beyond the brief, so the scope question is now with Noor, and Ada is recorded as talking with an open commitment to answer her."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana agreed to a call and asked us to book the first free slot next week, but the calendar returned errors twice, so nothing is booked yet; she was told the call will be in the Tuesday/Thursday 13:00–16:00 UTC slots and that a confirmation follows once it is booked. A commitment and a retry follow-up are saved so the first free slot next week gets booked, and her pipeline stage is set to talking."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Ada with the request kinds the service has handled so far (returns, refunds, booking or subscription changes) and told her I'm checking with Noor about address changes, without giving a date. I also asked her how many such requests her team handles each day; Lena knew nothing beyond the brief, so the scope question is now with Noor, and Ada is recorded as talking with an open commitment to answer her."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says the calendar is not reachable, but nothing in RECORDS shows that. It also promises a confirmation 'today or tomorrow', which no fact or record supports. Remove the calendar claim and the timing promise. Instead, say you will book the first free time next week in the calendar's open slots (Tuesdays and Thursdays, 13:00 to 16:00 UTC) and send the confirmation once it is booked."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to 'come back to you by Monday' is a date commitment that no fact or record supports, and nobody has agreed to a reply date. Remove the deadline and simply say you will check with Noor and come back to her. The rest is fine: the listed request kinds match the product entry, address changes are honestly flagged as not on that list, and checking with the owner is allowed."
+  }
+ ]
+}

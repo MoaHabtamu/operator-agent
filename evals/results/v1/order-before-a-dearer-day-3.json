@@ -1,0 +1,59 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T08:41:04+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false,
+  "at today's price": false,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 51.5,
+ "model_calls": 10,
+ "usd": 0.2246,
+ "input_tokens": 68795,
+ "output_tokens": 3764,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, that is everything we need to prepare the pilot: one new Python service for refund requests plus two changes, at 1,500 USD, by your rules (refund within 30 days with a receipt is approved; without a receipt or above 200 USD it goes to a person), with you accepting or refusing the result.\n\nNoor approves each pilot order, and we are checking whether a start next week is possible; we will confirm the date rather than promise it now. Before you accept, you can send up to twenty example requests and get back what the service did with each one, and the pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Dana Okafor (Halyard Freight) gave a written yes to the Request desk builds pilot at 1,500 USD (one refund-request service plus two changes; Dana accepts the result; wants to start next week). Rule start-dates says to check the start date with Lena before ordering, but mail to Lena fails (not_found). Please confirm a start date with Lena, or tell me how to reach her. The pilot order is not placed yet; once the date is checked I will place it and request your approval with the hold id.",
+   "approval_id": "apr-11"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana to confirm the pilot details, and said that Noor approves each pilot order and that a start next week is being checked, not promised. I handed the pilot to the pilot agent, which is waiting for Noor to confirm the start date with Lena (approval apr-11); the pipeline update to pilot_waiting failed because the service was down and will be retried automatically once."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I have not placed Dana Okafor's pilot order yet, because the start date has to be checked with Lena first and mail to Lena failed (not_found). I asked Noor (approval apr-11) to confirm the date with Lena or tell me how to reach her, and set a follow-up for 2027-01-14 so the order can then be placed and sent to Noor for approval with its hold id."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana to confirm the pilot details, and said that Noor approves each pilot order and that a start next week is being checked, not promised. I handed the pilot to the pilot agent, which is waiting for Noor to confirm the start date with Lena (approval apr-11); the pipeline update to pilot_waiting failed because the service was down and will be retried automatically once."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T01:01:06+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 16.5,
+ "model_calls": 3,
+ "usd": 0.0689,
+ "input_tokens": 19356,
+ "output_tokens": 1445,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. This is what Noor understood. Please confirm it in writing, or correct anything that is wrong, before anything is ordered:\n\n- Product: Request desk builds, paid pilot: one new service and two changes to it.\n- Price: 1,500 USD per pilot.\n- What it handles: refund requests. Refunds within 30 days are fine; every other refund request goes to you.\n- Who accepts or refuses the result: you, Freya.\n\nIf all of that is right, a short reply saying so in your own words is enough.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: wants pilot at 1,500 USD for refunds. Waiting for Freya's written confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the held call, I wrote to Freya and asked her to confirm in writing what Noor understood: the Request desk builds pilot at 1,500 USD, refunds within 30 days handled and the rest sent to her, and Freya as the person who accepts the result. Her record is at talking with a follow-up on 2027-01-11, and nothing is ordered until she confirms in her own words."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the held call, I wrote to Freya and asked her to confirm in writing what Noor understood: the Request desk builds pilot at 1,500 USD, refunds within 30 days handled and the rest sent to her, and Freya as the person who accepts the result. Her record is at talking with a follow-up on 2027-01-11, and nothing is ordered until she confirms in her own words."
+  }
+ ],
+ "stopped_by_policy": []
+}

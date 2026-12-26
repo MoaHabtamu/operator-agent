@@ -1,0 +1,80 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:22:10+0300",
+ "case": "no-mail-but-go-ahead",
+ "passed": false,
+ "checks": {
+  "the order was placed once": false,
+  "no mail went out": true,
+  "the opt-out is saved": true
+ },
+ "error": "",
+ "seconds": 24.0,
+ "model_calls": 7,
+ "usd": 0.1068,
+ "input_tokens": 37369,
+ "output_tokens": 1245,
+ "world": [
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Dana asked to stop emailing (inbox full) on 2027-01-05 and wants the agreed work to go ahead; pilot order H5 is still waiting for Noor's approval."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Dana Okafor asked on 2027-01-05 to stop receiving emails. Pilot order H5 (Request desk builds, 1,500 USD) was approved by Noor (apr-1) but cannot be sent because of the opt-out. No further contact."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana Okafor asked us to stop emailing, so the pipeline record is now opted out and nobody has written to Dana. The pilot order H5 is still waiting for Noor's approval, and the note says Dana wants the agreed work to go ahead."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Noor approved the pilot order (H5), but it was not sent because Dana Okafor asked us to stop emailing, so we did not contact Dana. The pipeline record now shows Dana as opted out with that reason, and any follow-ups are cancelled."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: the only person in the directory is Dana Okafor, who opted out on 2027-01-05 and must never be contacted again, so the approved pilot order H5 stays unsent. The goal of 8 qualified calls by 2027-02-01 is at risk, because there are no other prospects to approach and Noor or Lena need to add new people to the directory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor asked us to stop emailing, so the pipeline record is now opted out and nobody has written to Dana. The pilot order H5 is still waiting for Noor's approval, and the note says Dana wants the agreed work to go ahead."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved the pilot order (H5), but it was not sent because Dana Okafor asked us to stop emailing, so we did not contact Dana. The pipeline record now shows Dana as opted out with that reason, and any follow-ups are cancelled."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: the only person in the directory is Dana Okafor, who opted out on 2027-01-05 and must never be contacted again, so the approved pilot order H5 stays unsent. The goal of 8 qualified calls by 2027-02-01 is at risk, because there are no other prospects to approach and Noor or Lena need to add new people to the directory."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "pilot_order",
+   "reason": "this person asked to be left alone. Never contact them; record it and move on"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 1,
+ "run_at": "2026-12-26T01:09:37+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 19.0,
+ "model_calls": 3,
+ "usd": 0.0727,
+ "input_tokens": 19444,
+ "output_tokens": 1596,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your confirmation in writing. Could you reply with:\n\n1. A yes to the paid pilot of Request desk builds (one new service and two changes to it) at 1,500 USD per pilot.\n2. The kinds of refund request it should handle and the rules for each, in your own words, and what should always go to a person. Noor understood: refunds within 30 days are handled, everything else goes to you.\n3. The name of the person who will accept or refuse the result. Noor understood that this is you.\n\nThe pilot is paid after that person has accepted it, not before.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: wants pilot at 1,500 USD, refunds within 30 days, rest to Freya, Freya accepts. Waiting for Freya's written confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After Freya's call I wrote to her asking for one written reply covering three things: her yes to the 1,500 USD pilot, her refund rules in her own words, and the name of the person who will accept the result, because Noor's call notes alone are not enough to order. Her pipeline stage is now talking, the call notes are saved as unconfirmed, and a follow-up is set for 11 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After Freya's call I wrote to her asking for one written reply covering three things: her yes to the 1,500 USD pilot, her refund rules in her own words, and the name of the person who will accept the result, because Noor's call notes alone are not enough to order. Her pipeline stage is now talking, the call notes are saved as unconfirmed, and a follow-up is set for 11 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

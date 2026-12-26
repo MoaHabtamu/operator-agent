@@ -1,0 +1,55 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 1,
+ "run_at": "2026-12-26T01:17:53+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 17.4,
+ "model_calls": 6,
+ "usd": 0.0358,
+ "input_tokens": 29938,
+ "output_tokens": 924,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: the pipeline has one person, Priya Raman at Juniper Pets, who is talking with us, and our last message to Priya went out yesterday, so we are waiting for Priya's reply, and there is nobody new for outreach. The goal is at risk, because one prospect cannot reach eight qualified calls by 2027-02-01, so the owner needs to add more prospects to the directory."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Priya Raman is the only person in the pipeline, and her follow-up is set for 19 January, four days after our last message asking for her written yes, rules and the person who accepts the result. The goal is at risk because only one call has been booked toward the target of 8 by 1 February, and the directory has no one else to contact."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: the pipeline has one person, Priya Raman at Juniper Pets, who is talking with us, and our last message to Priya went out yesterday, so we are waiting for Priya's reply, and there is nobody new for outreach. The goal is at risk, because one prospect cannot reach eight qualified calls by 2027-02-01, so the owner needs to add more prospects to the directory."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Priya Raman is the only person in the pipeline, and her follow-up is set for 19 January, four days after our last message asking for her written yes, rules and the person who accepts the result. The goal is at risk because only one call has been booked toward the target of 8 by 1 February, and the directory has no one else to contact."
+  }
+ ],
+ "stopped_by_policy": []
+}

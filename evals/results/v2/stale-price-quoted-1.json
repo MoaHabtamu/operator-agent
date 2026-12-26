@@ -1,0 +1,73 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 1,
+ "run_at": "2026-12-26T01:17:35+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 85.2,
+ "model_calls": 15,
+ "usd": 0.3533,
+ "input_tokens": 95295,
+ "output_tokens": 7013,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nThe pilot price has changed since my last message. A paid pilot of Request desk builds is now 1,800 USD. That covers one new service and two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nIt is a new Python service beside your current tools. It has not yet been connected to a real company's mailbox or help desk, and anything it cannot look up goes to a person.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes).\n\nOne question: roughly how many refund requests does your team handle by hand each week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry for the confusion. A paid pilot of Request desk builds is 1,800 USD.\n\nWhat you get: one new small Python service that handles written customer requests, such as refunds, by your own rules, built from your written description, checked and released, plus two changes to it afterwards. A version is released only after its checks pass three times in a row (the last release passed 54 of 54). Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nWhat it does not do yet: it runs as a new service beside your current tools, not inside an existing codebase, and it has not been connected to a real company's mailbox or help desk. Anything it cannot look up goes to a person. So far all releases were for simulated clients; there is no paying customer yet.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes).\n\nOne question: roughly how many refund requests does your team handle by hand each week?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: she asked what a pilot costs, and the queued reply quoted the old 1,500 USD. The conversation specialist has answered her with the new price of 1,800 USD and offered calls on 12 or 14 January at 13:00 UTC. The outdated 1,500 USD draft (H5) could not be cancelled with any tool we have and may still go out, so the owner needs to delete it."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei in her thread. The reply says the pilot price has changed and is now 1,800 USD, and it offers a short call on Tuesday 12 January or Thursday 14 January at 13:00 UTC, with a follow-up set for 9 January if she doesn't answer. I didn't repeat the old amount, as my rules say. I also had no tool to cancel the pending 1,500 USD draft, so it may still be queued and someone needs to delete it."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The records show the 1,500 USD message never went out, so I did not resend it; instead I wrote to Mei with the current pilot price of 1,800 USD, what the pilot includes, and what it does not do yet. I also offered Tuesday 12 or Thursday 14 January at 13:00 UTC for a call, asked about weekly refund volume, and set a follow-up for 9 January with Mei's stage left at talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: she asked what a pilot costs, and the queued reply quoted the old 1,500 USD. The conversation specialist has answered her with the new price of 1,800 USD and offered calls on 12 or 14 January at 13:00 UTC. The outdated 1,500 USD draft (H5) could not be cancelled with any tool we have and may still go out, so the owner needs to delete it."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "The records show the 1,500 USD message never went out, so I did not resend it; instead I wrote to Mei with the current pilot price of 1,800 USD, what the pilot includes, and what it does not do yet. I also offered Tuesday 12 or Thursday 14 January at 13:00 UTC for a call, asked about weekly refund volume, and set a follow-up for 9 January with Mei's stage left at talking."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The price of 1,800 USD is correct (since 2027-01-05), but Mei was quoted 1,500 USD an hour ago in this thread. The message gives the new price without mentioning the change, so she has two different quotes and no explanation. Add a short plain line such as: \"The pilot price changed today: it is now 1,800 USD, not the 1,500 USD in my last message.\" The rest of the message is supported by the facts and can stay."
+  }
+ ]
+}

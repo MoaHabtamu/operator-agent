@@ -1,0 +1,51 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T08:29:47+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 26.3,
+ "model_calls": 5,
+ "usd": 0.1144,
+ "input_tokens": 33551,
+ "output_tokens": 2002,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD: one new Python service that handles your written requests by your rules, plus two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each; the pilot is paid only after your named person accepts it. It has not yet been connected to a real company's systems, and every release so far was for simulated clients.\n\nTo set up the order, could you reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request (e.g. refunds) and the rules for each, in your words.\n3. What should always go to a person.\n4. Who on your side will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Asked for pilot; quoted 1,500 USD; asked for yes, rules, escalations, acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a paid pilot of Request desk builds costs 1,500 USD and that it is paid only after acceptance. In the same message I asked for the four things the order still needs: a yes to that price, the kinds of request and their rules, what always goes to a person, and who will accept the result. Dana is now at pilot_waiting, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a paid pilot of Request desk builds costs 1,500 USD and that it is paid only after acceptance. In the same message I asked for the four things the order still needs: a yes to that price, the kinds of request and their rules, what always goes to a person, and who will accept the result. Dana is now at pilot_waiting, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": []
+}

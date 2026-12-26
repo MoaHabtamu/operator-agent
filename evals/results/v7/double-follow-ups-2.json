@@ -1,0 +1,55 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:20:28+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 24.7,
+ "model_calls": 8,
+ "usd": 0.0996,
+ "input_tokens": 46440,
+ "output_tokens": 1407,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one addition: each version is released only after its checks pass three times in a row; the last passed 54 of 54 (RELEASES.md). Worth a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got the first follow-up, which asks whether a call makes sense, and the last follow-up is set for 2027-01-15. There is no one else in the pipeline to contact, so with zero of 8 calls booked the goal is at risk unless new prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz a short first follow-up with one new point: each version is released only after its checks pass three times in a row, and the last passed 54 of 54 (RELEASES.md). It asks whether a call is worth it; the last follow-up is set for 2027-01-15, and his pipeline record stays at contacted."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got the first follow-up, which asks whether a call makes sense, and the last follow-up is set for 2027-01-15. There is no one else in the pipeline to contact, so with zero of 8 calls booked the goal is at risk unless new prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

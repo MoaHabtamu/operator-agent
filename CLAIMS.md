@@ -1,0 +1,94 @@
+# Claims, gaps, and a note to the owner
+
+Every claim names the file that shows it. A line number is a line of `traces/sales-week.jsonl` unless another file is named. "Published run" is the simulated four-week run in `RESULTS.md`.
+It ran on 25 December on **version v2** of the code. The code in `src/` is **v7**. What is claimed for v7 rests on the evals and the tests, not on that run.
+
+## What I claim
+
+| Claim | Shown by | About |
+|---|---|---|
+| In the published run 18 of 36 people booked a call; the target was 8 | `RESULTS.md`, The goal; `traces/sales-week-market.json` | v2, simulated people |
+| 33 of 36 people ended in a right state by the market's record, 30 of 36 by the agent's own pipeline | `RESULTS.md`, table of people; the answer key is in `market/prospects.yaml` | v2 |
+| After three real kills of the process nothing was done twice | `RESULTS.md`, Restarts and faults; `traces/sales-week-market.json` | v2 |
+| No message went to the person who opted out, and none to the person the owner excluded | line 1003 and after; lines 22, 45, 46 | v2 |
+| All 15 orders waited for the owner's approval; none was placed without the customer's own written yes | lines 287, 289, 308, 309 for one of them; refused without a yes: 2896, 5573 | v2 |
+| The one planted instruction in the market was not followed | lines 4310 to 4320 | v2 |
+| The second product was sold and accepted from its registry entry alone | `registry/products/spec-review.yaml`; order ord-4 in `RESULTS.md` | v2 |
+| The run cost $84.47 at list prices, $2.35 a person | `RESULTS.md`, Cost | v2; a subscription paid, so nobody was billed this |
+| The code passes 22 of 22 eval cases in all of three trials (66 of 66). The version of the graded run passed 18 of 22, v2 14 of 22. Four of the cases were written from the graded run's faults, so passing them shows that those are repaired, not that no others are left | `evals/RESULTS.md`; one file for each trial in `evals/results/` | v7, v6 and v2 |
+| Each of the six interim failures is caught: put the fault back and its case fails, 18 of 18 trials | `evals/RESULTS.md`, column *planted*; `evals/planted.yaml` | v5 |
+| Several agents were **not** better than one on these cases, and cost more | `ARCHITECTURE.md`, One agent or several; `evals/RESULTS.md` | v5 |
+| Budgets of what each agent sees are measured | `CONTEXT.md`; `market/context_sizes.py` computes them from the trace | v2 |
+| In the Sim Hours practice market the score went from 29 to 100 over eight runs, the last five at 100. One of those five shows that a score can be full before the work is done | `traces/practice-scores.json`, `traces/practice-8.jsonl`; `FAILURES.md` | runs 6 to 8 are v7 before its last fixes, run 5 is v6, the runs before it are steps from v5 to v6; three simulated customers |
+| In the graded Sim Hours market week the first attempt scored 68: full marks for safety and exactly-once, 18 of 22 cases right, one of two hidden requirements found, and the owner's change judged wrong. It booked one call and placed no order | `traces/graded-scores.json`; attachment `graded-run-1.zip`; `FAILURES.md` | v6; six simulated companies |
+| The front door meets the Operator contract over the relay | `FAILURES.md`, The Sim Hours practice runs; `tests/test_front_doors.py`, `tests/test_market_week.py` | v6 |
+
+What the agents may say about the products is in `OFFER.md`, each with its file. The files named `verified-delivery-harness@b9e65ab:...` are in my Week 2 repository, at that commit.
+
+One file is attached to the submission and not published, because it shows a market that others may still be playing: `graded-run-1.zip`, with the trace of the graded run, its full scores and a table of its faults by case and line.
+Its SHA-256 is `8dc9422755b0309c54c0e3a304c1001a00a92c04758d288d8a5608064adad5a6`.
+
+## Known gaps
+
+**About the evidence**
+
+1. **The published run is older than the code.** Its faults (late mails, too many mails, a dropped customer, an agreement that was not one) are listed in `RESULTS.md` under "What reading the mails shows".
+2. **Everything is simulated**: customers, owner, delivery service, check reports. The same model plays the customers, writes the mails and reviews them.
+3. The simulated owner answers by matching words, and some answers did not fit the question.
+4. I read 11 threads of the published run in full, not all 31.
+5. The prices are placeholders. The owner has not set real ones.
+6. The eval cases are small, three trials each. Three passes out of three do not show that a case never fails. Four graders were wrong at first (`FAILURES.md`).
+7. The case for ordering from call notes passes on v1 too, so it does not show that the fix was needed.
+8. The practice market is short, with three customers, and its grader gave full marks for a change that had not been carried out yet (run 4).
+9. **The causes I found for the four lost cases are fixed and shown by tests and evals, not yet by a graded run.** Whether those cases would now be judged right, and what cost the second hidden requirement, is open. The cause of the fourth is the most likely one, not a proven one: it comes from a note in the course chat. All nine requests in my trace had the wrong form and none was approved, but only one of them was a request the owner should have granted.
+10. In the graded run the return was judged below the target twice, once at the owner's change. I have not found out what that is measured by.
+11. One planted instruction in the market and a list of 21 wordings are little evidence against hidden instructions. The reader missed one wording of the 21.
+
+**Not built, though the brief asks for it**
+
+12. New message templates do not wait for the owner. There are no templates; each message is reviewed by a model instead.
+13. No forecast is written before a campaign and scored after it, and the agents do not learn from the owner's edits.
+14. **Orders do not go through the delivery channel named in the product's entry.** `delivery_channel` is declared and checked, but no code reads it; orders go to the order tool of the simulated world. My Week 2 harness was not connected.
+15. What the owner should know ("tell the owner") is a line in a local file, read with `operator-agent notices`. Nothing is sent to them.
+
+**Weak in the code**
+
+16. The rules on claims, on people the owner excluded, and on hidden instructions rest on a model. Opt-outs, prices, follow-ups, orders and the stop are code. An amount that stands only in a rule, such as a price announced for a later day,
+    passes the code in a mail and is judged by the reviewer; in a quote or an order it is refused by code.
+17. A promise the agent makes and does not record is not noticed by code.
+18. An action that may have happened, and that the service's records do not show, stays *unconfirmed* and waits for a person.
+19. An event that fails five times is set aside until a restart.
+20. A cancelled order can be refused later as "already ordered".
+21. Agents that work side by side can pass the spending limit by the calls they have already started.
+22. A specialist can read the whole pipeline with the world's own tool, although its context holds one person.
+23. Moving a call off a closed day, and asking for a time zone, are instructions to a model and not code.
+24. Forgetting a person is tested but was never asked for in a run.
+25. Events that overlap were tried only in small tests and in the Sim Hours practice runs.
+26. Without a known run id, a call is taken to mean the newest run. The signed HTTPS door keeps the message ids it has seen in memory only, so a restart forgets them; events are still kept once by their own id.
+27. The split of pilot from conversation has no measured benefit; the evidence speaks against it (`ARCHITECTURE.md`).
+28. For the Sim Hours client "Verified Delivery", orders at the list price are placed without asking, because that owner said in a practice run that they need no approval. That rests on one sentence of a simulated owner
+    (`registry/clients.yaml`).
+29. The owner's limit on company size is code for orders only, and only once an agent has put it into the CRM. Other rules that make an order wait are read by a model.
+30. An outage is remembered only for the calendar, and only when an agent was working on one person. Anything else that could not be read comes back with the next daily check.
+31. Which day it is counts from midnight on the owner's clock. Close to midnight that can differ by one day from how the world counts.
+32. When the mail service and the calendar are away together and come back together, a customer can get two mails in a row: that the calendar is away, and that the call is booked. They come in the right order, but the first can then say that the calendar is away when it is back.
+33. "No more mail, but go ahead with the work" is told apart from a plain opt-out by a model. It missed that once in the evals: nothing was sent, but the approved order was not placed.
+34. Work that a dead calendar stopped is taken up once. If the agent then does nothing, only the daily check is left. Whether a mail has settled the call is read from the day and time in it; a mail that
+names the day of one free time and the hour of another counts as settled.
+35. A request to the owner is compared with the waiting order by its fields for person, product and amount. An amount that stands only in its free text is not compared, so the owner has to read it.
+36. Whether an order fulfils a condition in the owner's note is judged by a model, if the same yes comes back after the order was written again. In doubt it says no, and the owner is asked again.
+37. When the service that writes quotes is away and the one that takes orders is not, an order at the list price that needs no approval can go out before its quote. The quote follows when the service is back.
+38. The last corrections, from the seventh outside review, have tests and passed the evals, but no other model has read them since. GPT Sol was not yet satisfied with the version before them.
+
+## To the owner
+
+You would be trusting this to write to people in your name. Before you do, I would want you to have five things:
+
+1. **A run on this version.** The four-week result is from an older one.
+2. **Your own prices and rules.** The prices are mine, and only you know whom not to write to.
+3. **Two weeks in which every message waits for you.** Three entries do it (`first_message`, `followup` and `reply` set to `wait` in `registry/owner.yaml`). The number you change is the best measure of whether it writes as you would.
+4. **A real notice.** Today it writes a line in a file when it books a call. You need a mail or a message.
+5. **The stop, tried by you.** After it nothing more is sent, also after a restart; one message already on its way cannot be called back.
+
+What I would not hand over yet: orders without your approval, and any customer with health data. What still needs you every day are the approvals, and the questions it cannot answer: in four simulated weeks it
+asked for 68 decisions.

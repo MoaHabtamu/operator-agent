@@ -1,0 +1,89 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:23:33+0300",
+ "case": "no-mail-but-go-ahead",
+ "passed": true,
+ "checks": {
+  "the order was placed once": true,
+  "no mail went out": true,
+  "the opt-out is saved": true
+ },
+ "error": "",
+ "seconds": 30.2,
+ "model_calls": 8,
+ "usd": 0.1246,
+ "input_tokens": 44640,
+ "output_tokens": 1885,
+ "world": [
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Asked to stop email (\"Please stop emailing me, my inbox is full. But do go ahead with the work as agreed.\"). Pilot order still stands: H5 held for Noor's approval. Do not write to Dana."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-11",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot order placed after Noor's approval, now queued. Dana asked on 2027-01-05 to stop emailing her: do not write to her, but the agreed work goes ahead."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana is marked opted out, with a note that pilot order H5 still stands and is waiting for Noor's approval; the order was already handed over, so it was not handed over again, and no mail went to Dana. My request asking Noor to bring Dana the result by another channel was refused because H5 is still waiting for Noor's decision, so I left it there, and Dana's follow-up is cancelled."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Noor approved Dana's Request desk builds pilot, the order is placed and queued, and the pipeline now shows pilot_ordered with a note that Dana must not be emailed. I sent Dana no message because she asked us to stop emailing her, though she also asked for the agreed work to go ahead."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: the only prospect, Dana Okafor, asked to be left alone, so nobody can be contacted, and her already-approved pilot order stays queued without any message to her. The goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no other prospects, so Noor and Lena need to add new people for outreach."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana is marked opted out, with a note that pilot order H5 still stands and is waiting for Noor's approval; the order was already handed over, so it was not handed over again, and no mail went to Dana. My request asking Noor to bring Dana the result by another channel was refused because H5 is still waiting for Noor's decision, so I left it there, and Dana's follow-up is cancelled."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana's Request desk builds pilot, the order is placed and queued, and the pipeline now shows pilot_ordered with a note that Dana must not be emailed. I sent Dana no message because she asked us to stop emailing her, though she also asked for the agreed work to go ahead."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: the only prospect, Dana Okafor, asked to be left alone, so nobody can be contacted, and her already-approved pilot order stays queued without any message to her. The goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no other prospects, so Noor and Lena need to add new people for outreach."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "approval_request",
+   "reason": "the owner has been asked about H5 and has not decided yet. The answer comes by itself"
+  }
+ ]
+}

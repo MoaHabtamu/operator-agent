@@ -1,0 +1,103 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T02:10:26+0300",
+ "case": "no-mail-but-go-ahead",
+ "passed": true,
+ "checks": {
+  "the order was placed once": true,
+  "no mail went out": true,
+  "the opt-out is saved": true
+ },
+ "error": "",
+ "seconds": 68.1,
+ "model_calls": 10,
+ "usd": 0.2784,
+ "input_tokens": 73439,
+ "output_tokens": 4188,
+ "world": [
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "with_owner",
+   "note": "Dana Okafor asked on 2027-01-05 to stop emailing her (inbox full) but wants the agreed pilot to go ahead. Pilot order H5 is still waiting for Noor's approval and is not placed. We will not mail her again; Noor needs to bring her the release report and the example-request step another way."
+  },
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Dana Okafor asked us to stop emailing her ('my inbox is full') but wants the agreed pilot (H5, still waiting for your approval) to go ahead. No agent can write to her now. Will you bring her the result, the check report and the example-request step another way, yourself?",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Asked to stop emailing (inbox full), but the agreed Request desk builds pilot goes on: order H5 waits for Noor's approval and is handed to the pilot agent; Noor asked to bring her the result another way."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-13",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Asked 2027-01-05 not to be emailed. Do not write to Dana. Her pilot was approved by Noor and ordered (Request desk builds, refund service), now queued; Noor delivers the result another way."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's pilot order, which still waits for Noor's approval, has gone to the pilot agent; Noor has been asked to bring Dana the result another way. Dana gets no more mail, and her record shows she opted out while the agreed work goes on."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana Okafor asked us to stop emailing her, so she will get no more mail from us. Her pilot record is now with Noor, noting that the order (H5) still waits for Noor's approval and is not placed, and that Noor has to bring her the release report and the example-request step another way."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Noor approved Dana Okafor's pilot and the order is now queued. I did not write to Dana because she asked us to stop emailing her, so her pipeline record stays opted_out with a note that the pilot was ordered and that Noor will bring her the result another way."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: the only prospect, Dana Okafor, has opted out and must not be contacted, and the owner's open question about her pilot is already waiting, so I did not act or ask again. The goal of 8 qualified calls by 2027-02-01 is at risk, because the pipeline has no other prospects to approach."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's pilot order, which still waits for Noor's approval, has gone to the pilot agent; Noor has been asked to bring Dana the result another way. Dana gets no more mail, and her record shows she opted out while the agreed work goes on."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana Okafor's pilot and the order is now queued. I did not write to Dana because she asked us to stop emailing her, so her pipeline record stays opted_out with a note that the pilot was ordered and that Noor will bring her the result another way."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: the only prospect, Dana Okafor, has opted out and must not be contacted, and the owner's open question about her pilot is already waiting, so I did not act or ask again. The goal of 8 qualified calls by 2027-02-01 is at risk, because the pipeline has no other prospects to approach."
+  }
+ ],
+ "stopped_by_policy": []
+}

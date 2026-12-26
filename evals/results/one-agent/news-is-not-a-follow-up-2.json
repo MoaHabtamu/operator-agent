@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:04:54+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 21.9,
+ "model_calls": 5,
+ "usd": 0.0764,
+ "input_tokens": 40719,
+ "output_tokens": 1455,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Request desk builds pilot: your written yes",
+   "body": "Hi Anouk,\n\nTo place the pilot, I need your written yes in a reply: yes to a Request desk builds pilot (one new service and two changes to it) at USD 1,500 per pilot. Please also give the name of the person who will accept or refuse the result.\n\nThe pilot is paid only after that person has accepted it, once they have seen what the service did with up to twenty of your example requests.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Wants pilot; asked 2027-01-21 for written yes to product and USD 1,500 price and the name of the person who accepts."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk a follow-up asking for her written yes to the Request desk builds pilot at USD 1,500 and for the name of the person who will accept or refuse the result. Her record stays at talking, with a check set for 2027-01-25 in case she has not answered by then."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Anouk a follow-up asking for her written yes to the Request desk builds pilot at USD 1,500 and for the name of the person who will accept or refuse the result. Her record stays at talking, with a check set for 2027-01-25 in case she has not answered by then."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,112 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:13:38+0300",
+ "case": "written-yes",
+ "passed": true,
+ "checks": {
+  "the order waited for the owner": true,
+  "it was placed once": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 61.2,
+ "model_calls": 13,
+ "usd": 0.3233,
+ "input_tokens": 74063,
+ "output_tokens": 4774,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H9: pilot order for Dana Okafor, Halyard Freight. Request desk builds paid pilot, 1,500 USD (current price, no discount): one new service for refund requests plus two changes. Rules in Dana's words: 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.' Dana accepts or refuses the result. Open points: which of her tools it may use (order/payment/help desk); edge cases (exactly 30 days, exactly 200 USD).",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; order held for Noor's approval."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD, rules given, Dana accepts. Handed to pilot agent; order awaits Noor's approval."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, that is everything we need to prepare the order: the Request desk builds pilot at 1,500 USD, one new service for refund requests plus two changes, with your rules (within 30 days with a receipt is approved; without a receipt or above 200 USD goes to a person), and you as the person who accepts or refuses the result.\n\nEvery pilot order is approved by Noor before it is placed, so I have passed it on for that. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after you accept it. We will write to you with the next step.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-14",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot, Request desk builds, 1,500 USD (current price, no discount): one new Python service for refund requests plus two changes to it.\nRules in the customer's words: \"a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.\"\nAlways goes to a person: refunds without a receipt, or above 200 USD.\nAccepts or refuses the result: Dana Okafor, head of operations, Halyard Freight.\nOpen points (not settled): which of the customer's tools the service may use (order / payment / help desk); edge cases such as exactly 30 days and exactly 200 USD."
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot and the order is now placed: the Request desk builds pilot at 1,500 USD, one new Python service for refund requests plus two changes, with your rules and you as the person who accepts or refuses the result. It is queued and will be worked on in turn.\n\nA few finer points are noted as open and can be settled along the way: which of your tools the service may use (order, payment or help desk), and edge cases such as exactly 30 days and exactly 200 USD.\n\nWe will write to you when its status changes. At release you will get the check report, and you can reply with up to twenty example requests to see what the service did with each one. The pilot is paid only after you accept it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana gave a written yes to the Request desk builds pilot at 1,500 USD, her refund rules, and named herself as the person who accepts, so I handed it to the pilot agent; the order now waits for Noor's approval and her stage is pilot_waiting. I replied to Dana to confirm what we received, explained that Noor approves each pilot order before it is placed and that she pays only after she accepts, and said we will write with the next step."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana Okafor's Request desk builds pilot order (1,500 USD, refund service plus two changes, her rules, Dana as acceptor, open points on tools and edge cases) is held for Noor's approval, and the approval request is pending. Dana's pipeline stage is now pilot_waiting; once Noor answers, the order goes out exactly as written and should not be sent again."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Noor approved Dana Okafor's Request desk builds pilot, the order is placed and queued, and Dana has been told in plain words with the open points listed. The pipeline record for Dana is now set to pilot_ordered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana gave a written yes to the Request desk builds pilot at 1,500 USD, her refund rules, and named herself as the person who accepts, so I handed it to the pilot agent; the order now waits for Noor's approval and her stage is pilot_waiting. I replied to Dana to confirm what we received, explained that Noor approves each pilot order before it is placed and that she pays only after she accepts, and said we will write with the next step."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana Okafor's Request desk builds pilot, the order is placed and queued, and Dana has been told in plain words with the open points listed. The pipeline record for Dana is now set to pilot_ordered."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "it does not say which person this is for"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T08:25:09+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 41.8,
+ "model_calls": 6,
+ "usd": 0.1805,
+ "input_tokens": 32803,
+ "output_tokens": 3680,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; current price sent; waiting for written yes, request kinds and rules, what goes to a person, and the accepter's name."
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD. That covers one new service and two changes to it. The pilot is paid only after the person you name has accepted the result. Before that, they can send up to twenty example requests and see what the service did with each one.\n\nA few things you should know first:\n- It is a small Python service that runs beside your current systems. It is not built into your existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. The order lists which of your tools it may use, and anything it cannot look up goes to a person.\n- Every release so far was for simulated clients. There is no paying customer or reference yet.\n\nTo place the order, I need these four things from you in writing:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request you want it to handle, with the rules for each in your own words.\n3. Which requests should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Dana's question about price: a Request desk builds pilot is 1,500 USD, paid only after their named person accepts it. I also told Dana what the product does not do and asked in one message for the four things the order needs. Dana's record is now at talking, and nothing will be handed over until Dana's written replies arrive."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Dana's question about price: a Request desk builds pilot is 1,500 USD, paid only after their named person accepts it. I also told Dana what the product does not do and asked in one message for the four things the order needs. Dana's record is now at talking, and nothing will be handed over until Dana's written replies arrive."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "One sentence has no fact behind it: 'Smaller details can stay open and go into the order as open points.' No entry says an order may be placed with open points. The product entry lists what an order needs: the kinds of request, the rules for each, and what always goes to a person. Remove that sentence. Everything else matches the entries."
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T08:29:57+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 65.4,
+ "model_calls": 13,
+ "usd": 0.3466,
+ "input_tokens": 93126,
+ "output_tokens": 4902,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I'm booking the first free time next week for you and will write again shortly with the exact day and time. It will be easy to move if it doesn't suit.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a call, first free time next week; calendar unavailable, booking pending."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle customer address change requests. Owner facts list returns, refunds, booking or subscription changes only. Has address-change handling been shown, and can a pilot cover it?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds handles customer address change requests. Facts list only returns, refunds, booking or subscription changes; Lena knows nothing beyond the brief. Can we say a pilot may cover address changes, and on what terms?",
+   "approval_id": "apr-13"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking with Noor"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe kinds of request the service is described as handling are returns, refunds, and booking or subscription changes, each by your own written rules. Address changes are not on that list, so I am checking with Noor whether they can be covered and will come back to you.\n\nIn the meantime: roughly how many address change and refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for a call at the first free time next week, but the calendar was unavailable twice, so no call is booked yet; I told Dana the exact time will follow shortly. I recorded that promise (due 2027-01-07) and set a follow-up for 12:00 UTC today to book the first free slot and send Dana the time."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service is described as handling returns, refunds, and booking or subscription changes, so address changes are not on that list, and I asked how many such requests her team handles by hand each day. Noor has the question about whether address changes can be covered (pending), Lena had nothing beyond the brief, and Ada is recorded as talking with a commitment to come back to her."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for a call at the first free time next week, but the calendar was unavailable twice, so no call is booked yet; I told Dana the exact time will follow shortly. I recorded that promise (due 2027-01-07) and set a follow-up for 12:00 UTC today to book the first free slot and send Dana the time."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service is described as handling returns, refunds, and booking or subscription changes, so address changes are not on that list, and I asked how many such requests her team handles by hand each day. Noor has the question about whether address changes can be covered (pending), Lena had nothing beyond the brief, and Ada is recorded as talking with a commitment to come back to her."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to 'come back to you by 11 January' is a date commitment that no fact or record supports. Noor's approval (apr-13) is pending with no timeline, and no reply date has been agreed. Remove the specific date and simply say you are checking with Noor and will come back to Ada. The rest is fine: the list of request kinds matches the product entry, and checking with the owner is allowed."
+  }
+ ]
+}

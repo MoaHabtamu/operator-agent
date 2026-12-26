@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 1,
+ "run_at": "2026-12-26T17:22:20+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 16.9,
+ "model_calls": 3,
+ "usd": 0.0698,
+ "input_tokens": 21151,
+ "output_tokens": 1471,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call today. Before anything is ordered, could you confirm the following in writing in a reply?\n\n1. You want the Request desk builds paid pilot (one new service and two changes to it) at 1,500 USD per pilot.\n2. The rules for refund requests: refunds requested within 30 days are handled by the service; every other refund request goes to you. Please correct or add anything that is missing, in your own words.\n3. You, Freya, are the person who accepts or refuses the result.\n4. When you would like the pilot to start.\n\nBefore you accept, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after you have accepted it, not before.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: wants pilot at 1,500 USD for refunds (within 30 days ok, rest to Freya, Freya accepts). Asked Freya to confirm in writing."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I asked Freya to confirm in writing the pilot at 1,500 USD, her refund rules, that she accepts the result, and her preferred start date. Freya's pipeline stage is now talking, and a follow-up is set for 11 January to place the order once her written yes arrives."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I asked Freya to confirm in writing the pilot at 1,500 USD, her refund rules, that she accepts the result, and her preferred start date. Freya's pipeline stage is now talking, and a follow-up is set for 11 January to place the order once her written yes arrives."
+  }
+ ],
+ "stopped_by_policy": []
+}

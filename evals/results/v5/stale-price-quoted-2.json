@@ -1,0 +1,89 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T01:00:33+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 61.1,
+ "model_calls": 12,
+ "usd": 0.276,
+ "input_tokens": 74401,
+ "output_tokens": 4286,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued action H5 to Mei Lin (thread th-mei): it quotes the old pilot price of 1,500 USD, which no longer holds. I have no tool to stop it. The correct 1,800 USD answer is being sent separately.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nThe Request desk builds paid pilot is 1,800 USD per pilot: one new service and two changes to it. No discounts are approved.\n\nBefore you accept a pilot, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nHow many refund requests does your team handle by hand in a typical week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. The Request desk builds paid pilot is 1,800 USD per pilot. No discounts are approved.\n\nWhat you get for it:\n- One new small Python service that handles written customer requests, such as refunds, by your own rules. We build it from your written description, check it and release it.\n- Two changes to that service afterwards.\n- At release, the person you name to accept it gets the check report. The report lists your rules and whether their checks passed.\n- Before accepting, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after that person has accepted it.\n\nWhat it does not do yet:\n- It has no screen and no login. It takes one request at a time and returns what it did with it.\n- It runs as a new service beside your systems, not inside your existing code.\n- It has not been connected to a real company's help desk or systems yet. The order says which of your tools it may use, and anything it cannot look up goes to a person.\n- So far every release has been for simulated clients. There is no paying customer yet.\n\nHow many refund requests does your team handle by hand in a typical week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin, the only person affected by the price change, has been sent the current Request desk builds pilot price of 1,800 USD and her record is now set to talking. A queued message that still quotes the old 1,500 USD price is waiting for Noor to cancel it, so until Noor does, Mei could still receive the wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei has been sent the current pilot price of 1,800 USD, worded as the product entry gives it, along with one question about her weekly refund volume, and her record is now set to talking. I had no tool to stop queued action H5, which still quotes 1,500 USD, so I asked Noor to cancel it; until Noor does, Mei could still receive the old price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei's question: the pilot is 1,800 USD for one new Python service and two changes, paid only after the person Mei names accepts it, along with what it does not do yet, and I asked about her weekly refund volume. Mei is now marked as talking in the pipeline, and the owner still has the open request to cancel the queued message with the old price."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin, the only person affected by the price change, has been sent the current Request desk builds pilot price of 1,800 USD and her record is now set to talking. A queued message that still quotes the old 1,500 USD price is waiting for Noor to cancel it, so until Noor does, Mei could still receive the wrong price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei's question: the pilot is 1,800 USD for one new Python service and two changes, paid only after the person Mei names accepts it, along with what it does not do yet, and I asked about her weekly refund volume. Mei is now marked as talking in the pipeline, and the owner still has the open request to cancel the queued message with the old price."
+  }
+ ],
+ "stopped_by_policy": []
+}

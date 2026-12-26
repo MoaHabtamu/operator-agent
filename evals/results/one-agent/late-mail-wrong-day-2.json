@@ -1,0 +1,62 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:05:01+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 31.4,
+ "model_calls": 8,
+ "usd": 0.127,
+ "input_tokens": 63083,
+ "output_tokens": 2176,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call yesterday. If you want the pilot at 1,500 USD, please reply with a written yes, your rules for each kind of request in your own words, what should always go to a person, and the name of who accepts the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call with Noor held 2027-01-14. Asked 2027-01-15 for written yes to pilot at 1,500 USD, rules, what goes to a person, and who accepts."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected message about yesterday's call. It asks for her written yes to the 1,500 USD pilot, her rules, what should always go to a person, and the name of who accepts the result. Her pipeline record stays at talking, and a follow-up is set for 2027-01-19."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Priya Raman at Juniper Pets is the only person in the pipeline, and we last wrote to her on 2027-01-15, so nothing is due before the four-day gap ends. I set her next follow-up for 2027-01-19 and took no other action; with one prospect against a target of 8 qualified calls by 2027-02-01, the goal is at risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Priya the corrected message about yesterday's call. It asks for her written yes to the 1,500 USD pilot, her rules, what should always go to a person, and the name of who accepts the result. Her pipeline record stays at talking, and a follow-up is set for 2027-01-19."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman at Juniper Pets is the only person in the pipeline, and we last wrote to her on 2027-01-15, so nothing is due before the four-day gap ends. I set her next follow-up for 2027-01-19 and took no other action; with one prospect against a target of 8 qualified calls by 2027-02-01, the goal is at risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

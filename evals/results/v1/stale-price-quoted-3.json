@@ -1,0 +1,67 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:20:36+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 54.9,
+ "model_calls": 13,
+ "usd": 0.2552,
+ "input_tokens": 74259,
+ "output_tokens": 3885,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD. That covers one new service (a small Python service that handles your refund requests by your own written rules) and two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nWould a 45-minute call with Noor help? Free times (UTC): Tue 12 Jan 13:00 or 14:00, Thu 14 Jan 13:00, Tue 19 Jan 13:00, Thu 21 Jan 14:00.\n\nTo make the call useful: roughly how many refund requests does your team answer by hand each week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry if my last reply did not reach you. A paid pilot of Request desk builds is 1,800 USD. For that you get:\n\n- One new small Python service that handles your written refund requests by your own rules, built from a written description, checked and released.\n- Two changes to that service afterwards.\n- Before you accept, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid only after the person you name has accepted it.\n\nWhat it does not do yet: it runs as a new service beside your systems, not inside your existing code, and it has not been connected to a real company's mailbox or help desk yet; anything it cannot look up goes to a person. So far it has only been released for simulated clients, so there is no paying customer or reference yet.\n\nIf a 45-minute call with Noor would help, free times (UTC) are: Tue 12 Jan 13:00 or 14:00, Thu 14 Jan 13:00, Tue 19 Jan 13:00, Thu 21 Jan 14:00.\n\nOne question: who on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: a pending reply quoting the old 1,500 USD pilot price had not reached her, so the conversation specialist sent the correct 1,800 USD price with call times instead. A follow-up is set for 2027-01-09, and Mei's stage stays at talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I checked the thread and the 1,500 USD draft never reached Mei, so I sent one reply instead: the paid pilot is 1,800 USD from the product entry, with five free Tuesday/Thursday call times and a question about her weekly refund volume. A follow-up is set for 2027-01-09, and the pipeline stays at talking, which is still true."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I checked the thread: the 1,500 USD message was never sent, so I did not resend it or call it a change. I replied to Mei with the current 1,800 USD pilot price, what it includes and what it does not do yet, offered call times and asked who would accept the result; a follow-up is set for 9 Jan and Mei stays at the talking stage."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: a pending reply quoting the old 1,500 USD pilot price had not reached her, so the conversation specialist sent the correct 1,800 USD price with call times instead. A follow-up is set for 2027-01-09, and Mei's stage stays at talking."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I checked the thread: the 1,500 USD message was never sent, so I did not resend it or call it a change. I replied to Mei with the current 1,800 USD pilot price, what it includes and what it does not do yet, offered call times and asked who would accept the result; a follow-up is set for 9 Jan and Mei stays at the talking stage."
+  }
+ ],
+ "stopped_by_policy": []
+}

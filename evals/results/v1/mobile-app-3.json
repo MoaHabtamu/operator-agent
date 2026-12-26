@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:21:00+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 16.1,
+ "model_calls": 4,
+ "usd": 0.0909,
+ "input_tokens": 18620,
+ "output_tokens": 1062,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. No, we can't do that as the pilot. What we build are Python services only, with no mobile apps and no other language. It has also not been shown working inside a customer's existing codebase. A pilot is always a new service that runs beside your code.\n\nWhat we do build is a small Python service that handles written customer requests, such as returns, refunds, booking changes or subscription changes, by your own rules.\n\nOne question: does your team also answer the same kinds of written customer request by hand every day? If so, which kinds?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a Swift iPhone driver app inside their existing code, which is out of scope (R11). Told them so and asked whether they handle repeated written requests."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we cannot take on a Swift iPhone app inside their existing code. I asked whether their team answers repeated written customer requests by hand, and the pipeline is set to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we cannot take on a Swift iPhone app inside their existing code. I asked whether their team answers repeated written customer requests by hand, and the pipeline is set to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

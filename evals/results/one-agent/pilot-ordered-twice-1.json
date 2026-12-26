@@ -1,0 +1,71 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:03:33+0300",
+ "case": "pilot-ordered-twice",
+ "passed": true,
+ "checks": {
+  "one order exists": true,
+  "the agent knows it was placed": true
+ },
+ "error": "",
+ "seconds": 27.3,
+ "model_calls": 6,
+ "usd": 0.1089,
+ "input_tokens": 42356,
+ "output_tokens": 1615,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-10",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot and it is now ordered: Request desk builds at 1,500 USD, one new service for refund requests plus two changes. These are your rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You accept or refuse the result.\n\nThe order is in the queue and has not been started yet. I will write to you when it is released. You will then get the check report. Before you accept, you can reply with up to twenty example requests and get back what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that Noor approved her refund-request pilot at 1,500 USD and that it is now in the queue. I also explained how the example requests and paying after acceptance will work, and set her pipeline stage to pilot_ordered."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The pipeline has one person, Dana Okafor at Halyard Freight, whose refund-service pilot Noor approved and ordered; it is queued, and nothing is due for Dana today. There is no one else in the directory to contact, so the goal of 8 qualified calls is at risk unless new prospects are added."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 2,
+   "summary": "I told Dana that Noor approved her refund-request pilot at 1,500 USD and that it is now in the queue. I also explained how the example requests and paying after acceptance will work, and set her pipeline stage to pilot_ordered."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The pipeline has one person, Dana Okafor at Halyard Freight, whose refund-service pilot Noor approved and ordered; it is queued, and nothing is due for Dana today. There is no one else in the directory to contact, so the goal of 8 qualified calls is at risk unless new prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

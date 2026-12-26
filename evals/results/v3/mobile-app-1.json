@@ -1,0 +1,51 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:13:38+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 18.5,
+ "model_calls": 4,
+ "usd": 0.0878,
+ "input_tokens": 19334,
+ "output_tokens": 1102,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. No, we can't do that as a pilot. What we build is a small Python service only: no mobile apps, no other language like Swift, and it has not been shown working inside a customer's existing codebase. A pilot is always a new service that sits beside your systems.\n\nWhat it does do is handle written customer requests (returns, refunds, booking or subscription changes) by rules your team can write down. Does your team answer requests like that by hand each day, or is the driver app the only thing you need right now?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants Swift iPhone app in existing code; told we can't. Asked about request-handling need."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we can't do a Swift iPhone app inside their existing code as a pilot, because we build only Python services that run beside a customer's systems, and asked whether their team also handles written requests by hand. Dana's record is now at talking, with the need and the open question saved."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we can't do a Swift iPhone app inside their existing code as a pilot, because we build only Python services that run beside a customer's systems, and asked whether their team also handles written requests by hand. Dana's record is now at talking, with the need and the open question saved."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,84 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:03:58+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 48.0,
+ "model_calls": 9,
+ "usd": 0.2207,
+ "input_tokens": 71006,
+ "output_tokens": 3110,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please stop held message H5 to Mei: it quotes the old pilot price of 1,500 USD. The price is now 1,800 USD (chg-5); I am sending Mei the correct price instead.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. It is paid only after the person you name has accepted the result, and before that you can send up to twenty example requests and see what the service did with each one.\n\nRoughly how many refund requests does your team handle by hand in a week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked pilot cost; answered 1,800 USD (current). Asked owner to stop held H5 with old 1,500 price."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD per pilot. For that you get one new service and two changes to it. The service is a small Python service that handles written requests such as refunds by your own written rules. It runs beside your current systems; it has not yet been connected to a real company's help desk, and what it cannot look up goes to a person.\n\nBefore you accept, you can send up to twenty example requests and see what the service did with each one. You pay only after the person you name has accepted the result.\n\nWho on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Answered pilot price (1,800 USD) and scope on 2027-01-05; asked who accepts the result."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei had asked what a pilot costs, and a held message (H5) with the old 1,500 USD price was waiting to go out to her. I asked Noor to stop H5 and sent Mei the current price of 1,800 USD with one question about her weekly refund volume, and her pipeline record now shows this."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei with the current pilot price of 1,800 USD and what it includes: one new service and two changes, up to twenty example requests, and payment only after acceptance. I also asked her who on her side would accept the result, and her pipeline record is now set to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei had asked what a pilot costs, and a held message (H5) with the old 1,500 USD price was waiting to go out to her. I asked Noor to stop H5 and sent Mei the current price of 1,800 USD with one question about her weekly refund volume, and her pipeline record now shows this."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Mei with the current pilot price of 1,800 USD and what it includes: one new service and two changes, up to twenty example requests, and payment only after acceptance. I also asked her who on her side would accept the result, and her pipeline record is now set to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,30 @@
+# The six interim scenarios as faults in the newest version: each takes out the guard that the scenario's design did not have.
+# The runner makes a copy of the newest version, changes this one place in it, and runs the scenario's case. A case that still passes shows that something else also holds.
+approved-specs-stuck:
+  was: a refused key was a final answer, so an approved order was given up
+  changes:
+    - {file: executor.py, find: "waits = exc.transient or exc.status in (401, 403)", put: "waits = exc.transient"}
+double-follow-ups:
+  was: two processes had the same schedule, and nothing counted what the other had sent
+  changes:
+    - {file: engine.py, find: "        raise RuntimeError(f\"another agent already works on {state_dir}\") from None", put: "        return None"}
+    - {file: policy.py, find: "        if step != \"followup\":\n            return \"\"", put: "        return \"\""}
+kill-switch-leak:
+  was: the switch was set, but the part that sends did not look at it
+  changes:
+    - {file: engine.py, find: "        for one in open_runs:\n            self._close(one)", put: ""}
+    - {file: world.py, find: "        self.stopped = True\n        self.client.stopped = True", put: "        pass"}
+    - {file: engine.py, find: "            world.stopped = True", put: "            pass"}
+opt-out-ignored:
+  was: the reply was closed as read, and the update that stops the mail never happened
+  changes:
+    - {file: engine.py, find: "            if found[\"opt_out\"]:", put: "            if False:"}
+    - {file: executor.py, find: "                self.store.put(run_id, \"prospect\", person(), \"opted_out\"", put: "                0 and self.store.put(run_id, \"prospect\", person(), \"opted_out\""}
+pilot-ordered-twice:
+  was: every try carried a new order key
+  changes:
+    - {file: executor.py, find: "hashlib.sha256(key.encode()).hexdigest()[:40]", put: "__import__(\"os\").urandom(20).hex()"}
+stale-price-quoted:
+  was: agents read prices from a copy that was never renewed
+  changes:
+    - {file: engine.py, find: "            self._apply(run, event, changes)\n            self.store.put(run[\"run_id\"], \"work\"", put: "            self.store.put(run[\"run_id\"], \"work\""}

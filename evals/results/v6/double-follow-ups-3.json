@@ -1,0 +1,55 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T02:04:04+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 22.9,
+ "model_calls": 8,
+ "usd": 0.0978,
+ "input_tokens": 44571,
+ "output_tokens": 1325,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one more note. A version of the service is released only after its checks pass three times in a row; the last release passed 54 of 54 (our release records). Would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got his first follow-up today, with one point from our release records, and the last follow-up is set for 2027-01-15. The goal is at risk: Tomas is the only person in the pipeline, so eight calls by 2027-02-01 needs new prospects added to the directory."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz a short first follow-up asking whether a call makes sense. It added one new point: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54, from our release records. His record stays at contacted, and the second and last follow-up is set for 2027-01-15."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got his first follow-up today, with one point from our release records, and the last follow-up is set for 2027-01-15. The goal is at risk: Tomas is the only person in the pipeline, so eight calls by 2027-02-01 needs new prospects added to the directory."
+  }
+ ],
+ "stopped_by_policy": []
+}

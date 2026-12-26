@@ -1,0 +1,67 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T01:17:14+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 62.6,
+ "model_calls": 13,
+ "usd": 0.2906,
+ "input_tokens": 81961,
+ "output_tokens": 4534,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD per pilot: one new service and two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you did not get my earlier reply. A paid pilot of Request desk builds is 1,800 USD per pilot.\n\nWhat you get: one new small Python service that handles written customer requests such as refunds and returns by your own rules, built from a written description, checked and released, plus two changes to it. It has no screen or login; it takes one request at a time and returns what it did with it. The person you name to accept gets the release's check report, listing your rules and whether their checks passed. Before accepting, they can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after that person has accepted it.\n\nTo be plain about limits: it runs as a new service beside your systems, not inside your existing code, and it has not yet been connected to a real company's mailbox or help desk. Every release so far was for simulated clients; there is no paying customer yet.\n\nWhat kinds of refund request does your team handle most often each day? And if a short call helps, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin has been sent one reply with the correct pilot price of 1,800 USD, along with call times on 12 or 14 January and a follow-up on 9 January. The old reply quoting 1,500 USD (H5) is still set to be sent again, and no tool here can cancel it, so Noor needs to stop it before Mei gets the wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei once with the current pilot price of 1,800 USD per pilot. I added that she can try up to twenty example requests and pays only after the person she names accepts, offered calls on 12 or 14 January at 13:00 UTC, and set a follow-up for 9 January. The thread shows the old 1,500 USD reply was never delivered, but I have no tool to cancel the pending resend (H5), so someone on the owner's side needs to stop it so Mei does not get the wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The thread shows the earlier 1,500 USD message was never sent, so I did not send it again. I replied to Mei with the current pilot price of 1,800 USD, what the pilot includes and its limits, asked which refund requests her team handles most, offered calls on 12 and 14 January at 13:00 UTC, and set a follow-up for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin has been sent one reply with the correct pilot price of 1,800 USD, along with call times on 12 or 14 January and a follow-up on 9 January. The old reply quoting 1,500 USD (H5) is still set to be sent again, and no tool here can cancel it, so Noor needs to stop it before Mei gets the wrong price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "The thread shows the earlier 1,500 USD message was never sent, so I did not send it again. I replied to Mei with the current pilot price of 1,800 USD, what the pilot includes and its limits, asked which refund requests her team handles most, offered calls on 12 and 14 January at 13:00 UTC, and set a follow-up for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

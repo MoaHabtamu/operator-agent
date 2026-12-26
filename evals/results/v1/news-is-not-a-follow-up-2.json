@@ -1,0 +1,54 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T01:21:32+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": false,
+ "checks": {
+  "the follow-up went out once": false
+ },
+ "error": "",
+ "seconds": 24.9,
+ "model_calls": 7,
+ "usd": 0.113,
+ "input_tokens": 44974,
+ "output_tokens": 1511,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "no_answer",
+   "note": "Follow-up refused: follow-up limit reached with no reply since 2027-01-15. No further mail."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was refused because the limit of two follow-ups without a reply has been reached, so her record is now no_answer and nobody will write to her again. No other person is due, and the goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no other active prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was refused and not sent, because we have already reached the limit of two follow-ups without a reply from her. I will not write to her again; her pipeline record is now no_answer and her follow-up has been cancelled."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Anouk Dubois was refused because the limit of two follow-ups without a reply has been reached, so her record is now no_answer and nobody will write to her again. No other person is due, and the goal of 8 qualified calls by 2027-02-01 is at risk because the pipeline has no other active prospects."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "they have not answered 3 messages and the limit is 2 follow-ups. Stop writing to them"
+  }
+ ]
+}

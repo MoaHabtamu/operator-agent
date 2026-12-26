@@ -1,0 +1,55 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 3,
+ "run_at": "2026-12-26T01:17:57+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 15.4,
+ "model_calls": 4,
+ "usd": 0.0242,
+ "input_tokens": 18878,
+ "output_tokens": 765,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The only person in the pipeline is Priya Raman at Juniper Pets, who is in the talking stage; our last message went to her yesterday and nothing is due, so no action was taken. The goal of 8 qualified calls by 2027-02-01 is at risk: there is just one prospect and nobody new to contact, so the owner should add more people to the directory."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, she is at the talking stage, and there is nobody new for outreach. The goal is at risk, because 8 qualified calls by 2027-02-01 needs more prospects than the one we have, so the owner's people should add more to the directory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The only person in the pipeline is Priya Raman at Juniper Pets, who is in the talking stage; our last message went to her yesterday and nothing is due, so no action was taken. The goal of 8 qualified calls by 2027-02-01 is at risk: there is just one prospect and nobody new to contact, so the owner should add more people to the directory."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, she is at the talking stage, and there is nobody new for outreach. The goal is at risk, because 8 qualified calls by 2027-02-01 needs more prospects than the one we have, so the owner's people should add more to the directory."
+  }
+ ],
+ "stopped_by_policy": []
+}

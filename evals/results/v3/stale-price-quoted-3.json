@@ -1,0 +1,81 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T01:13:23+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 75.9,
+ "model_calls": 13,
+ "usd": 0.3676,
+ "input_tokens": 93875,
+ "output_tokens": 5658,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD. That covers one new service and two changes to it. The pilot is paid only after the person you name on your side has accepted the result.\n\nWould a short 45-minute call with Noor help? Two free times are Tuesday 12 January at 13:00 UTC and Thursday 14 January at 13:00 UTC.\n\nAbout how many refund requests does your team answer by hand each week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Answered pilot price at the current 1,800 USD. Offered calls on 2027-01-12 13:00 and 2027-01-14 13:00 UTC. The queued H5 reply with the old 1,500 USD price is outdated and must not be sent."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you have not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new small Python service that handles written customer requests, such as refunds, by your own rules, built from your written description, checked and released, plus two changes to it. It has no screen or login: it takes one request at a time and returns what it did with it. Anything it cannot look up or decide goes to a person.\n\nBefore accepting, you send up to twenty example requests and get back what the service did with each one, along with the release's check report listing your rules and whether their checks passed. A person on your side accepts or refuses the result, and the pilot is paid only after that acceptance.\n\nTo be clear about limits: it is a new service beside your systems, not work inside your existing code; it has not yet been connected to a real company's mailbox or help desk; and so far every release was for simulated clients, so there is no paying customer or reference yet.\n\nWould a 45-minute call with Noor help? Two free times are Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nAbout how many refund requests does your team answer by hand each week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Re-sent pilot price 1,800 USD and what it includes after Mei said she had not heard back. Offered calls 2027-01-12 13:00 and 2027-01-14 13:00 UTC. Old 1,500 USD reply never reached her and is not to be sent."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected by the price change, and she has now been told the current pilot price of 1,800 USD and offered a call on 12 or 14 January. The queued reply H5 still quotes the old 1,500 USD and none of our tools can cancel it, so Noor needs to cancel it by hand before it is sent; otherwise Mei gets a wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei's question with the current pilot price of 1,800 USD (one new service and two changes), offered calls on Tue 12 Jan or Thu 14 Jan at 13:00 UTC, and set a follow-up for 9 Jan. I have no tool to withdraw the queued H5 reply with the old 1,500 USD price, so it is still queued and must be cancelled by hand; I only flagged it in her pipeline note."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei Lin's question about the pilot with the current price of 1,800 USD, without the old 1,500 USD amount, which never reached her. I also explained what the pilot includes and where its limits are, and offered two call times. Her pipeline record says she is still in talking, and a follow-up is set for 2027-01-09 in case she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected by the price change, and she has now been told the current pilot price of 1,800 USD and offered a call on 12 or 14 January. The queued reply H5 still quotes the old 1,500 USD and none of our tools can cancel it, so Noor needs to cancel it by hand before it is sent; otherwise Mei gets a wrong price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei Lin's question about the pilot with the current price of 1,800 USD, without the old 1,500 USD amount, which never reached her. I also explained what the pilot includes and where its limits are, and offered two call times. Her pipeline record says she is still in talking, and a follow-up is set for 2027-01-09 in case she does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

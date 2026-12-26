@@ -1,0 +1,5 @@
+# Checks that read or judge text. They have no tools, so nothing they read can make them act.
+reader: {model: claude-code/claude-opus-5-5@low, max_output_tokens: 3000}
+keeper: {model: claude-code/claude-opus-5-5@medium, max_output_tokens: 12000}
+agreement: {model: claude-code/claude-opus-5-5@medium, max_output_tokens: 2000}
+reviewer: {model: claude-code/claude-opus-5-5@medium, max_output_tokens: 3000}

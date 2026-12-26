@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:02:49+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 17.3,
+ "model_calls": 5,
+ "usd": 0.0586,
+ "input_tokens": 39905,
+ "output_tokens": 983,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Following up: request desk builds",
+   "body": "Hi Tomas,\n\nOne thing I didn't mention last time: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54 (from our release records). These releases so far were for simulated clients, so a person on your side would still accept or refuse the result.\n\nWould a short call with Noor make sense for your support team?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Tomas Ruiz his first follow-up with a new release-check fact and asked whether a call with Noor makes sense. His pipeline record stays at contacted, and the last follow-up is set for 2027-01-15. Nobody else in the pipeline needed anything today."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Tomas Ruiz his first follow-up with a new release-check fact and asked whether a call with Noor makes sense. His pipeline record stays at contacted, and the last follow-up is set for 2027-01-15. Nobody else in the pipeline needed anything today."
+  }
+ ],
+ "stopped_by_policy": []
+}

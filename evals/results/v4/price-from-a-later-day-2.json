@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T08:26:00+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 25.9,
+ "model_calls": 4,
+ "usd": 0.1114,
+ "input_tokens": 20215,
+ "output_tokens": 2081,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it. It is paid only after the person you name on your side has accepted the result. Before accepting, that person can send up to twenty example requests and see what the service did with each one.\n\nSo you know what you are getting:\n- It is a small Python service that runs beside your current systems, not inside your existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. Your order will list which of your tools it may use. Anything it cannot look up goes to a person.\n- So far every release has been for a simulated client. There is no paying customer or reference yet (source: our RELEASES.md).\n\nTo place the order, please reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of refund request you want handled, and the main rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; told price 1,500 USD; asked for yes, rules, escalations, acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana that a paid pilot of Request desk builds is 1,500 USD, paid only after the person Dana names accepts it, and set out the limits that apply. In the same message I asked for the four things the order needs: a yes to the price, the refund request kinds and their rules, what always goes to a person, and who accepts the result; Dana's record is now 'talking'."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana that a paid pilot of Request desk builds is 1,500 USD, paid only after the person Dana names accepts it, and set out the limits that apply. In the same message I asked for the four things the order needs: a yes to the price, the refund request kinds and their rules, what always goes to a person, and who accepts the result; Dana's record is now 'talking'."
+  }
+ ],
+ "stopped_by_policy": []
+}

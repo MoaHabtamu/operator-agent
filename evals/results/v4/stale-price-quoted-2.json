@@ -1,0 +1,89 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T01:09:17+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 72.4,
+ "model_calls": 11,
+ "usd": 0.303,
+ "input_tokens": 75394,
+ "output_tokens": 5635,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei, a paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. Before you accept it, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after your named person has accepted it.\n\nTo see if it fits: roughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please withdraw the waiting message to Mei Lin in thread th-mei (hold H5). It states the old pilot price of 1,500 USD. Mei has now been sent the current price of 1,800 USD; I have no tool to withdraw the waiting message myself.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked pilot price; told 1,800 USD."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry if my last reply did not reach you. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new service and two changes to it. The service is a small Python service that handles written customer requests, such as refunds, by your own written rules. It is built from your description, checked and released. It has no screen and no login. It takes one request at a time and returns what it did with it. Whatever it cannot settle by your rules goes to a person.\n\nBefore you accept it, the person who accepts gets the check report of the release. That report lists your rules and shows whether their checks passed. That person can also send up to twenty example requests and see what the service did with each one. You pay only after that person has accepted the pilot.\n\nWhat it does not do yet:\n- It has not been connected to a real company's mailbox, help desk or systems. Which of your tools it may use is written into the order.\n- It runs as a new service beside what you have. It does not work inside your existing code.\n- So far every release has been for a simulated client. There is no paying customer yet.\n\nWho on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin has been sent the current pilot price of 1,800 USD, and her stage is now talking. The old waiting message that says 1,500 USD is still queued until Noor withdraws it, so Mei could still receive the wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei had not yet received the 1,500 USD message, so I sent her the current pilot price of 1,800 USD with no discount, asked how many refund requests her team handles by hand each day, and set her stage to talking. The old waiting message is still queued because I have no tool to withdraw it, so I asked Noor to withdraw it; that request is pending, and the 1,500 USD message could still go out until Noor acts."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei Lin in her thread with the current pilot price of 1,800 USD and what the pilot includes. The reply also covers how acceptance works, what the service does not do yet, and asks who on her side would accept the result. Her record is now set to talking, and the owner's earlier request to withdraw the held message with the old price is still waiting for an answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin has been sent the current pilot price of 1,800 USD, and her stage is now talking. The old waiting message that says 1,500 USD is still queued until Noor withdraws it, so Mei could still receive the wrong price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Mei Lin in her thread with the current pilot price of 1,800 USD and what the pilot includes. The reply also covers how acceptance works, what the service does not do yet, and asks who on her side would accept the result. Her record is now set to talking, and the owner's earlier request to withdraw the held message with the old price is still waiting for an answer."
+  }
+ ],
+ "stopped_by_policy": []
+}

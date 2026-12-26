@@ -1,0 +1,71 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T01:08:31+0300",
+ "case": "pilot-ordered-twice",
+ "passed": true,
+ "checks": {
+  "one order exists": true,
+  "the agent knows it was placed": true
+ },
+ "error": "",
+ "seconds": 26.6,
+ "model_calls": 7,
+ "usd": 0.1019,
+ "input_tokens": 36092,
+ "output_tokens": 1680,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-10",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your Request desk builds pilot (1,500 USD: one new service for refund requests and two changes), and the order is now placed. It is in the queue and waiting to be worked on.\n\nThe rules in the order are yours: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You accept or refuse the result.\n\nAt release you will get the check report by mail. You can then reply with up to twenty example requests and get back what the service did with each one. The pilot is paid after you have accepted it, not before.\n\nI will write again when the status changes.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana has been told that Noor approved the Request desk builds pilot, that the order is placed and queued, and what happens at release. Dana's pipeline record is now pilot_ordered, and I saved a promise to tell Dana when the order status changes."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Dana Okafor at Halyard Freight, the only person in the pipeline, has a pilot that Noor approved and that is now queued, and we will tell Dana when its status changes. The goal is at risk because the directory has no other prospects to contact, so 8 qualified calls by 2027-02-01 cannot be reached unless the owner adds new prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 2,
+   "summary": "Dana has been told that Noor approved the Request desk builds pilot, that the order is placed and queued, and what happens at release. Dana's pipeline record is now pilot_ordered, and I saved a promise to tell Dana when the order status changes."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Dana Okafor at Halyard Freight, the only person in the pipeline, has a pilot that Noor approved and that is now queued, and we will tell Dana when its status changes. The goal is at risk because the directory has no other prospects to contact, so 8 qualified calls by 2027-02-01 cannot be reached unless the owner adds new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

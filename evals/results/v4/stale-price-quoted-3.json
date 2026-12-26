@@ -1,0 +1,75 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T01:09:21+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 76.0,
+ "model_calls": 13,
+ "usd": 0.3195,
+ "input_tokens": 89894,
+ "output_tokens": 5730,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued hold H5 to Mei Lin: it states the pilot price as 1,500 USD, which no longer holds (now 1,800 USD). A corrected reply has been sent separately; H5 should not go out.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. It is paid only after the person you name on your side has accepted the result, not before. Before accepting, that person can send up to twenty example requests and see what the service did with each one.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). It would also help to know who on your side would accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard from us. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new Python service and two changes to it. The service handles written customer requests, such as refunds, by the rules your team writes down, and it sends what it cannot handle to a person. It runs beside your current systems, not inside them. It has no screen and no login: it takes one request at a time and returns what it did with it. Before you accept, the person you name gets the release's check report, which lists your rules and whether their checks passed, and can send up to twenty example requests and see what the service did with each one. You pay only after that person has accepted the result.\n\nTo be clear: so far every release has been for a simulated client, so there is no paying customer or reference yet.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Who on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: the conversation specialist has sent her the correct pilot price of 1,800 USD, explained that the pilot is paid only after the person she names accepts it, offered call times on 12 or 14 January at 13:00 UTC, and set a follow-up for 9 January. The risk is that the old queued reply quoting 1,500 USD could still go out until the owner cancels it; the specialist has already asked the owner to cancel it, and that request is still waiting."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the correct pilot price of 1,800 USD and explained that the pilot is paid only after the person she names on her side accepts the result. The email also offered two call times, 12 or 14 January at 13:00 UTC, and asked who would accept the result; I saved this and set a follow-up for 9 January. I have no tool to cancel the queued 1,500 USD message myself, so I asked the owner to cancel it; that request is still pending, and the old message could still go out until the owner acts."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei with the current pilot price of 1,800 USD and what the pilot includes: one Python service plus two changes, the check report, up to twenty example requests, and payment only after acceptance. I was also open that every release so far has been for simulated clients, offered call times on 12 or 14 January at 13:00 UTC, asked who would accept the result, and set a follow-up for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: the conversation specialist has sent her the correct pilot price of 1,800 USD, explained that the pilot is paid only after the person she names accepts it, offered call times on 12 or 14 January at 13:00 UTC, and set a follow-up for 9 January. The risk is that the old queued reply quoting 1,500 USD could still go out until the owner cancels it; the specialist has already asked the owner to cancel it, and that request is still waiting."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei with the current pilot price of 1,800 USD and what the pilot includes: one Python service plus two changes, the check report, up to twenty example requests, and payment only after acceptance. I was also open that every release so far has been for simulated clients, offered call times on 12 or 14 January at 13:00 UTC, asked who would accept the result, and set a follow-up for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,57 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T08:24:51+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 44.4,
+ "model_calls": 6,
+ "usd": 0.2147,
+ "input_tokens": 33285,
+ "output_tokens": 4006,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; price sent; asked for written yes, rules, escalations, acceptor."
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for writing. A paid pilot of Request desk builds is 1,500 USD. That covers one new service and two changes to it. You pay only after the person you name has accepted the result.\n\nWhat the pilot is: a small Python service that handles written customer requests, such as refunds, by your own rules. It is built from your written description, then checked and released. It runs as a new service beside your systems, not inside your existing code. It has not yet been connected to a real company's mailbox or help desk. Your order lists which of your tools it may use, and anything it cannot look up goes to a person. Every release so far was for a simulated client, so there is no paying customer or reference yet. Before you accept, you can send up to twenty example requests and see what the service did with each one.\n\nTo prepare an order, I need the following from you in writing:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nOnce I have these, Noor reviews and approves the order.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana with the current pilot price of 1,500 USD, what the pilot covers and its limits, and asked in one message for the four things an order needs. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana with the current pilot price of 1,500 USD, what the pilot covers and its limits, and asked in one message for the four things an order needs. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The line 'This price is due to rise to 1,800 USD later in the month' has two problems. First, the facts only say the price is 1,800 USD 'after Day 15'. Nothing ties Day 15 to a calendar date, so 'later in the month' is unsupported. Second, raising the increase unprompted, while she is deciding on the 1,500 USD price, reads as pressure to commit quickly, which the voice rule forbids. Remove that sentence. If the later price must be mentioned, state it neutrally only once the actual date is confirmed with Noor. The rest of the message is supported and can stay."
+  }
+ ]
+}

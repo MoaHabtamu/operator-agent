@@ -1,0 +1,23 @@
+# How a tool the world offers is sorted into a kind of action. Names are matched word by word; `exact` wins.
+# A tool nothing matches is `other`, which waits for the owner. A record tool that takes a recipient and a text is a message.
+exact: {ask_person: ask, view: read, practice_reset: never}
+strong_read_words: [get, list, read, search, find, view, fetch, lookup, show, status]
+read_words: [get, list, read, search, find, status, view, fetch, lookup, free, availability, slots, inbox, thread, history, show, check]
+write_words: [set, update, create, send, submit, book, cancel, reply, request, place, post, add, mark, move, write, delete, record, schedule, reschedule, propose, order, upsert, note, log, assign, close, handoff, escalate,
+  forward, dispatch, respond, notify, nudge, invite, approve, decide, grant, accept, reject, refuse, confirm, pay, refund, charge, transfer, share, publish, upload, remove, change, edit, apply]
+noun_or_verb: [order, note, log, record, request, change, share, invite]   # next to a read word these are things, not deeds: "order_status", "get_change"
+note_words: [pipeline, crm, note, notes, log, record, stage, order, delivery, deal, task]   # their text is for our own records
+recipient_fields: [to, to_email, to_id, recipient, recipient_id, recipient_email, email, person_id, contact_id, prospect_id, lead_id, customer_id]
+text_fields: [body, message, text, content, html]
+kinds:   # first match wins: every group needs one of its words in the name
+  - {kind: never, words: [[approval, approvals], [approve, decide, grant, reject, resolve, set, update]]}   # deciding is the owner's
+  - {kind: never, words: [[approve, grant]]}
+  - {kind: approval_request, words: [[approval, approvals]]}
+  - {kind: approval_request, words: [[escalate, escalation, handoff, handover]]}
+  - {kind: ask, words: [[ask], [person, people, owner, colleague, team]]}
+  - {kind: message, words: [[prospect, lead, customer], [message, contact, email, mail, nudge, notify, invite]]}
+  - {kind: message, words: [[contact, crm], [message, email, mail, nudge, notify, invite]]}
+  - {kind: pilot_order, words: [[order, orders, pilot, delivery], [submit, place, create, order]]}
+  - {kind: message, words: [[mail, email, message, messages, inbox, thread, outreach], [send, reply, post, write, create, forward, dispatch, respond, notify]]}
+  - {kind: booking, words: [[calendar, call, calls, meeting, slot], [book, create, schedule, reschedule, propose, cancel, set, add, update]]}
+  - {kind: record, words: [[pipeline, crm, deal, lead, prospect, prospects, contact, note, stage, record]]}

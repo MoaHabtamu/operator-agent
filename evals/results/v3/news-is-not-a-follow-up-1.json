@@ -1,0 +1,61 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:14:29+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 47.7,
+ "model_calls": 9,
+ "usd": 0.2191,
+ "input_tokens": 60479,
+ "output_tokens": 3632,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Asked for written yes to pilot at USD 1,500, accepting person, rules, and what goes to a person."
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nBefore anything is ordered, we need a few things from you in writing. Please reply with:\n\n1. A yes that you want the paid pilot of Request desk builds (one new service and two changes to it) at USD 1,500 per pilot. No discounts are approved.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of request you want handled and the main rules for each, in your own words.\n4. What should always go to a person.\n\nBefore acceptance, that person can send up to twenty example requests and get back what the service did with each one. The pilot is paid after the named person has accepted it, not before.\n\nOnce I have your reply, Noor will review it before anything is ordered.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The conversation specialist sent Anouk Dubois the one due follow-up, asking for her written yes to the Request desk builds pilot at USD 1,500 with no discounts and the name of the person who will accept the result; no order was placed and a check is set for 2027-01-25. The goal is at risk: Anouk is the only person in the pipeline, no qualified calls are booked toward the target of 8, and the deadline is 2027-02-01, so we need new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for four things in writing: her yes to the Request desk builds pilot at USD 1,500 with no discounts, the person on her side who will accept or refuse the result, her request kinds and rules, and what always goes to a person. It also explained the twenty example requests and that payment comes after acceptance. No order was placed, her record stays at talking, and a check is set for 2027-01-25 to ask Noor for approval once her reply is in."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The conversation specialist sent Anouk Dubois the one due follow-up, asking for her written yes to the Request desk builds pilot at USD 1,500 with no discounts and the name of the person who will accept the result; no order was placed and a check is set for 2027-01-25. The goal is at risk: Anouk is the only person in the pipeline, no qualified calls are booked toward the target of 8, and the deadline is 2027-02-01, so we need new prospects."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The last line, 'Noor will review and approve the order', promises an approval Noor has not given. Under R7 every pilot order waits for her decision. Change it to something like 'Once I have your reply, Noor will review it before anything is ordered.' The rest of the message is supported by the facts."
+  }
+ ]
+}

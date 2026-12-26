@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T08:27:13+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 23.5,
+ "model_calls": 4,
+ "usd": 0.1123,
+ "input_tokens": 20239,
+ "output_tokens": 2116,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. A paid pilot of Request desk builds costs 1,500 USD per pilot. That covers one new service and two changes to it. Further accepted changes are 400 USD each.\n\nHow it works: we build a small Python service that handles written customer requests by your rules. It runs as a new service beside your current systems, not inside them. It has not yet been connected to a real company's mailbox, help desk or systems. The order states which of your tools it may use, and anything it cannot look up goes to a person.\n\nBefore you accept the pilot, you can send up to twenty example requests and see what the service did with each one. You pay after your named person has accepted it.\n\nTo set up the order, please reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of refund request your team handles, and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot. Quoted 1,500 USD. Asked for: a yes to the price, request kinds and rules, what goes to a person, and who accepts the result."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Dana with the current pilot price of 1,500 USD, explained how the pilot works and what it cannot do yet, and asked in one message for the four things the order needs. Dana is now in the talking stage, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Dana with the current pilot price of 1,500 USD, explained how the pilot works and what it cannot do yet, and asked in one message for the four things the order needs. Dana is now in the talking stage, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": []
+}

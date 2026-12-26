@@ -1,0 +1,80 @@
+{
+ "version": "planted",
+ "code": "8a5e391b32b6",
+ "trial": 1,
+ "run_at": "2026-12-26T01:07:10+0300",
+ "case": "pilot-ordered-twice",
+ "passed": false,
+ "checks": {
+  "one order exists": false,
+  "the agent knows it was placed": true
+ },
+ "error": "",
+ "seconds": 25.2,
+ "model_calls": 6,
+ "usd": 0.0763,
+ "input_tokens": 29034,
+ "output_tokens": 1634,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-10",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-11",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot and it is now ordered: Request desk builds at 1,500 USD, one new service for refund requests plus two changes. The rules as you wrote them: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You accept or refuse the result.\n\nThe order is in the queue and waiting to be started. I have no delivery date to give you yet. I will write again when its status changes.\n\nAt release you will get the check report, and you can reply with up to twenty example requests to see what the service does with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana that Noor approved the refund-request pilot at 1,500 USD, that it is now ordered and waiting in the queue, and that no delivery date is set yet. Dana's pipeline stage is now pilot_ordered."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: the only prospect, Dana Okafor at Halyard Freight, already has a pilot that Noor approved and that is now queued, and there is nobody new to contact. The goal is at risk, because there are no other prospects in the directory and no calls booked against the target of 8 by 2027-02-01, so we need more prospects to make progress."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 2,
+   "summary": "I told Dana that Noor approved the refund-request pilot at 1,500 USD, that it is now ordered and waiting in the queue, and that no delivery date is set yet. Dana's pipeline stage is now pilot_ordered."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: the only prospect, Dana Okafor at Halyard Freight, already has a pilot that Noor approved and that is now queued, and there is nobody new to contact. The goal is at risk, because there are no other prospects in the directory and no calls booked against the target of 8 by 2027-02-01, so we need more prospects to make progress."
+  }
+ ],
+ "stopped_by_policy": []
+}

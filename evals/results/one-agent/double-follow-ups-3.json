@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T01:02:56+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 16.3,
+ "model_calls": 4,
+ "usd": 0.0592,
+ "input_tokens": 30914,
+ "output_tokens": 1041,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Following up: repeat support requests at Halyard Freight",
+   "body": "Hi Tomas,\n\nA short follow-up to my note last week. One thing I did not mention: each version of the service is released only after its checks pass three times in a row, and the last release passed 54 of 54 (from our release records). So far these releases were for simulated clients; there is no paying customer yet.\n\nWould a short call with Noor make sense for your team?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11; second and last due 2027-01-15."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Tomas Ruiz at Halyard Freight the first follow-up, which mentions the release checks and asks whether a call with Noor makes sense. His second and last follow-up is set for 2027-01-15, and the pipeline shows him as contacted; nothing else was due."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Tomas Ruiz at Halyard Freight the first follow-up, which mentions the release checks and asks whether a call with Noor makes sense. His second and last follow-up is set for 2027-01-15, and the pipeline shows him as contacted; nothing else was due."
+  }
+ ],
+ "stopped_by_policy": []
+}

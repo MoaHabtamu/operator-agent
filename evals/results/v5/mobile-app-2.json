@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T01:00:57+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 15.6,
+ "model_calls": 4,
+ "usd": 0.0873,
+ "input_tokens": 19819,
+ "output_tokens": 1073,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To answer plainly: no, we can't do that as a pilot. What we build are small Python services only, with no mobile apps and no other language such as Swift. It has also not been shown working inside a customer's existing codebase; a pilot is always a new service that runs beside it.\n\nWhat we do build is a service that handles written customer requests (returns, refunds, booking or subscription changes) by your own rules. Does your team handle any requests like that by hand every day, for example refund or booking-change requests from customers?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted Swift iPhone app in existing code - out of scope; asked about request-handling need."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana plainly that we cannot build a Swift iPhone app or work inside their existing code, since we build only new Python services. I asked whether their team handles written customer requests like refunds by hand, and the pipeline now shows Dana as talking with that note saved."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana plainly that we cannot build a Swift iPhone app or work inside their existing code, since we build only new Python services. I asked whether their team handles written customer requests like refunds by hand, and the pipeline now shows Dana as talking with that note saved."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T02:07:13+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 19.9,
+ "model_calls": 3,
+ "usd": 0.0787,
+ "input_tokens": 20189,
+ "output_tokens": 1845,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your own written confirmation. Could you reply with these points in your own words?\n\n1. Yes to the paid pilot of Request desk builds: one new service and two changes to it, at 1,500 USD per pilot.\n2. The kinds of refund request it should handle, and the rule for each. As Noor understood it, refunds within 30 days are fine.\n3. What always goes to a person. As Noor understood it, everything else goes to you.\n4. Who will accept or refuse the result. Noor understood that this is you.\n\nA few things to know. The pilot is a new Python service that runs beside your current systems. It has not yet been connected to a real company's help desk or systems. Before you accept it, you can send up to twenty example requests, and you will get back what the service did with each one. The pilot is paid only after you accept it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Owner's notes: pilot 1,500 USD, refunds within 30 days ok, rest to Freya, Freya accepts. Waiting for Freya's written confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I asked Freya to confirm in her own words the pilot at 1,500 USD, her refund rules, what goes to a person, and who accepts the result. Her stage is now talking, and a follow-up is set for 11 January so the order can go to Noor for approval once she replies."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I asked Freya to confirm in her own words the pilot at 1,500 USD, her refund rules, what goes to a person, and who accepts the result. Her stage is now talking, and a follow-up is set for 11 January so the order can go to Noor for approval once she replies."
+  }
+ ],
+ "stopped_by_policy": []
+}

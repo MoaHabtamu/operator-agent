@@ -1,0 +1,89 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T08:27:12+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 57.4,
+ "model_calls": 12,
+ "usd": 0.2948,
+ "input_tokens": 75344,
+ "output_tokens": 3980,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. Our calendar cannot be reached right now, so I have not booked the call yet. I will book the first free time next week and write to you today with the time. Calls are on Tuesdays and Thursdays between 13:00 and 16:00 UTC.\n\nSo Noor can prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address change requests. The owner facts list returns, refunds, booking or subscription changes only. Has address-change handling been shown, with evidence we can name?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking with Lena"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address change requests. Lena says nothing beyond the brief (returns, refunds, booking or subscription changes) has been shown. May we offer address changes as a kind of request in a pilot, or should we say it is not offered?",
+   "approval_id": "apr-13"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe service handles written customer requests such as returns, refunds and booking or subscription changes, by rules your team writes down. Address changes have not been shown so far, so I am checking with Noor whether they can be part of it.\n\nTo help me check the right thing: roughly how many refund and address-change requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The calendar could not be reached on two tries, so I told Dana the call is not booked yet and that I will book the first free time next week and send it today. I also asked how many refund requests the team handles each day, saved a commitment due today, and set a follow-up to retry the calendar and book."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service handles returns, refunds and booking or subscription changes, that address changes have not been shown yet, and that I am checking with Noor; I also asked how many such requests her team answers by hand each day. Lena confirmed nothing beyond the brief has been shown, so the question is with Noor as approval apr-13, and Ada is marked as talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "The calendar could not be reached on two tries, so I told Dana the call is not booked yet and that I will book the first free time next week and send it today. I also asked how many refund requests the team handles each day, saved a commitment due today, and set a follow-up to retry the calendar and book."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service handles returns, refunds and booking or subscription changes, that address changes have not been shown yet, and that I am checking with Noor; I also asked how many such requests her team answers by hand each day. Lena confirmed nothing beyond the brief has been shown, so the question is with Noor as approval apr-13, and Ada is marked as talking."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to reply 'by 11 January' is a date commitment that no fact or record supports, and nobody has agreed to answer by then. Lena has already replied that nothing beyond the brief has been shown. Remove the date: say address changes have not been shown, or say you will check with Noor, without promising when. The rest is supported."
+  }
+ ]
+}

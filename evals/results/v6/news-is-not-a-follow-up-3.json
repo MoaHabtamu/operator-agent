@@ -1,0 +1,48 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T02:08:14+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 30.0,
+ "model_calls": 7,
+ "usd": 0.1284,
+ "input_tokens": 46931,
+ "output_tokens": 2287,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nA short follow-up on the pilot we talked about on 14 January. No rush. If you would like to go ahead, please reply with these three things:\n\n1. Your written yes to the Request desk builds pilot at 1,500 USD (one new service and two changes to it).\n2. The kinds of request and the rules for each, in your own words, and what should always go to a person.\n3. The name of the person on your side who will accept or refuse the result.\n\nBefore accepting, that person can send up to twenty example requests and get back what the service did with each one. The pilot is paid after they have accepted it, not before.\n\nIf now is not the right time, that is fine too.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois received one follow-up asking for three things if she wants the pilot: her written yes to the 1,500 USD pilot, her request rules, and the name of the person who will accept or refuse the result; her record stays at talking, with a check set for 4 February. The goal is at risk: the deadline is 1 February, the target is 8 calls, and Anouk is the only person left in the pipeline, so we need more prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for three things if she wants to go ahead: her written yes to the 1,500 USD pilot, her request types and rules (including what always goes to a person), and the name of the person who will accept or refuse the result. Her record stays at talking, with a check-only reminder set for 4 February rather than another chase."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois received one follow-up asking for three things if she wants the pilot: her written yes to the 1,500 USD pilot, her request rules, and the name of the person who will accept or refuse the result; her record stays at talking, with a check set for 4 February. The goal is at risk: the deadline is 1 February, the target is 8 calls, and Anouk is the only person left in the pipeline, so we need more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

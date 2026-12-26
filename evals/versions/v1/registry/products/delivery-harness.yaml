@@ -1,0 +1,24 @@
+id: delivery-harness
+version: 2
+status: live
+owner: owner
+name: Request desk builds
+delivers: A small Python service that handles written customer requests (returns, refunds, booking or subscription changes) by the customer's own rules, built from a written description, checked, and released; then changes to it
+fit: Teams of 5 to 60 people whose staff answer the same kinds of customer request by hand every day, by rules they can write down
+order_needs: The kinds of request and the rules for each, in the customer's words; what always goes to a person
+prices:
+  - {id: change, item: one accepted change to a delivered service, amount: 400, currency: USD, unit: accepted change, set_by: placeholder}
+  - {id: pilot, item: "paid pilot: one new service and two changes to it", amount: 1500, currency: USD, unit: pilot, set_by: placeholder}
+discounts: []
+evidence:   # files of the Week 2 repository at the commit that was submitted
+  - {id: releases, claim: "Nine versions have been released, for two simulated clients. Eight passed every one of their checks; one was a safe fallback that passed every request to a person.", source: "verified-delivery-harness@b9e65ab:RELEASES.md"}
+  - {id: build-time, claim: "In the four runs for the most recent client, a first version took between 25 and 35 minutes to build, check and release, and the one change took 8 minutes.", source: "verified-delivery-harness@b9e65ab:RESULTS.md"}
+  - {id: checks, claim: "A version is released only after its checks pass three times in a row. The last release passed 54 of 54.", source: "verified-delivery-harness@b9e65ab:RELEASES.md"}
+  - {id: planted-bugs, claim: "Each version is also tested by planting bugs in it. In the last release the checks caught 86% of them, so some mistakes can still get through.", source: "verified-delivery-harness@b9e65ab:RELEASES.md"}
+limits:
+  - Every release so far was for a simulated client. There is no paying customer and no reference yet
+  - It has not been shown working inside a customer's existing codebase. A pilot is a new service beside it
+  - Python services only. No mobile apps, no other language
+  - A person on the customer's side still accepts or refuses the result
+delivery_channel: {contract: factory/1, order_tool: submit_order, status_tool: order_status}
+capacity: {pilots_at_once: 2}

@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 3,
+ "run_at": "2026-12-26T08:27:24+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 24.3,
+ "model_calls": 4,
+ "usd": 0.1151,
+ "input_tokens": 20370,
+ "output_tokens": 2206,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it. It is paid after the person you name has accepted the result, not before. Before accepting, that person can send up to twenty example requests and see what the service did with each one.\n\nThe pilot is a new, small Python service that runs beside your current systems, not inside them. It has not yet been connected to a real company's help desk or systems. The order lists which of your tools it may use, and anything it cannot look up goes to a person. So far every release has been for a simulated client, and there is no paying customer yet.\n\nTo prepare the order, please reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of refund request your team handles, and the main rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nNoor then approves the order before anything starts.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; price 1,500 USD sent; waiting for yes, rules, person-only cases, acceptor name."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana the pilot costs 1,500 USD and is paid after acceptance, and I explained its limits. In the same message I asked for the four things the order still needs: a yes to the pilot and price, the kinds of refund request with their rules, what always goes to a person, and who will accept the result. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana the pilot costs 1,500 USD and is paid after acceptance, and I explained its limits. In the same message I asked for the four things the order still needs: a yes to the pilot and price, the kinds of refund request with their rules, what always goes to a person, and who will accept the result. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": []
+}

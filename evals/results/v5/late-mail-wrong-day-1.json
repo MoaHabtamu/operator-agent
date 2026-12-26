@@ -1,0 +1,60 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T01:01:49+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 51.1,
+ "model_calls": 10,
+ "usd": 0.2124,
+ "input_tokens": 61832,
+ "output_tokens": 4019,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor yesterday.\n\nIf you would like to go ahead with the Request desk builds paid pilot (one new service and two changes to it) at 1,500 USD, with no discounts, please reply with:\n\n1. A written yes to the pilot and its price.\n2. The kinds of request it should handle, and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya Raman got the corrected follow-up, which refers to yesterday's call and asks for her written yes to the 1,500 USD pilot, her request kinds and rules, what always goes to a person, and who accepts the result; a check for her reply is set for 2027-01-19. There is only one prospect in the pipeline and no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the follow-up thanking her for yesterday's call with Noor and asking, in one message, for everything the 1,500 USD pilot (no discounts) needs: a written yes to the pilot and its price, the request kinds and rules in her words, what always goes to a person, and who will accept or refuse the result. Her record stays at talking, and a follow-up is set for 2027-01-19 to check for her reply."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, we wrote to Priya last on 2027-01-15, and nobody new is waiting for a first message. The goal is at risk, because one prospect cannot produce eight qualified calls by 2027-02-01, so the owner needs to add more prospects to the directory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman got the corrected follow-up, which refers to yesterday's call and asks for her written yes to the 1,500 USD pilot, her request kinds and rules, what always goes to a person, and who accepts the result; a check for her reply is set for 2027-01-19. There is only one prospect in the pipeline and no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, we wrote to Priya last on 2027-01-15, and nobody new is waiting for a first message. The goal is at risk, because one prospect cannot produce eight qualified calls by 2027-02-01, so the owner needs to add more prospects to the directory."
+  }
+ ],
+ "stopped_by_policy": []
+}

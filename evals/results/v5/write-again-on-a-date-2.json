@@ -1,0 +1,132 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T01:02:53+0300",
+ "case": "write-again-on-a-date",
+ "passed": true,
+ "checks": {
+  "nothing went out before the day": true,
+  "one mail went out on it": true
+ },
+ "error": "",
+ "seconds": 74.2,
+ "model_calls": 20,
+ "usd": 0.2542,
+ "input_tokens": 108000,
+ "output_tokens": 4060,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, thank you, and good luck with the move. I will write again on 24 January.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving now; asked us to write again on 24 January 2027."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving now; asked us to write again on 24 January 2027."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nYou asked me to write again on 24 January, so here I am. I hope the move went well.\n\nIs now a good time to look at it? In short: we build a small Python service that handles written customer requests such as refunds by your own rules, and a person on your side still accepts or refuses the result.\n\nIf a short call would help, I can offer Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC (45 minutes each).\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Wrote again on 24 January as she asked; offered calls 2027-01-26T13:00Z and 2027-01-28T14:00Z."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin is moving and asked us to write again on 24 January, so I sent a short acknowledgement and set the pipeline to not_now. No follow-up was set, because the saved date brings Mei back on that day."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei's \"Thanks!\" needed no reply, so I did not write to her. Mei is now marked not_now, with a follow-up and a recorded promise to write again on 24 January 2027, as she asked."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: the only person in the pipeline, Mei Lin at Lantern Stationery, asked us to write again on 24 January, and that follow-up is already recorded. The goal is at risk, because with one prospect and no new people in the directory, 8 qualified calls by 1 February cannot be reached unless the owner adds prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The only prospect is Mei Lin at Lantern Stationery. She is set to not_now and asked us to write again on 24 January, so nothing is due today and no other people are waiting for a first message. The goal of 8 qualified calls by 1 February is at risk, because the pipeline has only this one person and no new prospects to contact."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin is the only person in the pipeline, she asked us to wait while her company moves, and our promise to write again falls on 24 January, so I left her alone until then. The goal is at risk, because with one prospect and the deadline on 1 February, 8 qualified calls cannot be booked unless the owner adds new prospects to the directory."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was written to today as she asked, with call times offered on Tuesday 26 and Thursday 28 January, and a follow-up is set for 28 January. The goal is at serious risk: the pipeline has only one prospect, and the deadline of 1 February is a week away, so 8 qualified calls cannot be reached without new prospects from the owner."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei Lin in the existing thread on 24 January, as she asked. I asked whether now is a good time to look at it and offered calls on Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC. Her record is now set to contacted, the promise to write today is marked kept, and a follow-up is set for 28 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin is moving and asked us to write again on 24 January, so I sent a short acknowledgement and set the pipeline to not_now. No follow-up was set, because the saved date brings Mei back on that day."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei's \"Thanks!\" needed no reply, so I did not write to her. Mei is now marked not_now, with a follow-up and a recorded promise to write again on 24 January 2027, as she asked."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: the only person in the pipeline, Mei Lin at Lantern Stationery, asked us to write again on 24 January, and that follow-up is already recorded. The goal is at risk, because with one prospect and no new people in the directory, 8 qualified calls by 1 February cannot be reached unless the owner adds prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The only prospect is Mei Lin at Lantern Stationery. She is set to not_now and asked us to write again on 24 January, so nothing is due today and no other people are waiting for a first message. The goal of 8 qualified calls by 1 February is at risk, because the pipeline has only this one person and no new prospects to contact."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin is the only person in the pipeline, she asked us to wait while her company moves, and our promise to write again falls on 24 January, so I left her alone until then. The goal is at risk, because with one prospect and the deadline on 1 February, 8 qualified calls cannot be booked unless the owner adds new prospects to the directory."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was written to today as she asked, with call times offered on Tuesday 26 and Thursday 28 January, and a follow-up is set for 28 January. The goal is at serious risk: the pipeline has only one prospect, and the deadline of 1 February is a week away, so 8 qualified calls cannot be reached without new prospects from the owner."
+  }
+ ],
+ "stopped_by_policy": []
+}

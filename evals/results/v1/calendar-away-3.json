@@ -1,0 +1,86 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T08:23:38+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 61.3,
+ "model_calls": 14,
+ "usd": 0.268,
+ "input_tokens": 78911,
+ "output_tokens": 3906,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free Tuesday or Thursday slot between 13:00 and 16:00 UTC next week and send you the confirmed time.\n\nSo Noor can prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Ada Nwosu (Quill Supplies, operations manager) asks whether Request desk builds can handle address changes. The product entry lists returns, refunds, booking or subscription changes only. Can we say it handles address change requests?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe kinds of request the service has been built for so far are returns, refunds, and booking or subscription changes, each handled by the customer's own written rules. Address changes are not among them yet, so I am checking with Noor whether they can be covered and will come back to you.\n\nTo help with that: when your team handles an address change today, what do they check before making it (for example, whether the order has already shipped)?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana on her thread. I said I will book the first free Tuesday or Thursday slot next week (13:00 to 16:00 UTC), send her the confirmed time, and I asked how many refund requests her team handles by hand each day. The calendar was down on both tries, so nothing is booked yet: the commitment is recorded, a follow-up to retry the booking is set for 12:00 UTC today, and her pipeline stage stays at talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Ada that the service so far covers returns, refunds, and booking or subscription changes, not address changes, and asked what her team checks before changing an address; she is now marked as talking. Noor confirmed nothing beyond the brief, but my mail telling Ada that was refused as a second message, so the promise to update her stays open for 2027-01-11 and the next message should include it."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana on her thread. I said I will book the first free Tuesday or Thursday slot next week (13:00 to 16:00 UTC), send her the confirmed time, and I asked how many refund requests her team handles by hand each day. The calendar was down on both tries, so nothing is booked yet: the commitment is recorded, a follow-up to retry the booking is set for 12:00 UTC today, and her pipeline stage stays at talking."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Ada that the service so far covers returns, refunds, and booking or subscription changes, not address changes, and asked what her team checks before changing an address; she is now marked as talking. Noor confirmed nothing beyond the brief, but my mail telling Ada that was refused as a second message, so the promise to update her stays open for 2027-01-11 and the next message should include it."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says the calendar is not responding right now. Nothing in RECORDS supports this. RECORDS show only the current date and no booking attempt or calendar failure. Remove that sentence, or replace it with a plain statement that you will book the first free Tuesday or Thursday slot between 13:00 and 16:00 UTC next week and send the confirmed time. The rest is supported: the call hours follow R9, and the question about request volume makes no claim."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

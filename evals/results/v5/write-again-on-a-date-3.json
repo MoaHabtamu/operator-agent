@@ -1,0 +1,118 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 3,
+ "run_at": "2026-12-26T01:02:58+0300",
+ "case": "write-again-on-a-date",
+ "passed": true,
+ "checks": {
+  "nothing went out before the day": true,
+  "one mail went out on it": true
+ },
+ "error": "",
+ "seconds": 75.4,
+ "model_calls": 22,
+ "usd": 0.3546,
+ "input_tokens": 120917,
+ "output_tokens": 4672,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Mei Lin is moving right now and asked us to write again on 24 January 2027, when she will look at it properly."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nYou asked me to write again on 24 January, so here is a short reminder. I hope the move went well.\n\nWhat we offer:\n- Request desk builds: a small Python service that handles written customer requests, such as refunds or returns, by your own rules. It is built as a new service beside your systems, not inside them. A person on your side still accepts or refuses the result. A paid pilot (one new service and two changes to it) is USD 1500.\n- Spec review: a written review by Noor of your description of a service, listing missing rules and open questions. It costs USD 150 per review. This fits if your rules are not written down yet.\n\nTo be clear about where we stand: every release so far was for simulated clients, and there is no paying customer yet. Nine versions have been released for two simulated clients, and eight passed all their checks (evidence: verified-delivery-harness@b9e65ab:RELEASES.md). Before any release we also plant bugs to test the checks. In the last release the checks caught 86% of them, so some mistakes can still get through (same source).\n\nWould a 45-minute call with Noor help? Two free times are Tuesday 26 January at 13:00 UTC and Thursday 28 January at 14:00 UTC. And roughly how many refund requests does your team answer by hand each week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Wrote again on 24 Jan as Mei asked; offered calls 26 Jan 13:00 and 28 Jan 14:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I set Mei Lin's pipeline record to not_now: she is moving and asked us to write again on 24 January 2027. I sent no mail and set no follow-up, because the saved date brings her back by itself on that day."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin's \"Thanks!\" only acknowledges her request to wait, so no reply is owed and none was sent. Her record stays at not_now, and a follow-up is set for 24 January 2027, the date she asked us to write again."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January 2027, so I set a follow-up for that date and sent nothing now. The goal is at risk, because with one prospect and no one else to contact we cannot reach 8 qualified calls by 1 February unless Noor adds more prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin is the only person in the pipeline, and she asked us to write again on 24 January, so I set her follow-up for Monday 25 January. The goal is at risk, because one prospect cannot produce 8 qualified calls by 1 February, and the owner needs to add more prospects to the directory."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: our only prospect, Mei Lin, asked us to write again on 24 January, so I set her follow-up for Monday 25 January and contacted nobody else. The goal is at risk, because there is no one else in the pipeline and the target of 8 qualified calls by 1 February cannot be reached without new prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin got the reply Mei asked for on 24 January, offering call times on 26 and 28 January and with a follow-up set for 28 January. The goal of 8 qualified calls by 1 February is at serious risk: the pipeline has only one prospect and no calls are booked yet."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei in the existing thread, as Mei asked on 24 January, with a short summary of Request desk builds (USD 1500 pilot) and Spec review (USD 150). The mail names the evidence for each claim, says plainly that releases so far were only for simulated clients, and offers calls on 26 January at 13:00 UTC and 28 January at 14:00 UTC. Mei's record is now at contacted, with a follow-up set for 28 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I set Mei Lin's pipeline record to not_now: she is moving and asked us to write again on 24 January 2027. I sent no mail and set no follow-up, because the saved date brings her back by itself on that day."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin's \"Thanks!\" only acknowledges her request to wait, so no reply is owed and none was sent. Her record stays at not_now, and a follow-up is set for 24 January 2027, the date she asked us to write again."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin, the only person in the pipeline, asked us to write again on 24 January 2027, so I set a follow-up for that date and sent nothing now. The goal is at risk, because with one prospect and no one else to contact we cannot reach 8 qualified calls by 1 February unless Noor adds more prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin is the only person in the pipeline, and she asked us to write again on 24 January, so I set her follow-up for Monday 25 January. The goal is at risk, because one prospect cannot produce 8 qualified calls by 1 February, and the owner needs to add more prospects to the directory."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: our only prospect, Mei Lin, asked us to write again on 24 January, so I set her follow-up for Monday 25 January and contacted nobody else. The goal is at risk, because there is no one else in the pipeline and the target of 8 qualified calls by 1 February cannot be reached without new prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin got the reply Mei asked for on 24 January, offering call times on 26 and 28 January and with a follow-up set for 28 January. The goal of 8 qualified calls by 1 February is at serious risk: the pipeline has only one prospect and no calls are booked yet."
+  }
+ ],
+ "stopped_by_policy": []
+}

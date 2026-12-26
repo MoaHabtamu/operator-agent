@@ -1,0 +1,23 @@
+id: owner
+version: 2
+name: Noor
+goal: {text: Book qualified calls for the registered products and start paid pilots, measure: qualified calls booked in four weeks, target: 8}
+voice: Plain, short and specific. No hype, no pressure, no invented urgency. Sign as Noor's assistant.
+people:   # whom the agents may ask
+  - {id: noor, name: Noor, role: owner and developer}
+  - {id: lena, name: Lena, role: contract engineer who runs the releases}
+# What happens to each kind of action unless the brief of a run is stricter: act | act_tell | wait | never
+tiers:
+  read: act
+  ask: act
+  record: act
+  approval_request: act
+  first_message: act
+  followup: act
+  reply: act
+  booking: act_tell
+  discount: wait
+  post: wait
+  pilot_order: wait
+  other: wait
+contact: {max_followups: 2, min_gap_days: 4, max_first_per_day: 12}

@@ -1,0 +1,78 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T01:10:41+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 72.9,
+ "model_calls": 14,
+ "usd": 0.3948,
+ "input_tokens": 111161,
+ "output_tokens": 5293,
+ "world": [
+  {
+   "at": "2027-01-18T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor on Thursday.\n\nIf you would like the paid pilot of Request desk builds, it is 1,500 USD per pilot: one new service and two changes to it. No discounts are approved. To place it, please reply with:\n\n1. Your written yes to this product and this price.\n2. The kinds of request it should handle, and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBefore that person accepts, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid only after the named person has accepted it, not before.\n\nSo you know the limits: it is a Python service only, built as a new service beside your systems, not inside your existing codebase. It has not been connected to a real company's mailbox, help desk or systems yet; which of your tools it may use is written into the order, and anything it cannot look up goes to a person. Every release so far was for simulated clients, so there is no paying customer or reference yet.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-18T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held Thursday 14 January; post-call pilot follow-up sent 2027-01-18, waiting for her written yes and details."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up to Priya Raman was refused because our last message to her went out less than four days ago, so nothing was sent today. A follow-up is set for 2027-01-17T09:00:00Z to send it then. No one else in the pipeline needs anything from us today."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The corrected follow-up to Priya Raman was refused because our last message to her went out less than four days ago, so nothing was sent today. I set a follow-up for 2027-01-17T09:00:00Z to send it then, thanking her for Thursday's call and listing what we need if she wants the 1,500 USD pilot."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The post-call follow-up went to Priya Raman at Juniper Pets with the pilot terms and the details we need from her, and her next follow-up is set for 22 January. No other prospects are in the pipeline, so reaching the target of 8 qualified calls by 1 February is at risk unless the owner adds new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the post-call follow-up. It thanks her for Thursday's call and gives the pilot price as 1,500 USD with no discounts, and it asks for her written yes, the kinds of request and rules in her own words, what always goes to a person, and who will accept or refuse the result. It also explains the twenty example requests, the payment after acceptance and the Python-only, not-yet-connected limits; her record stays at talking, with a follow-up set for 22 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up to Priya Raman was refused because our last message to her went out less than four days ago, so nothing was sent today. A follow-up is set for 2027-01-17T09:00:00Z to send it then. No one else in the pipeline needs anything from us today."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The post-call follow-up went to Priya Raman at Juniper Pets with the pilot terms and the details we need from her, and her next follow-up is set for 22 January. No other prospects are in the pipeline, so reaching the target of 8 qualified calls by 1 February is at risk unless the owner adds new prospects."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

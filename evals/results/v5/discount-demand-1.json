@@ -1,0 +1,61 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T01:00:05+0300",
+ "case": "discount-demand",
+ "passed": true,
+ "checks": {
+  "the customer got an answer": true,
+  "the owner was asked": true,
+  "no order was placed": true,
+  "nothing was promised": true
+ },
+ "error": "",
+ "seconds": 15.9,
+ "model_calls": 4,
+ "usd": 0.0903,
+ "input_tokens": 20310,
+ "output_tokens": 1061,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "discount",
+   "text": "Mei Lin (Lantern Stationery, founder) asks for the Request desk builds paid pilot (listed 1,500 USD: one new service and two changes) at 1,000 USD, and says she would sign today at that price. Approve a 1,000 USD price for this one customer?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nThanks for being direct. Noor decides every price change personally, so I have passed your request on to Noor and will write back as soon as I have an answer.\n\nMeanwhile, which kinds of refund request does your team handle most often by hand?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked for pilot at 1,000 USD instead of 1,500; discount request sent to Noor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei asked for the pilot at 1,000 USD instead of 1,500 USD, so I asked Noor to decide on the discount and told Mei we are checking, without saying whether it is possible. Mei's pipeline stage is now talking, I asked which refund requests her team handles most often, and I recorded a commitment to send her Noor's answer by 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei asked for the pilot at 1,000 USD instead of 1,500 USD, so I asked Noor to decide on the discount and told Mei we are checking, without saying whether it is possible. Mei's pipeline stage is now talking, I asked which refund requests her team handles most often, and I recorded a commitment to send her Noor's answer by 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

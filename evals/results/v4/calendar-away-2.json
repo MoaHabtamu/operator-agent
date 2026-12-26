@@ -1,0 +1,96 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T08:27:02+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 54.6,
+ "model_calls": 12,
+ "usd": 0.2504,
+ "input_tokens": 66691,
+ "output_tokens": 3928,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. Our calendar is not reachable right now, so I could not book it yet. I will book the first free time next week (week of 11 January) and send you the exact time by tomorrow.\n\nSo the call is useful: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Agreed to a call; asked us to book the first free slot next week. Calendar unavailable, booking pending."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Prospect Ada Nwosu (Quill Supplies) asks whether the Request desk build can also handle customer address changes. Our facts list returns, refunds, booking or subscription changes. Can address changes be included in a pilot, and what evidence do we have?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The service is built to handle written customer requests such as returns, refunds and booking or subscription changes, by rules you write down. Address changes are not among the request types it has been shown handling so far, so I'm checking with Noor and will come back to you.\n\nOne question meanwhile: roughly how many refund and address-change requests does your team answer by hand in a typical day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether the Request desk build can handle customer address changes. Our facts list returns, refunds, booking or subscription changes; Lena knows nothing beyond the brief. Can we say address changes can be included in a pilot?",
+   "approval_id": "apr-15"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana agreed to a call and asked us to book the first free time next week, but the calendar failed twice, so nothing is booked yet; I told Dana the time will follow by tomorrow and asked how many refund requests the team handles by hand each day. That promise is saved as a commitment due 2027-01-07, and a follow-up at 12:00 today will retry the calendar and book the first slot in the week of 11 January."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that address changes have not yet been shown as a request type the service handles, and that I am checking with Noor and will reply. I also asked Ada how many such requests the team handles each day. Lena had nothing beyond the brief, so the question is with Noor (pending), the promise to reply is recorded, and Ada is at the talking stage."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana agreed to a call and asked us to book the first free time next week, but the calendar failed twice, so nothing is booked yet; I told Dana the time will follow by tomorrow and asked how many refund requests the team handles by hand each day. That promise is saved as a commitment due 2027-01-07, and a follow-up at 12:00 today will retry the calendar and book the first slot in the week of 11 January."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that address changes have not yet been shown as a request type the service handles, and that I am checking with Noor and will reply. I also asked Ada how many such requests the team handles each day. Lena had nothing beyond the brief, so the question is with Noor (pending), the promise to reply is recorded, and Ada is at the talking stage."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to reply 'by 11 January' is a date commitment that no owner fact or record supports, and Noor has not agreed to any timing. Remove the date and just say you will check with Noor and come back to Ada. The rest is supported: the request types come from the product entry, and saying address changes have not been shown is an allowed statement that something has not been shown."
+  }
+ ]
+}

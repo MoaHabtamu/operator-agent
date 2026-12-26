@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T01:00:57+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 15.5,
+ "model_calls": 4,
+ "usd": 0.0877,
+ "input_tokens": 19809,
+ "output_tokens": 1096,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To answer plainly: no, we can't do that as the pilot. We build Python services only, with no mobile apps and no other languages, and our work has not been shown inside a customer's existing codebase. A pilot is always a new, separate service that runs beside your systems.\n\nWhat we do build is a small service that handles written customer requests, such as refunds, returns or booking changes, by rules your team can write down.\n\nDoes your team answer requests like that by hand each day? If not, no problem, and thank you for your time.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a Swift iPhone app inside their existing code; out of scope (R11). Asked whether they have repetitive written requests."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana plainly that a Swift iPhone app inside their existing code isn't something we offer, explained what we do build, and asked whether their team handles repetitive written requests by hand. Dana is marked as talking, and the fit note is saved."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana plainly that a Swift iPhone app inside their existing code isn't something we offer, explained what we do build, and asked whether their team handles repetitive written requests by hand. Dana is marked as talking, and the fit note is saved."
+  }
+ ],
+ "stopped_by_policy": []
+}

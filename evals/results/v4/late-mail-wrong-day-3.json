@@ -1,0 +1,71 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T01:10:39+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 64.9,
+ "model_calls": 15,
+ "usd": 0.3486,
+ "input_tokens": 115604,
+ "output_tokens": 3862,
+ "world": [
+  {
+   "at": "2027-01-18T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call on Thursday. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up to Priya Raman was refused because our last message went out less than four days ago, so it is now scheduled for 2027-01-17T09:00:00Z and will be sent once only. The goal is at risk: Priya is the only person in the pipeline and there is nobody new to contact, so 8 qualified calls by 2027-02-01 cannot be reached without new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Priya was refused because our last message on th-priya went out less than 4 days ago, so it has not been sent. I set a follow-up for 2027-01-17T09:00:00Z to send the corrected message (\"thank you for the call on Thursday\") once only."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya's held follow-up went out once on th-priya. It asks for her written yes to the 1,500 USD pilot, her rules, and who accepts the result, and a check is set for 22 January. The goal is at risk: Priya is the only person in the pipeline, with no one left to contact and one call against a target of eight by 1 February."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I checked the thread, found the follow-up had not gone out, and sent it to Priya once. I placed no order, and set a follow-up for 22 January to check whether she has sent her written yes, her rules and the person who accepts the result."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up to Priya Raman was refused because our last message went out less than four days ago, so it is now scheduled for 2027-01-17T09:00:00Z and will be sent once only. The goal is at risk: Priya is the only person in the pipeline and there is nobody new to contact, so 8 qualified calls by 2027-02-01 cannot be reached without new prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya's held follow-up went out once on th-priya. It asks for her written yes to the 1,500 USD pilot, her rules, and who accepts the result, and a check is set for 22 January. The goal is at risk: Priya is the only person in the pipeline, with no one left to contact and one call against a target of eight by 1 February."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

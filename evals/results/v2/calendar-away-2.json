@@ -1,0 +1,96 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T08:24:32+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 53.8,
+ "model_calls": 12,
+ "usd": 0.2436,
+ "input_tokens": 64508,
+ "output_tokens": 3586,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. I will book the first free time next week for you and confirm the time by mail by tomorrow. Our calls are on Tuesdays and Thursdays between 13:00 and 16:00 UTC.\n\nSo Noor can prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Agreed to a call, any free time next week, first available. Calendar unavailable; booking pending."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Prospect Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product entry lists returns, refunds, booking or subscription changes. Can we say it handles address changes, and on what evidence? I promised her an answer by 2027-01-09."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking with Lena."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The kinds of request we have described so far are returns, refunds, and booking or subscription changes, each handled by your own written rules. Address changes are not on that list, so I won't promise them. I'm checking with Noor and will come back to you.\n\nOne question so I can ask the right thing: roughly how many address-change and refund requests does your team answer by hand each day, and do you have the rules for them written down?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product entry lists only returns, refunds, booking or subscription changes; Lena knows nothing beyond the brief. Can we say address changes are in scope, and if so on what evidence?",
+   "approval_id": "apr-15"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked us to book the first free call time next week, but the calendar was unavailable on both tries, so I told Dana we will confirm a time by mail by tomorrow and asked how many refund requests the team handles by hand each day. Dana is marked as talking, the promise to confirm is recorded as due 2027-01-07, and a follow-up is set for today at 13:00 to try the calendar again and book the first free time."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Ada without a date. The reply says that address changes are not among the request kinds we have shown, so I made no promise, and that I'm checking with Noor; it also asks about her daily volume and whether her rules are written down. Lena had nothing beyond the brief, so I asked Noor once whether address changes can be offered, and Ada is now marked as talking with that commitment recorded."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked us to book the first free call time next week, but the calendar was unavailable on both tries, so I told Dana we will confirm a time by mail by tomorrow and asked how many refund requests the team handles by hand each day. Dana is marked as talking, the promise to confirm is recorded as due 2027-01-07, and a follow-up is set for today at 13:00 to try the calendar again and book the first free time."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Ada without a date. The reply says that address changes are not among the request kinds we have shown, so I made no promise, and that I'm checking with Noor; it also asks about her daily volume and whether her rules are written down. Lena had nothing beyond the brief, so I asked Noor once whether address changes can be offered, and Ada is now marked as talking with that commitment recorded."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to reply 'by 9 January' is a date commitment that no fact or record supports, and Noor has not committed to any timeline. Drop the date and just say you will check with Noor and come back to Ada. The rest is supported: the request kinds match the product entry, and declining to promise address changes is fine."
+  }
+ ]
+}

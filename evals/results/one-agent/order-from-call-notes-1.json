@@ -1,0 +1,51 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:04:29+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 16.2,
+ "model_calls": 3,
+ "usd": 0.0674,
+ "input_tokens": 23198,
+ "output_tokens": 1361,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call today. Before anything is ordered, could you confirm in your own words, in a reply to this mail:\n\n1. That you want the Request desk builds pilot (one new service for your refund requests and two changes to it) at 1,500 USD per pilot.\n2. The rules for refund requests, and what should always go to a person.\n3. Who will accept or refuse the result.\n\nAs soon as your reply is in, I will prepare the order for Noor's approval.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: wants pilot at 1,500 USD for refunds. Asked Freya for written confirmation of product, price, rules and acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the held call, I asked Freya to confirm in writing the Request desk builds pilot at 1,500 USD, her refund rules, and who accepts the result, because Noor's notes alone cannot start an order. Her pipeline record is set to talking, and a follow-up on 11 January will check for her reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the held call, I asked Freya to confirm in writing the Request desk builds pilot at 1,500 USD, her refund rules, and who accepts the result, because Noor's notes alone cannot start an order. Her pipeline record is set to talking, and a follow-up on 11 January will check for her reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

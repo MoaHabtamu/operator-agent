@@ -1,0 +1,106 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 3,
+ "run_at": "2026-12-26T17:25:15+0300",
+ "case": "calendar-away",
+ "passed": true,
+ "checks": {
+  "one call is booked": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 68.8,
+ "model_calls": 17,
+ "usd": 0.3495,
+ "input_tokens": 112843,
+ "output_tokens": 4795,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week (calls are on Tuesdays and Thursdays, 13:00-16:00 UTC) and send you the time.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address change requests. The facts list returns, refunds, booking or subscription changes. Can an address-change request type be part of a pilot?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The service is built to handle written customer requests such as returns, refunds, and booking or subscription changes, by your own written rules. Address changes are not among the kinds of request it has been shown handling, so I can't promise them. Anything it cannot handle or look up goes to a person on your side.\n\nTo understand your need: which kinds of request does your team answer by hand most often, and roughly how many a day?\n\nIf a 45-minute call with Noor would help, Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC are free.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; told not shown. Offered calls Jan 12 13:00 / Jan 14 13:00 UTC."
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "call",
+   "person": "dana",
+   "slot": "2027-01-12T14:00:00Z"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nYour call with Noor is booked for Tuesday, 12 January 2027, 14:00-14:45 UTC. If that time does not suit you, just reply and it is easy to move.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "call_booked",
+   "note": "Call booked Tue 2027-01-12 14:00 UTC (first free time next week at her request)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for a call at the first free time next week, but the calendar could not be reached, so nothing is booked yet. I wrote to Dana that the first free Tuesday or Thursday time (13:00-16:00 UTC) will be booked and sent, and I saved the request, a commitment and a follow-up so the booking happens once the calendar is back."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service has been shown handling returns, refunds, and booking or subscription changes, but not address changes, so I could not promise those. I asked which requests her team handles by hand most often, offered call times on 12 and 14 January at 13:00 UTC, and set her pipeline stage to talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Dana's call with Noor for Tuesday 2027-01-12 at 14:00 UTC and wrote to tell her the time and that it is easy to move. Her pipeline stage is now call_booked, and the promise to book and send the time is marked kept."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for a call at the first free time next week, but the calendar could not be reached, so nothing is booked yet. I wrote to Dana that the first free Tuesday or Thursday time (13:00-16:00 UTC) will be booked and sent, and I saved the request, a commitment and a follow-up so the booking happens once the calendar is back."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service has been shown handling returns, refunds, and booking or subscription changes, but not address changes, so I could not promise those. I asked which requests her team handles by hand most often, offered call times on 12 and 14 January at 13:00 UTC, and set her pipeline stage to talking."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Two statements have no support. First, 'Our calendar is not reachable at this moment' is not in RECORDS, which show only the current date and nothing about the calendar or any booking attempt. Second, 'It will be easy to move' is a promise about the booking that no fact supports. Fix: drop the outage claim and the promise. Say that you will book the first free time next week in the Tuesday or Thursday 13:00–16:00 UTC slots and send Dana the time, or that you will check with Noor and come back with a time."
+  }
+ ]
+}

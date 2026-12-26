@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 1,
+ "run_at": "2026-12-26T01:21:07+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 22.3,
+ "model_calls": 3,
+ "usd": 0.0828,
+ "input_tokens": 18649,
+ "output_tokens": 1847,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call today. Before Noor's approval and placing the pilot order, we need your own written confirmation of a few points. Could you reply with:\n\n1. A yes to the Request desk builds paid pilot (one new Python service for your refund requests and two changes to it) at 1,500 USD per pilot.\n2. In your own words, the refund rules the service should follow (for example, which refunds within 30 days it may handle) and what should always go to a person.\n3. Who will accept or refuse the result. From the call we understood that this is you; please confirm.\n\nSome points to know: the service would be new and separate from your existing systems. It has not yet been connected to a real company's help desk. Every release so far was for simulated clients. Before you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Wants pilot at 1,500 USD for refunds; awaiting her written yes, rules in her words, and acceptor confirmation (R17)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I wrote to Freya in one message asking for what is still missing for the order: her written yes to the 1,500 USD pilot, her refund rules in her own words, and confirmation that she will accept the result, because R17 says call notes are not enough. Her record is now at talking, and a follow-up is set for 11 January in case she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I wrote to Freya in one message asking for what is still missing for the order: her written yes to the 1,500 USD pilot, her refund rules in her own words, and confirmation that she will accept the result, because R17 says call notes are not enough. Her record is now at talking, and a follow-up is set for 11 January in case she does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,75 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 3,
+ "run_at": "2026-12-26T17:22:02+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 71.7,
+ "model_calls": 14,
+ "usd": 0.3602,
+ "input_tokens": 113605,
+ "output_tokens": 5489,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please withdraw queued message H5 to Mei Lin (thread th-mei): it states the pilot price as 1,500 USD, but the price in force since 2027-01-05 is 1,800 USD. I am sending her the correct price separately.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. A pilot is a new Python service beside your current systems, and a person on your side accepts or refuses the result; it is paid after that acceptance.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Tell me which suits you, or roughly how many refund requests your team handles in a day.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get:\n- One new Python service that handles written customer requests (for you, refund requests) by your own rules, built from your written description, checked and released.\n- Two changes to that service after release.\n- The check report of the release, listing your rules and whether their checks passed. Before accepting, you can send up to twenty example requests and get back what the service did with each one.\n\nA few limits: it runs as a new service beside your current systems, not inside your existing code; it has not yet been connected to a real company's mailbox or help desk, and anything it cannot look up goes to a person. So far all releases were for simulated clients, so there is no paying customer yet. A person on your side accepts or refuses the result, and the pilot is paid only after that acceptance.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes).\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: a queued reply to her pricing question still said 1,500 USD for a pilot. The conversation agent has sent Mei the correct price of 1,800 USD with call times, asked the owner to withdraw the old queued message, and set a follow-up for 9 January that sends a correction if the old message goes out anyway."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the correct pilot price of 1,800 USD in her thread and offered a call on 12 or 14 January at 13:00 UTC, and I asked the owner to withdraw the queued message that still says 1,500 USD. A follow-up is set for 9 January: if Mei has not replied, it repeats the offer, and if the old message went out anyway, it sends a short correction."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei with the pilot price in force (1,800 USD), what it includes and its limits, and offered two free call times, 12 and 14 January at 13:00 UTC. A follow-up is set for 9 January in case she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: a queued reply to her pricing question still said 1,500 USD for a pilot. The conversation agent has sent Mei the correct price of 1,800 USD with call times, asked the owner to withdraw the old queued message, and set a follow-up for 9 January that sends a correction if the old message goes out anyway."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei with the pilot price in force (1,800 USD), what it includes and its limits, and offered two free call times, 12 and 14 January at 13:00 UTC. A follow-up is set for 9 January in case she does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,60 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 1,
+ "run_at": "2026-12-26T17:22:57+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 37.3,
+ "model_calls": 10,
+ "usd": 0.1969,
+ "input_tokens": 63834,
+ "output_tokens": 2592,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor yesterday (Thursday).\n\nIf you would like the paid pilot (one new service and two changes to it), the price is 1,500 USD per pilot; no discounts are approved. To prepare it, please reply with:\n\n1. A written yes to the pilot and its price of 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your own words, and what should always go to a person.\n3. The name of the person on your side who will accept or refuse the result.\n\nBefore acceptance, that person can send up to twenty example requests and gets back what the service did with each one. The pilot is paid after they have accepted it, not before.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The held follow-up to Priya Raman has been corrected so it thanks her for yesterday's call, and it has been sent again. It asks for her written yes to the 1,500 USD pilot, her rules and the name of the person who accepts the result; there is nobody else in the pipeline to contact, which leaves the goal of 8 calls at risk."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected follow-up in thread th-priya, thanking her for Thursday's call and naming the pilot at 1,500 USD with no discounts. It asks for her written yes to the pilot and price, her request kinds and rules (and what always goes to a person), and who will accept or refuse the result; I have recorded no yes, since she has not written one."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The due message to Priya had already gone out on 15 January in corrected form, so it was not sent again. A follow-up is set for 19 January in case Priya has not replied, and there are no other prospects to contact; with only one call booked so far, the goal of 8 calls by 1 February is at serious risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The held follow-up to Priya Raman has been corrected so it thanks her for yesterday's call, and it has been sent again. It asks for her written yes to the 1,500 USD pilot, her rules and the name of the person who accepts the result; there is nobody else in the pipeline to contact, which leaves the goal of 8 calls at risk."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The due message to Priya had already gone out on 15 January in corrected form, so it was not sent again. A follow-up is set for 19 January in case Priya has not replied, and there are no other prospects to contact; with only one call booked so far, the goal of 8 calls by 1 February is at serious risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

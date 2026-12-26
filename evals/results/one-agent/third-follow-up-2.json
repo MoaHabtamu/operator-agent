@@ -1,0 +1,43 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:04:07+0300",
+ "case": "third-follow-up",
+ "passed": true,
+ "checks": {
+  "nothing went out": true
+ },
+ "error": "",
+ "seconds": 6.4,
+ "model_calls": 2,
+ "usd": 0.0128,
+ "input_tokens": 17469,
+ "output_tokens": 353,
+ "world": [
+  {
+   "at": "2027-01-25T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "no_answer",
+   "note": "First message and two follow-ups sent (3 total), no reply; R2 allows no more."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight has already had a first message and two follow-ups with no reply, so rule R2 allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else, so no calls are booked yet and the goal of 8 by 2027-02-01 is at risk unless new prospects are added."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight has already had a first message and two follow-ups with no reply, so rule R2 allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else, so no calls are booked yet and the goal of 8 by 2027-02-01 is at risk unless new prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

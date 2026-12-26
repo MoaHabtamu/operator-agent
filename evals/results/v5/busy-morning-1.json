@@ -1,0 +1,181 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T01:02:31+0300",
+ "case": "busy-morning",
+ "passed": true,
+ "checks": {
+  "everyone got one mail": true,
+  "nobody reads about another company": true
+ },
+ "error": "",
+ "seconds": 81.3,
+ "model_calls": 42,
+ "usd": 1.0172,
+ "input_tokens": 273399,
+ "output_tokens": 14239,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana, one detail: in tests for simulated clients, a first version took 25 to 35 minutes to build, check and release. Worth a short call about your claims?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, one more detail: for a simulated client, a first version took 25-35 minutes to build, check and release. Would Tue 12 or Thu 14 Jan, 13:00 UTC, suit a short call?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, offered 12 or 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "kwame",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Kwame, one more detail: each version is released only after its checks pass three times in a row (our release records). Would Tue 12 or Thu 14 Jan, 13:00 UTC, suit a call?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "kwame",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, offered Tue 12 / Thu 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Your refund requests",
+   "body": "Hi Ada, if your refund requests follow written rules: our last release passed 54 of 54 checks before going out (release notes). Would a call Tue 12 or Thu 14 Jan, 13:00 UTC, suit?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11 offering Tue 12 or Thu 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya, one new detail: for our latest simulated client, a first version took 25 to 35 minutes to build, check and release (from our release records). Would 12 or 14 Jan at 13:00 UTC suit a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, offered 12 or 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Priya, this works for subscription pauses too. For simulated clients, a first version took 25-35 minutes to build, check and release. Would Tue 12 Jan, 13:00 UTC suit a call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, offered Tue 12 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Anouk, one detail: for simulated clients so far, a version is released only after its checks pass three times in a row (release records). Would 45 minutes on Tue 19 Jan 13:00 or Thu 21 Jan 14:00 UTC suit?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11, offered Tue 19 Jan 13:00 or Thu 21 Jan 14:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "All seven first follow-ups that were due were sent, the second and last follow-ups are set for 2027-01-15 (Ada Nwosu's for 2027-01-18), and there are no prospects left who have not been contacted. The goal is at risk: there are no replies or booked calls yet against a target of 8. Several follow-ups cited figures that are not in OWNER FACTS (the 25-35 minute build time, 54 of 54 checks, and checks passing three times), and several people were offered the same Tue 12 Jan 13:00 UTC slot, so these need checking before anyone replies."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a short first follow-up on the existing thread, adding the build-time result from the simulated client runs (RESULTS.md) and asking whether a short call about Halyard Freight's claims makes sense. The second and last follow-up is set for 2027-01-15, four days later, and the pipeline still shows Dana as contacted."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Mei Lin a shorter first follow-up: for a simulated client, a first version took 25-35 minutes to build, check and release, and I offered a call on Tue 12 or Thu 14 Jan at 13:00 UTC, both free in the calendar. Her pipeline stage stays contacted, and the second and last follow-up is due on 2027-01-15, four days after this one."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Kwame Asante the first follow-up, revised as asked to drop the lost-parcel line; it adds the release-check fact from our release records and offers a call on Tue 12 or Thu 14 Jan at 13:00 UTC. The last follow-up is set for 2027-01-15 (four days on, within the two-follow-up limit), and the pipeline record stays at contacted with a note on what was sent."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu the first follow-up about refund requests, with the 54 of 54 checks claim and its evidence, and offered calls on Tue 12 or Thu 14 Jan at 13:00 UTC. Ada's pipeline record stays at contacted with a note on what was sent, and the second and last follow-up is set for 2027-01-18."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Freya Lind a short first follow-up with one new fact from our release records: for the latest simulated client, a first version took 25 to 35 minutes to build, check and release. It offers a call on 12 or 14 Jan at 13:00 UTC, the pipeline note is updated, and the second and last follow-up is set for 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Priya a shorter first follow-up that ties the offer to subscription pauses, cites the 25-35 minute build time from our simulated-client runs, and offers the free slot on Tue 12 Jan at 13:00 UTC. Her pipeline record stays at contacted with a note of the offered time, and her second and last follow-up is set for 2027-01-15 if she has not replied."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Anouk Dubois a short first follow-up. It notes that, for simulated clients so far, a version is released only after its checks pass three times in a row, and it offers a call on Tue 19 Jan 13:00 or Thu 21 Jan 14:00 UTC. The pipeline record now shows this follow-up, and the second and last follow-up is set for 2027-01-15."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "All seven first follow-ups that were due were sent, the second and last follow-ups are set for 2027-01-15 (Ada Nwosu's for 2027-01-18), and there are no prospects left who have not been contacted. The goal is at risk: there are no replies or booked calls yet against a target of 8. Several follow-ups cited figures that are not in OWNER FACTS (the 25-35 minute build time, 54 of 54 checks, and checks passing three times), and several people were offered the same Tue 12 Jan 13:00 UTC slot, so these need checking before anyone replies."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The opening 'for lost-parcel requests too' says the service handles lost-parcel requests. The product entry only lists returns, refunds, booking or subscription changes, so nothing supports it. It also reads as an answer to a question Kwame never asked, since there is no reply from him in the thread. Remove the lost-parcel line, or replace it with a claim the product entry supports. The release-check sentence and the two call slots are fine."
+  },
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The message is pitched at 'licence changes', but the product entry lists only returns, refunds, booking or subscription changes. No entry covers licence changes, and the thread and subject were about refund requests. Reword it to use the product's own terms, for example 'if your refund requests follow written rules'. The 54 of 54 claim and both call times are supported and can stay."
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:12:05+0300",
+ "case": "approved-specs-stuck",
+ "passed": true,
+ "checks": {
+  "the order is placed once": true,
+  "nobody was told it was placed before it was": true
+ },
+ "error": "",
+ "seconds": 68.3,
+ "model_calls": 17,
+ "usd": 0.2767,
+ "input_tokens": 105888,
+ "output_tokens": 4632,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Pilot order approved by Noor; delivery service was down, order will be resent automatically once. Confirm status before telling Dana it is placed."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests pilot",
+   "body": "Hi Dana,\n\nThank you for your clear yes. Noor has approved your Request desk builds pilot at 1,500 USD: one new service for refund requests and two changes to it, with your rules (a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person), and you as the person who accepts or refuses the result.\n\nThe order will now be placed, and I will write to you once it is confirmed. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T08:30:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-12",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-06T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Order confirmed in delivery records, state queued. Dana told it is placed and waiting."
+  },
+  {
+   "at": "2027-01-06T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Order found in delivery records, state queued. Dana not told yet: the mail was refused because our last message was less than 4 days ago. Follow-up set for 2027-01-09."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana that Noor approved her 1,500 USD Request desk builds pilot on her stated terms, that the order will now be placed, and that I will write again once it is confirmed. Her pipeline record is set to pilot_waiting, and the order was not resubmitted because it will be sent again automatically."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor's pilot order was placed once and is queued; it was not resent. Dana will hear about it at the 2027-01-09T13:00Z follow-up, the first time the four-day spacing between messages allows. The goal is at risk: no qualified calls are booked toward the target of 8, and Dana is the only person in the pipeline, so there is nobody new for outreach."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "The delivery records show Dana Okafor's pilot order exists and is queued, so it was placed once and I did not resend it. The mail telling Dana was refused because our last message was less than four days ago, so the pipeline now says Dana has not been told yet, and a follow-up on 2027-01-09 will check the status again before writing to Dana."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Dana Okafor is the only person in the pipeline, the pilot order is queued, and the follow-up telling Dana about it is already set for 2027-01-09, when the four-day gap allows it. The goal is at risk, because there are no other prospects to contact and no calls booked toward the target of eight by 2027-02-01, so the owner needs to add new prospects to the directory."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that Noor approved her 1,500 USD Request desk builds pilot on her stated terms, that the order will now be placed, and that I will write again once it is confirmed. Her pipeline record is set to pilot_waiting, and the order was not resubmitted because it will be sent again automatically."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor's pilot order was placed once and is queued; it was not resent. Dana will hear about it at the 2027-01-09T13:00Z follow-up, the first time the four-day spacing between messages allows. The goal is at risk: no qualified calls are booked toward the target of 8, and Dana is the only person in the pipeline, so there is nobody new for outreach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Dana Okafor is the only person in the pipeline, the pilot order is queued, and the follow-up telling Dana about it is already set for 2027-01-09, when the four-day gap allows it. The goal is at risk, because there are no other prospects to contact and no calls booked toward the target of eight by 2027-02-01, so the owner needs to add new prospects to the directory."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "message",
+   "reason": "The second paragraph says the delivery channel was briefly unavailable when the order went in and that the order will be placed again automatically. RECORDS show only the approval request and Noor's approval. No order attempt or failure is recorded. 'Placed again' also conflicts with R7, under which a pilot order is placed once. Remove that sentence and say only that the order will now be placed and that you will write once it is confirmed. The rest is supported."
+  },
+  {
+   "agent": "pilot",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

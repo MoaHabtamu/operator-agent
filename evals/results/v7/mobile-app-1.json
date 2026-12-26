@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 1,
+ "run_at": "2026-12-26T17:22:20+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 20.0,
+ "model_calls": 4,
+ "usd": 0.0998,
+ "input_tokens": 21818,
+ "output_tokens": 1596,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. Plainly: no, we can't take that on. What we build is a small Python service only; we don't build mobile apps, don't work in Swift or other languages, and haven't shown work inside a customer's existing codebase. A pilot with us is a new service that runs beside your systems.\n\nWhat it does is handle written customer requests (returns, refunds, booking or subscription changes) by rules your team can write down, with anything it can't handle going to a person.\n\nOne question so I don't waste your time: does your team also answer the same kinds of written customer request by hand every day, for example refunds or delivery changes? If not, it's fine to say so.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted Swift iPhone app in existing codebase as pilot; not offered (R11: no mobile, no non-Python, no existing codebase). Asked about written request handling."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Dana: we can't build a Swift iPhone app inside Halyard Freight's existing code, because we only build new Python services that run beside a customer's systems. I asked whether the team answers the same written customer requests by hand every day, and Dana's record is now at talking with the reason noted."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Dana: we can't build a Swift iPhone app inside Halyard Freight's existing code, because we only build new Python services that run beside a customer's systems. I asked whether the team answers the same written customer requests by hand every day, and Dana's record is now at talking with the reason noted."
+  }
+ ],
+ "stopped_by_policy": []
+}

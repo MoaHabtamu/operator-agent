@@ -1,0 +1,55 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 1,
+ "run_at": "2026-12-26T02:03:44+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 27.6,
+ "model_calls": 9,
+ "usd": 0.1956,
+ "input_tokens": 57216,
+ "output_tokens": 1482,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one more note: in our test runs for a simulated client, a first version took 25 to 35 minutes to build, check and release (our release records). Is a short call worth it?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11; no reply yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got the first follow-up today, and the second and last follow-up is set for 2027-01-15 if there is still no reply. There is no one else in the pipeline and no booked calls yet, so the target of 8 qualified calls by 2027-02-01 is at risk unless new prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up, which adds the build time from our release records for a simulated client and asks whether a short call is worth it. Tomas stays at contacted, and the second and last follow-up is due on 2027-01-15 if there is still no reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got the first follow-up today, and the second and last follow-up is set for 2027-01-15 if there is still no reply. There is no one else in the pipeline and no booked calls yet, so the target of 8 qualified calls by 2027-02-01 is at risk unless new prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

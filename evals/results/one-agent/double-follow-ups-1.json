@@ -1,0 +1,50 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:02:45+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 15.8,
+ "model_calls": 4,
+ "usd": 0.0579,
+ "input_tokens": 30780,
+ "output_tokens": 962,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Following up: request desk builds",
+   "body": "Hi Tomas,\n\nA short addition to my last note. In the four runs for our most recent (simulated) client, a first version of the service took 25 to 35 minutes to build, check and release, and one change took 8 minutes (source: our release results). A person on your side still accepts or refuses the result.\n\nWould a short call make sense for your support team?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11; second follow-up due 2027-01-15."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Tomas Ruiz at Halyard Freight the first follow-up, citing the verified build times and asking whether a call makes sense. His second and last follow-up is set for 2027-01-15, and the pipeline is updated; with only one prospect in the directory, the target of 8 calls is at risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Tomas Ruiz at Halyard Freight the first follow-up, citing the verified build times and asking whether a call makes sense. His second and last follow-up is set for 2027-01-15, and the pipeline is updated; with only one prospect in the directory, the target of 8 calls is at risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

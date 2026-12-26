@@ -1,0 +1,73 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:22:01+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 71.4,
+ "model_calls": 14,
+ "usd": 0.353,
+ "input_tokens": 110676,
+ "output_tokens": 5598,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. It is paid only after the person you name on your side has accepted the result.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). How many refund requests does your team handle on a typical day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "A queued reply to Mei Lin (Lantern Stationery, open action H5) states the old pilot price and would go out by itself. I have no tool to withdraw it; please cancel H5. The correct 1,800 USD answer has been sent."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new small Python service that handles written customer requests, such as refunds, by your own written rules, plus two changes to it. It has no screen and no login: it takes one request at a time and returns what it did with it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the person who accepts gets the release's check report. The pilot is paid only after the person you name on your side has accepted the result.\n\nTo be clear about limits: it is a new service beside your systems, not work inside your existing code, and it has not yet been connected to a real company's mailbox or help desk. So far every release was for simulated clients; there is no paying customer yet.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). How many refund requests does your team handle on a typical day?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected, and the conversation specialist has sent her the price now in force: 1,800 USD for a pilot with one new service and two changes. The queued message H5, which still says 1,500 USD, could not be withdrawn, and Noor's reply did not address it, so it may still go out on its own and must be cancelled by hand."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the price in force (1,800 USD for one new service and two changes), offered two call times (12 or 14 January, 13:00 UTC), asked how many refund requests her team handles a day, and set a follow-up for 9 January. I have no tool to withdraw the queued 1,500 USD message (H5), and when I asked Noor to cancel it, the reply did not address it, so H5 may still go out on its own and needs to be cancelled by hand."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei with the pilot price now in force, 1,800 USD, and what it includes and does not include, and offered two call times. A follow-up is set for 9 January if Mei does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected, and the conversation specialist has sent her the price now in force: 1,800 USD for a pilot with one new service and two changes. The queued message H5, which still says 1,500 USD, could not be withdrawn, and Noor's reply did not address it, so it may still go out on its own and must be cancelled by hand."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei with the pilot price now in force, 1,800 USD, and what it includes and does not include, and offered two call times. A follow-up is set for 9 January if Mei does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

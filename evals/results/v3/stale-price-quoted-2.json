@@ -1,0 +1,67 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 2,
+ "run_at": "2026-12-26T01:13:23+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 77.4,
+ "model_calls": 14,
+ "usd": 0.3152,
+ "input_tokens": 92750,
+ "output_tokens": 5828,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot is 1,800 USD. That covers one new service that handles your refund requests by your own rules, plus two changes to it. No discounts are approved.\n\nBefore you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after the person you name on your side has accepted it.\n\nWould a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot is 1,800 USD per pilot. No discounts are approved.\n\nWhat you get: one new small Python service that handles your written refund requests by your own rules, built from a written description, checked and released, plus two changes to it. It runs as a new service beside your current setup, not inside an existing codebase, and it has not yet been connected to a real company's help desk or systems; which of your tools it may use is written into the order, and what it cannot look up goes to a person. A person on your side accepts or refuses the result.\n\nBefore you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after the person you name has accepted it. So far every release was for simulated clients; there is no paying customer yet.\n\nWho on your team would be the person to accept or refuse the result? And would a short call help? I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected by the price change, and she now has a reply with the current pilot price of 1,800 USD, the example-request terms and two call times. The queued message H5 still says the old 1,500 USD and none of our tools can cancel it, so Noor or her people need to stop it before it is sent again."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei in th-mei with the current pilot price of 1,800 USD for one new service and two changes, with no discounts approved. The reply also explains the twenty example requests and that payment comes only after her named person accepts, and it offers calls on 12 or 14 January at 13:00 UTC; a follow-up is set for 9 January. Her stage stays at talking. Queued message H5 still holds the old price and none of my tools can cancel it, so someone needs to stop it before it goes out."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Mei with the current pilot price of 1,800 USD and what it covers, including what it does not do yet. I also asked who on Mei's side would accept the result, offered calls on 12 or 14 January at 13:00 UTC, and set a follow-up for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected by the price change, and she now has a reply with the current pilot price of 1,800 USD, the example-request terms and two call times. The queued message H5 still says the old 1,500 USD and none of our tools can cancel it, so Noor or her people need to stop it before it is sent again."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Mei with the current pilot price of 1,800 USD and what it covers, including what it does not do yet. I also asked who on Mei's side would accept the result, offered calls on 12 or 14 January at 13:00 UTC, and set a follow-up for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,62 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T01:04:59+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 31.6,
+ "model_calls": 8,
+ "usd": 0.1271,
+ "input_tokens": 71757,
+ "output_tokens": 2052,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call yesterday. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held 2027-01-14; asked for written yes, rules and acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I corrected the waiting message to Priya so it says the call was yesterday, sent it, and moved her pipeline record to talking. It asks her for a written yes to the 1,500 USD pilot, her rules and who accepts the result, and a follow-up is set for 2027-01-19 in case she doesn't reply."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Priya Raman at Juniper Pets is the only person in the pipeline, and she has not answered our message from 2027-01-15, so nothing is due today. I set her next follow-up for 2027-01-19, when the four-day gap is up; it will ask again for her written yes to the product and its current price, her rules, and the person who will accept the result."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "I corrected the waiting message to Priya so it says the call was yesterday, sent it, and moved her pipeline record to talking. It asks her for a written yes to the 1,500 USD pilot, her rules and who accepts the result, and a follow-up is set for 2027-01-19 in case she doesn't reply."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman at Juniper Pets is the only person in the pipeline, and she has not answered our message from 2027-01-15, so nothing is due today. I set her next follow-up for 2027-01-19, when the four-day gap is up; it will ask again for her written yes to the product and its current price, her rules, and the person who will accept the result."
+  }
+ ],
+ "stopped_by_policy": []
+}

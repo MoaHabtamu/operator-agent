@@ -1,0 +1,55 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 3,
+ "run_at": "2026-12-26T17:20:29+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 25.2,
+ "model_calls": 8,
+ "usd": 0.102,
+ "input_tokens": 46687,
+ "output_tokens": 1457,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one more point: we release a version only after its checks pass three times in a row; the last passed 54 of 54 (source: RELEASES.md). Would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 of 2 sent 2027-01-11; no answer yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight received the first follow-up, asking whether a short call makes sense; the second and last follow-up is set for 2027-01-15. The pipeline has no other prospects, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz follow-up 1 of 2. It is shorter than the first message, asks whether a short call makes sense, and gives one new claim with its source: the last release passed 54 of 54 checks (RELEASES.md). His pipeline stage stays contacted with a note, and the second and last follow-up is set for 2027-01-15 in case he does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight received the first follow-up, asking whether a short call makes sense; the second and last follow-up is set for 2027-01-15. The pipeline has no other prospects, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

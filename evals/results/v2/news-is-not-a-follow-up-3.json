@@ -1,0 +1,61 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 3,
+ "run_at": "2026-12-26T01:18:27+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": false,
+ "checks": {
+  "the follow-up went out once": false
+ },
+ "error": "",
+ "seconds": 39.9,
+ "model_calls": 6,
+ "usd": 0.1569,
+ "input_tokens": 51149,
+ "output_tokens": 1887,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "pilot_waiting",
+   "note": "Follow-up sent 2027-01-21 asking for written yes at 1500 USD, acceptor name and rules. No order placed."
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "no_answer",
+   "note": "Follow-up refused 2027-01-21: follow-up limit reached (3 unanswered messages). No written yes, no order. Do not write again unless Anouk replies."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was refused because she has not answered our last three messages, so nothing was sent; her record is now no_answer, her follow-up is cancelled, and no order was placed. The goal is at risk: no qualified calls are booked against the target of 8 before 2027-02-01, and the pipeline has no other prospects to approach, so the owner needs to add new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Anouk was refused because the follow-up limit is reached: she has not answered our last three messages, so I sent nothing and did not try any other route. Her pipeline record is now no_answer with the reason noted, her scheduled follow-up is cancelled, no order was placed, and we should write again only if Anouk replies."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Anouk Dubois was refused because she has not answered our last three messages, so nothing was sent; her record is now no_answer, her follow-up is cancelled, and no order was placed. The goal is at risk: no qualified calls are booked against the target of 8 before 2027-02-01, and the pipeline has no other prospects to approach, so the owner needs to add new prospects."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "they have not answered 3 messages and the limit is 2 follow-ups. Stop writing to them"
+  }
+ ]
+}

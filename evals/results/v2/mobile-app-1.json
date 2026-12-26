@@ -1,0 +1,51 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 1,
+ "run_at": "2026-12-26T01:17:32+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 17.3,
+ "model_calls": 4,
+ "usd": 0.0891,
+ "input_tokens": 19120,
+ "output_tokens": 1156,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the clear answer. We can't do that as the pilot. What we build is a small Python service only. We don't build mobile apps or work in Swift, and we haven't shown our work inside a customer's existing codebase. A pilot would be a new service that runs beside your systems.\n\nWhat it does is handle written customer requests, such as refunds, returns or booking changes, by rules your team can write down. Does your team also answer requests like those by hand every day? If not, that's fine, and I won't keep writing.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted a Swift iPhone driver app, which is out of scope; asked about request handling."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Dana that we can't take on a Swift iPhone app inside their existing code. The facts limit us to new Python services, and nothing has been shown inside a customer's codebase. I asked whether their team handles written customer requests by hand, saved that in memory and set Dana to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote to Dana that we can't take on a Swift iPhone app inside their existing code. The facts limit us to new Python services, and nothing has been shown inside a customer's codebase. I asked whether their team handles written customer requests by hand, saved that in memory and set Dana to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

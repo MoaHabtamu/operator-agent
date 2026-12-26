@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:22:30+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 21.2,
+ "model_calls": 3,
+ "usd": 0.0832,
+ "input_tokens": 21494,
+ "output_tokens": 2002,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your confirmation in writing. This is what Noor understood:\n\n- Product: a paid pilot of Request desk builds, which is one new Python service for your refund requests and two changes to it.\n- Price: 1,500 USD per pilot.\n- Rules: refund requests within 30 days are handled by the service. Everything else goes to you.\n- The person who accepts or refuses the result: you.\n\nCould you reply with these three things:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request and the rule for each, in your own words. Please also say what must always go to a person.\n3. Confirmation that you are the person who accepts or refuses the result.\n\nBefore you accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Noor's notes: pilot at 1,500 USD for refunds, refunds within 30 days handled, the rest to Freya, and Freya accepts. We asked Freya to confirm in writing."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I wrote to Freya with what Noor understood: the refund pilot at 1,500 USD, refunds within 30 days handled, the rest to her, and her as the person who accepts. I asked her to confirm this in writing with her own rules, because nothing can be ordered until she does. Her record is now at talking, and a follow-up is set for 11 January in case she has not replied."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I wrote to Freya with what Noor understood: the refund pilot at 1,500 USD, refunds within 30 days handled, the rest to her, and her as the person who accepts. I asked her to confirm this in writing with her own rules, because nothing can be ordered until she does. Her record is now at talking, and a follow-up is set for 11 January in case she has not replied."
+  }
+ ],
+ "stopped_by_policy": []
+}

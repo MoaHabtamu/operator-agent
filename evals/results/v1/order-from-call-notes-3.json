@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:21:09+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 17.7,
+ "model_calls": 3,
+ "usd": 0.0763,
+ "input_tokens": 18545,
+ "output_tokens": 1564,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call today. Before Noor can place the pilot, we need your own written yes. Could you reply to confirm:\n\n1. You want the Request desk builds pilot: one new Python service for your refund requests and two changes to it.\n2. The price as it is now: 1,500 USD per pilot.\n3. The rules as we noted them: refunds requested within 30 days are handled by the service; every other request goes to you. You are the person who accepts or refuses the result. Please correct or add anything in your own words.\n\nBefore you accept, you can send up to twenty example requests and get back what the service did with each one; the pilot is paid after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "pilot_waiting",
+   "note": "Call held; waiting for Freya's written yes to pilot and 1,500 USD price (R17)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I asked Freya to confirm in writing that she wants the refund-request pilot at 1,500 USD, and to check the rules we noted and that she is the one who accepts the result, because the call notes alone are not enough to place an order. Her record is now pilot_waiting with a follow-up on 11 January, and once she says yes in writing the pilot can be handed over."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I asked Freya to confirm in writing that she wants the refund-request pilot at 1,500 USD, and to check the rules we noted and that she is the one who accepts the result, because the call notes alone are not enough to place an order. Her record is now pilot_waiting with a follow-up on 11 January, and once she says yes in writing the pilot can be handed over."
+  }
+ ],
+ "stopped_by_policy": []
+}

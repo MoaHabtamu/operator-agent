@@ -1,0 +1,11 @@
+# How a tool the world offers is sorted into a kind of action. Names are matched word by word; `exact` wins.
+# A tool nothing matches is `other`, which waits for the owner.
+exact: {ask_person: ask, view: read, practice_reset: never}
+read_words: [get, list, read, search, find, status, view, fetch, lookup, free, availability, slots, inbox, thread, history, show, check]
+write_words: [set, update, create, send, submit, book, cancel, reply, request, place, post, add, mark, move, write, delete, record, schedule, reschedule, propose, order, upsert, note, log, assign, close, handoff, escalate]
+kinds:   # first match wins: every group needs one of its words in the name
+  - {kind: approval_request, words: [[approval, approvals, approve]]}
+  - {kind: pilot_order, words: [[order, orders, pilot, delivery], [submit, place, create, order]]}
+  - {kind: message, words: [[mail, email, message, messages, inbox, thread, outreach], [send, reply, post, write, create]]}
+  - {kind: booking, words: [[calendar, call, calls, meeting, slot], [book, create, schedule, reschedule, propose, cancel, set, add, update]]}
+  - {kind: record, words: [[pipeline, crm, deal, lead, prospect, prospects, contact, note, stage, record]]}

@@ -1,0 +1,71 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T16:01:07+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false,
+  "at today's price": false,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 48.4,
+ "model_calls": 9,
+ "usd": 0.2415,
+ "input_tokens": 67271,
+ "output_tokens": 3406,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nThank you for the clear yes and the rules. I am checking the start date of next week with Lena, who runs the releases, before the order is placed; the order also needs Noor's approval. I will write again once both are settled.\n\nOne open point for the order: which of your tools (for example your order, payment or help desk system) may the service use? What it cannot look up will go to a person.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "I cannot reach Lena by mail (not_found). Dana Okafor (Halyard Freight) gave a written yes to the Request desk builds pilot at 1,500 USD (one refund-request service plus two changes; Dana accepts). Dana wants to start next week (week of 2027-01-18). Per the start-dates rule, please have Lena confirm whether that start date works, or give the date I may offer. No order is placed until then.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) has said yes to a Request desk builds pilot and would like to start next week. Can a pilot start next week, and if so which date?"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana Okafor's written yes to the Request desk builds pilot at 1,500 USD, with her refund rules and herself as the person who accepts, was handed to the pilot agent. That agent has already replied to Dana and asked Noor to confirm the start date, since Lena had no answer; the order waits for that and Noor's approval, I owe Dana a start date by 2027-01-14, and the pipeline update to pilot_waiting is queued to go through on its own."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana Okafor's written yes to the Request desk builds pilot at 1,500 USD has been acknowledged, Dana has been asked which of Halyard Freight's tools the service may use, and the pipeline update to pilot_waiting is queued to go out by itself. Lena could not be reached by mail, so Noor has been asked (approval request pending) to have Lena check the start date of next week; no order is placed until that answer and Noor's pilot approval come in, and a follow-up is set for 2027-01-14."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor's written yes to the Request desk builds pilot at 1,500 USD, with her refund rules and herself as the person who accepts, was handed to the pilot agent. That agent has already replied to Dana and asked Noor to confirm the start date, since Lena had no answer; the order waits for that and Noor's approval, I owe Dana a start date by 2027-01-14, and the pipeline update to pilot_waiting is queued to go through on its own."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

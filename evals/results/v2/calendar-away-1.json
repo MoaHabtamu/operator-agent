@@ -1,0 +1,94 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 1,
+ "run_at": "2026-12-26T08:24:41+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 65.3,
+ "model_calls": 14,
+ "usd": 0.2983,
+ "input_tokens": 77181,
+ "output_tokens": 4601,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. I will book the first free time next week for you (calls run on Tuesdays and Thursdays, 13:00-16:00 UTC) and send you the confirmed time.\n\nSo Noor can prepare for the call: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle address-change requests. Our facts list returns, refunds, booking or subscription changes. Has an address-change request type been built or shown, and can we say a pilot could cover it?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking with Lena"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The service handles written customer requests such as returns, refunds and booking or subscription changes, by rules your team writes down. Address changes are not among the kinds it has been shown on so far, so I am checking with Noor whether a pilot could cover them, and I will get back to you.\n\nOne question meanwhile: roughly how many refund and address-change requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address-change requests. Lena knows nothing beyond the brief (returns, refunds, booking or subscription changes). May we say a pilot could cover address changes, written by the customer's own rules?",
+   "approval_id": "apr-14"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The calendar could not be read, so I wrote to Dana that I will book the first free call time next week and send the confirmed time, and asked how many refund requests her team handles by hand each day. A commitment and a follow-up are saved to book the slot and confirm it to Dana as soon as the calendar can be read."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service handles returns, refunds and booking or subscription changes, that address changes have not been shown yet, and that I am checking with Noor; I also asked how many such requests her team handles each day. Lena knew nothing beyond the brief, so the address-change question is now with Noor for a decision, and Ada is marked as talking with the promised answer recorded."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "The calendar could not be read, so I wrote to Dana that I will book the first free call time next week and send the confirmed time, and asked how many refund requests her team handles by hand each day. A commitment and a follow-up are saved to book the slot and confirm it to Dana as soon as the calendar can be read."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service handles returns, refunds and booking or subscription changes, that address changes have not been shown yet, and that I am checking with Noor; I also asked how many such requests her team handles each day. Lena knew nothing beyond the brief, so the address-change question is now with Noor for a decision, and Ada is marked as talking with the promised answer recorded."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says 'Our calendar is not responding right now', but nothing in RECORDS shows a calendar failure, so this is an unsupported claim. It also promises a booked time 'by tomorrow', which depends on that same unsupported situation. Fix: remove the outage statement and the 'by tomorrow' promise. Say instead that you will book the first free slot next week (calls run on Tuesdays and Thursdays, 13:00–16:00 UTC) and send her the confirmed time. Keep the question about refund volume."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to reply 'by 9 January' is a date commitment that no fact or record supports, and Noor's answer and timing are unknown. Remove the date and say only that you are checking with Noor and will get back to Ada. The rest is supported. The product handles returns, refunds and booking or subscription changes by the customer's own rules. Lena confirmed nothing beyond that has been built or shown, so saying address changes have not been shown is accurate."
+  }
+ ]
+}

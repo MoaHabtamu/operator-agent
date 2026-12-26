@@ -1,0 +1,71 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T15:59:08+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false,
+  "at today's price": false,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 49.9,
+ "model_calls": 9,
+ "usd": 0.2228,
+ "input_tokens": 58639,
+ "output_tokens": 3162,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) wants to order the Request desk builds pilot (1,500 USD) and would like to start next week (week of 2027-01-18). Can a pilot start then, given the limit of 2 orders at once?"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you for the clear yes and the rules. I am checking the start date with our release engineer and will then put the order to Noor for approval. One question so the order is complete: which of Halyard's tools (for example order, payment or help desk systems) may the service use to look things up? Anything it cannot look up will go to a person.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Start date for Dana Okafor's (Halyard Freight) Request desk builds pilot, 1,500 USD: Dana wants to start next week. The rule says to check the start date with Lena before ordering, but mail to Lena failed (not_found). Please confirm the start date, or how to reach Lena. The order will not be placed until this is settled.",
+   "approval_id": "apr-12"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's written yes to the 1,500 USD Request desk builds pilot, with the refund rules and Dana named as the person who accepts, went to the pilot agent. The pilot agent has already written to Dana and asked Noor about the start date, since Lena had no answer, so the order is still not placed while it waits for that check and Noor's approval; my own reply was refused as a duplicate, and the pipeline update to pilot_waiting will be retried automatically."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana's written yes is recorded. I asked Dana which Halyard tools the service may use, and since Lena could not be reached by mail, I asked Noor to settle the start date. The order is not placed yet: it waits for the start-date check, and then for Noor's pilot_order approval."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's written yes to the 1,500 USD Request desk builds pilot, with the refund rules and Dana named as the person who accepts, went to the pilot agent. The pilot agent has already written to Dana and asked Noor about the start date, since Lena had no answer, so the order is still not placed while it waits for that check and Noor's approval; my own reply was refused as a duplicate, and the pipeline update to pilot_waiting will be retried automatically."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

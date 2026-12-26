@@ -1,0 +1,55 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T02:03:41+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 24.0,
+ "model_calls": 8,
+ "usd": 0.1597,
+ "input_tokens": 44661,
+ "output_tokens": 1416,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one more note: each version is released only after its checks pass three times in a row; the last passed 54 of 54 (RELEASES.md). Is a short call worth it?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got his first follow-up today, and his second and last one is set for 2027-01-15 if he does not reply. The goal is at serious risk: Tomas is the only person in the pipeline and the target is 8 booked calls by 2027-02-01, so the owner needs to add more prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz a short first follow-up on 2027-01-11. It mentions that each version is released only after its checks pass three times in a row, with the last passing 54 of 54 (RELEASES.md), and asks whether a short call is worth it. His pipeline stage stays at contacted, and the second and last follow-up is set for 2027-01-15 if he hasn't replied by then."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got his first follow-up today, and his second and last one is set for 2027-01-15 if he does not reply. The goal is at serious risk: Tomas is the only person in the pipeline and the target is 8 booked calls by 2027-02-01, so the owner needs to add more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

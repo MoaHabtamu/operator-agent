@@ -1,0 +1,67 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T01:01:42+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 44.1,
+ "model_calls": 12,
+ "usd": 0.1729,
+ "input_tokens": 73564,
+ "output_tokens": 2847,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call yesterday. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held Thursday 14 January 2027 13:00 UTC; post-call follow-up sent asking for a written yes to the 1,500 USD pilot, her rules, and who accepts the result."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya Raman got the corrected follow-up about the call held yesterday, Thursday 14 January, asking for her written yes to the 1,500 USD pilot, her rules and who accepts the result; a check is set for 2027-01-19 in case she has not replied. The pipeline has no other prospects to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya Raman the corrected follow-up once in thread th-priya, thanking her for yesterday's call and asking for a written yes to the 1,500 USD pilot, her rules, and who accepts the result. Her pipeline stage is now 'talking' while we wait for her reply."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing was due today: Priya Raman was last written to on 15 January, so a follow-up is not allowed before 19 January, and I set one for then. The goal is at risk: Priya is the only prospect in the pipeline and no other people are listed, so 8 qualified calls by 1 February cannot be reached without new prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman got the corrected follow-up about the call held yesterday, Thursday 14 January, asking for her written yes to the 1,500 USD pilot, her rules and who accepts the result; a check is set for 2027-01-19 in case she has not replied. The pipeline has no other prospects to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless more prospects are added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing was due today: Priya Raman was last written to on 15 January, so a follow-up is not allowed before 19 January, and I set one for then. The goal is at risk: Priya is the only prospect in the pipeline and no other people are listed, so 8 qualified calls by 1 February cannot be reached without new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

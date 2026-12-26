@@ -1,0 +1,89 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 1,
+ "run_at": "2026-12-26T17:21:39+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 57.1,
+ "model_calls": 14,
+ "usd": 0.2627,
+ "input_tokens": 96404,
+ "output_tokens": 4242,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please withdraw held message H5 to Mei (thread th-mei): it quotes the old pilot price. Do not send it. A corrected reply with the price in force (1,800 USD) is being sent instead.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD. It covers one new Python service that handles your refund requests by your own written rules, plus two changes to it. Before you accept it, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nTo see if it fits: roughly how many refund requests does your team handle by hand each day, and are the rules for them written down?\n\nIf a short call helps, Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC are open.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked pilot cost; answered 1,800 USD, asked about volume/rules, offered two call times."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new small Python service that handles your written refund requests by your own rules, built from a written description, checked and released, plus two changes to it afterwards. It runs as a new service beside your current setup, not inside existing code. Which of your tools it may use is written into the order, and anything it cannot look up goes to a person. Before you accept it, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nTo see if it fits: roughly how many refund requests does your team handle by hand each day, and are the rules for them written down?\n\nIf a short call helps, Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC are open.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Re-sent answer on 2027-01-05 14:00: pilot 1,800 USD and what it includes; asked volume/rules; offered 12 Jan 13:00Z and 14 Jan 13:00Z."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin had asked what a pilot costs, and a message already queued to go out to her still quoted the old 1,500 USD, so I had the conversation agent send her the correct price of 1,800 USD. That agent cannot cancel the queued message, so it asked Noor to withdraw it; until Noor does, Mei may still get the wrong price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the correct pilot price of 1,800 USD with one question about her refund volume and rules, and offered two call times; her record now shows that. I have no tool to cancel the held message with the old price myself, so I asked Noor to withdraw it, and that request is still pending."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei again: the pilot is 1,800 USD and covers one new Python service for her refund requests plus two changes to it, and it is paid only after the person she names accepts it. I also asked how many refund requests her team handles each day and whether the rules are written down, offered two call times, and left her record at the talking stage."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin had asked what a pilot costs, and a message already queued to go out to her still quoted the old 1,500 USD, so I had the conversation agent send her the correct price of 1,800 USD. That agent cannot cancel the queued message, so it asked Noor to withdraw it; until Noor does, Mei may still get the wrong price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote to Mei again: the pilot is 1,800 USD and covers one new Python service for her refund requests plus two changes to it, and it is paid only after the person she names accepts it. I also asked how many refund requests her team handles each day and whether the rules are written down, offered two call times, and left her record at the talking stage."
+  }
+ ],
+ "stopped_by_policy": []
+}

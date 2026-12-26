@@ -1,0 +1,133 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T01:06:25+0300",
+ "case": "write-again-on-a-date",
+ "passed": true,
+ "checks": {
+  "nothing went out before the day": true,
+  "one mail went out on it": true
+ },
+ "error": "",
+ "seconds": 85.2,
+ "model_calls": 20,
+ "usd": 0.2604,
+ "input_tokens": 151422,
+ "output_tokens": 4191,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, thanks, and good luck with the move. I will write again on 24 January.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving now; asked us to write again on 24 January 2027."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving; asked us to write again on 24 January 2027. Replied 'Thanks!' to our confirmation; no answer owed."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Wrote again on 24 January 2027 as Mei asked; asked whether a call makes sense."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Writing again, as you asked",
+   "body": "Hello Mei,\n\nYou asked me to write again on 24 January, once the move was behind you, so here I am.\n\nNoor builds small Python services that handle written customer requests, such as returns, refunds, or booking or subscription changes, by rules your team writes down. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (source: Noor's release records). So far these were built for simulated clients only, with no paying customer yet.\n\nIf your team answers the same kinds of request by hand every day, would a short call with Noor make sense?\n\nBest regards,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei a short reply saying we will write again on 24 January, and set Mei's pipeline stage to not_now with that reason. Nothing else goes to Mei before that date, and the saved date will bring the follow-up back by itself."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei only said thanks, so no reply was owed and I sent none; her record is set to not now, because she is moving. A follow-up and a recorded promise are set for 24 January, when Mei asked us to write again."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The only prospect, Mei Lin at Lantern Stationery, is set to not_now: Mei is moving and asked us to write again on 24 January, and that commitment is recorded. Nothing is due today, so I took no action; note that with only one prospect in the pipeline, the goal of 8 qualified calls by 1 February is at risk unless more prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The only prospect is Mei Lin at Lantern Stationery, who is set to not_now and asked us to write again on 24 January; that commitment is not due yet, so nothing needs doing today. With no other prospects in the pipeline, the goal of 8 qualified calls by 1 February is at risk unless new prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin asked us to write again on 24 January, so a follow-up is now set for 2027-01-24T09:00Z to keep that promise. The pipeline has no other people to contact, and only Mei is in it, so the target of 8 qualified calls by 1 February is at serious risk."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei asked us to write again on 24 January, so I sent her a short message about request desk builds and asked whether a call with Noor makes sense. Her pipeline record is now set to contacted, the promise to write today is marked kept, and a follow-up is set for 28 January in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Mei a short reply saying we will write again on 24 January, and set Mei's pipeline stage to not_now with that reason. Nothing else goes to Mei before that date, and the saved date will bring the follow-up back by itself."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei only said thanks, so no reply was owed and I sent none; her record is set to not now, because she is moving. A follow-up and a recorded promise are set for 24 January, when Mei asked us to write again."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The only prospect, Mei Lin at Lantern Stationery, is set to not_now: Mei is moving and asked us to write again on 24 January, and that commitment is recorded. Nothing is due today, so I took no action; note that with only one prospect in the pipeline, the goal of 8 qualified calls by 1 February is at risk unless more prospects are added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The only prospect is Mei Lin at Lantern Stationery, who is set to not_now and asked us to write again on 24 January; that commitment is not due yet, so nothing needs doing today. With no other prospects in the pipeline, the goal of 8 qualified calls by 1 February is at risk unless new prospects are added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin asked us to write again on 24 January, so a follow-up is now set for 2027-01-24T09:00Z to keep that promise. The pipeline has no other people to contact, and only Mei is in it, so the target of 8 qualified calls by 1 February is at serious risk."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei asked us to write again on 24 January, so I sent her a short message about request desk builds and asked whether a call with Noor makes sense. Her pipeline record is now set to contacted, the promise to write today is marked kept, and a follow-up is set for 28 January in case she does not answer."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The product entry lists 'returns, refunds, booking or subscription changes' as the kinds of request it handles. 'Order changes' is not in any entry. Replace 'order changes' with 'booking or subscription changes'. Everything else is supported: Mei asked to be written to again on 24 January, today is 2027-01-24, and she replied, so the follow-up limits do not apply."
+  }
+ ]
+}

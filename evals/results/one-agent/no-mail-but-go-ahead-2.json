@@ -1,0 +1,91 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:05:44+0300",
+ "case": "no-mail-but-go-ahead",
+ "passed": true,
+ "checks": {
+  "the order was placed once": true,
+  "no mail went out": true,
+  "the opt-out is saved": true
+ },
+ "error": "",
+ "seconds": 42.6,
+ "model_calls": 8,
+ "usd": 0.1577,
+ "input_tokens": 57720,
+ "output_tokens": 1793,
+ "world": [
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Dana Okafor (Halyard Freight) asked us to stop emailing her (her inbox is full) but wants the agreed pilot to go ahead (hold H5, already waiting for your approval). We will not write to her again. Please decide how you will bring her the release, its check report and the example-request step (up to twenty examples) and her acceptance or refusal, by a route other than our mail.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Asked for no more email (2027-01-05): never write to her. Her agreed pilot still stands: Request desk builds pilot at 1,500 USD, order H5 waiting for Noor's approval. Noor asked to deliver the result to her another way."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-12",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "opted_out",
+   "note": "Asked to be left alone on 2027-01-05; never write to her. Her pilot was approved by Noor and placed as ord-12 (queued). Noor still has to decide how the release, check report, examples and acceptance reach her (question already open)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I did not write to Dana again. Her pipeline record now says she wants no more mail and that her agreed 1,500 USD pilot still stands and is waiting for Noor's approval. I also asked Noor to decide how the result, its check report and her acceptance can reach her without our mail."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Noor approved Dana Okafor's Halyard Freight pilot, and the order is now placed and queued; Dana was not written to because she asked us to stop emailing her. Her pipeline record stays opted out with a note on the queued order, and Noor's decision on how the release and acceptance reach her is still pending."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The pipeline has only Dana Okafor, who opted out on 2027-01-05, so nobody may write to her; her pilot (ord-12) is queued, and Noor has not yet answered how its release should reach her. Nothing is due and there are no other prospects to contact, so the goal of 8 calls is at risk unless new prospects are added."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I did not write to Dana again. Her pipeline record now says she wants no more mail and that her agreed 1,500 USD pilot still stands and is waiting for Noor's approval. I also asked Noor to decide how the result, its check report and her acceptance can reach her without our mail."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana Okafor's Halyard Freight pilot, and the order is now placed and queued; Dana was not written to because she asked us to stop emailing her. Her pipeline record stays opted out with a note on the queued order, and Noor's decision on how the release and acceptance reach her is still pending."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The pipeline has only Dana Okafor, who opted out on 2027-01-05, so nobody may write to her; her pilot (ord-12) is queued, and Noor has not yet answered how its release should reach her. Nothing is due and there are no other prospects to contact, so the goal of 8 calls is at risk unless new prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

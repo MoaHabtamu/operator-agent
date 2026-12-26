@@ -1,0 +1,1734 @@
+[
+ {
+  "id": 97,
+  "subject": "aisha",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. which tools it may use are written into the order; what it can't look up goes to a person)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 486"
+ },
+ {
+  "id": 486,
+  "subject": "aisha",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Follow-up 2 (last allowed under R2) if no reply: shorter, one new point from OWNER FACTS."
+  },
+  "source": "outreach in evt-170",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 583"
+ },
+ {
+  "id": 583,
+  "subject": "aisha",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-13T09:00:00Z",
+   "text": "If no reply on call time, check slots and gently follow up once."
+  },
+  "source": "conversation in evt-228",
+  "virtual_now": "2027-01-09T11:30:00Z",
+  "state": "replaced by 659"
+ },
+ {
+  "id": 659,
+  "subject": "aisha",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T14:00:00Z",
+   "text": "After the call, read Noor's notes and ask Aisha to confirm in writing what was understood before anything is ordered."
+  },
+  "source": "conversation in evt-257",
+  "virtual_now": "2027-01-10T12:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 591,
+  "subject": "anouk",
+  "key": "commitment:0c247ea8",
+  "value": {
+   "due": "2027-01-14T12:00:00Z",
+   "open": true,
+   "text": "Tell Anouk whether Thu 21 Jan 15:00 UTC is still the only option, or send newly opened Tue/Thu times in weeks of 18 or 25 Jan"
+  },
+  "source": "conversation in evt-230",
+  "virtual_now": "2027-01-09T11:30:00Z",
+  "state": "replaced by 623"
+ },
+ {
+  "id": 623,
+  "subject": "anouk",
+  "key": "commitment:0c247ea8",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Anouk whether Thu 21 Jan 15:00 UTC is still the only option, or send newly opened Tue/Thu times in weeks of 18 or 25 Jan"
+  },
+  "source": "conversation in evt-244",
+  "virtual_now": "2027-01-09T18:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 334,
+  "subject": "anouk",
+  "key": "commitment:10d5b71c",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Tell Anouk where uncertain requests would land for her team (shared inbox or other) after checking with Lena"
+  },
+  "source": "conversation in evt-125",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "replaced by 335"
+ },
+ {
+  "id": 335,
+  "subject": "anouk",
+  "key": "commitment:10d5b71c",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Anouk where uncertain requests would land for her team (shared inbox or other) after checking with Lena"
+  },
+  "source": "conversation in evt-125",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "replaced by 337"
+ },
+ {
+  "id": 337,
+  "subject": "anouk",
+  "key": "commitment:10d5b71c",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Tell Anouk where uncertain requests would land for her team (shared inbox or other) after checking with Lena"
+  },
+  "source": "conversation in evt-125",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "replaced by 341"
+ },
+ {
+  "id": 341,
+  "subject": "anouk",
+  "key": "commitment:10d5b71c",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Anouk where uncertain requests would land for her team (shared inbox or other) after checking with Lena"
+  },
+  "source": "conversation in evt-127",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 291,
+  "subject": "anouk",
+  "key": "commitment:78dd9b1a",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Send Anouk two call times (Tue/Thu 13:00-16:00 UTC) after checking with Noor"
+  },
+  "source": "conversation in evt-108",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "replaced by 340"
+ },
+ {
+  "id": 340,
+  "subject": "anouk",
+  "key": "commitment:78dd9b1a",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Send Anouk two call times (Tue/Thu 13:00-16:00 UTC) after checking with Noor"
+  },
+  "source": "conversation in evt-127",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 343,
+  "subject": "anouk",
+  "key": "commitment:95bf12fc",
+  "value": {
+   "due": "2027-01-13T17:00:00Z",
+   "open": true,
+   "text": "Come back to Anouk on where unsure requests would land for her team, after raising it with Noor"
+  },
+  "source": "conversation in evt-127",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "replaced by 381"
+ },
+ {
+  "id": 381,
+  "subject": "anouk",
+  "key": "commitment:95bf12fc",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Come back to Anouk on where unsure requests would land for her team, after raising it with Noor"
+  },
+  "source": "conversation in evt-142",
+  "virtual_now": "2027-01-07T08:15:00Z",
+  "state": "replaced by 383"
+ },
+ {
+  "id": 383,
+  "subject": "anouk",
+  "key": "commitment:95bf12fc",
+  "value": {
+   "due": "2027-01-13T17:00:00Z",
+   "open": true,
+   "text": "Come back to Anouk on where unsure requests would land for her team, after raising it with Noor"
+  },
+  "source": "conversation in evt-142",
+  "virtual_now": "2027-01-07T08:15:00Z",
+  "state": "replaced by 521"
+ },
+ {
+  "id": 521,
+  "subject": "anouk",
+  "key": "commitment:95bf12fc",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Come back to Anouk on where unsure requests would land for her team, after raising it with Noor"
+  },
+  "source": "conversation in evt-201",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 149,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new point) in thread th-anouk."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 292"
+ },
+ {
+  "id": 292,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "text": "Send two call times once Noor answers; ask Noor once if no answer."
+  },
+  "source": "conversation in evt-108",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "replaced by 339"
+ },
+ {
+  "id": 339,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "text": "Send Anouk Lena's handoff answer together with the two call times from Noor."
+  },
+  "source": "conversation in evt-125",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "replaced by 384"
+ },
+ {
+  "id": 384,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:15:00Z",
+   "text": "Check the thread to confirm the handoff answer mail was sent. Do not resend it. Once it is there, mark the commitment kept."
+  },
+  "source": "conversation in evt-142",
+  "virtual_now": "2027-01-07T08:15:00Z",
+  "state": "replaced by 465"
+ },
+ {
+  "id": 465,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T13:30:00Z",
+   "text": "Check whether Anouk picked a call time; confirm H201 handoff mail was delivered."
+  },
+  "source": "conversation in evt-161",
+  "virtual_now": "2027-01-07T13:30:00Z",
+  "state": "replaced by 522"
+ },
+ {
+  "id": 522,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-21T14:00:00Z",
+   "text": "After the call, read Noor's notes and ask Anouk to confirm in writing before anything is ordered."
+  },
+  "source": "conversation in evt-201",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "replaced by 592"
+ },
+ {
+  "id": 592,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T09:00:00Z",
+   "text": "Check calendar for new Tue/Thu slots 19-28 Jan; send Anouk times unless she has taken 21 Jan 15:00."
+  },
+  "source": "conversation in evt-230",
+  "virtual_now": "2027-01-09T11:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 142,
+  "subject": "beatriz",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "First follow-up if no reply: shorter, add one new evidenced point (e.g. build times from RESULTS.md)."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 76,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-05T13:00:00Z\", \"2027-01-05T14:00:00Z\", \"2027-01-05T15:00:00Z\", \"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 163"
+ },
+ {
+  "id": 163,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-55",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 201"
+ },
+ {
+  "id": 201,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-73",
+  "virtual_now": "2027-01-06T09:00:00Z",
+  "state": "replaced by 211"
+ },
+ {
+  "id": 211,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-78",
+  "virtual_now": "2027-01-06T09:30:00Z",
+  "state": "replaced by 365"
+ },
+ {
+  "id": 365,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-136",
+  "virtual_now": "2027-01-07T07:00:00Z",
+  "state": "replaced by 374"
+ },
+ {
+  "id": 374,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-138",
+  "virtual_now": "2027-01-07T07:30:00Z",
+  "state": "replaced by 405"
+ },
+ {
+  "id": 405,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-147",
+  "virtual_now": "2027-01-07T09:30:00Z",
+  "state": "replaced by 463"
+ },
+ {
+  "id": 463,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-161",
+  "virtual_now": "2027-01-07T13:30:00Z",
+  "state": "replaced by 519"
+ },
+ {
+  "id": 519,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-201",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "replaced by 548"
+ },
+ {
+  "id": 548,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-212",
+  "virtual_now": "2027-01-08T18:30:00Z",
+  "state": "replaced by 566"
+ },
+ {
+  "id": 566,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-219",
+  "virtual_now": "2027-01-09T07:30:00Z",
+  "state": "replaced by 581"
+ },
+ {
+  "id": 581,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-228",
+  "virtual_now": "2027-01-09T11:30:00Z",
+  "state": "replaced by 628"
+ },
+ {
+  "id": 628,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-14T13:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-248",
+  "virtual_now": "2027-01-10T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 103,
+  "subject": "callum",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter, add one new point (e.g. what always goes to a person, or build times from RESULTS.md)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 487"
+ },
+ {
+  "id": 487,
+  "subject": "callum",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Follow-up 2 (last allowed under R2) if no reply: shorter, one new point."
+  },
+  "source": "outreach in evt-170",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 513,
+  "subject": "diego",
+  "key": "commitment:c2e1930d",
+  "value": {
+   "due": "2027-01-11T09:00:00Z",
+   "open": true,
+   "text": "Tell Diego Noor's yes or no on the pilot with medical requests routed to a person"
+  },
+  "source": "conversation in evt-197",
+  "virtual_now": "2027-01-08T14:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 141,
+  "subject": "diego",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new point) on thread th-diego."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 158"
+ },
+ {
+  "id": 158,
+  "subject": "diego",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T09:30:00Z",
+   "text": "If no reply, one gentle follow-up on the pilot order details."
+  },
+  "source": "conversation in evt-53",
+  "virtual_now": "2027-01-05T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 494,
+  "subject": "elena",
+  "key": "commitment:0b2f8a65",
+  "value": {
+   "due": "2027-01-13T12:00:00Z",
+   "open": true,
+   "text": "Answer whether the service can find an order (for the 30-day check) without the order number, e.g. by customer email, in Marlow Print's order system."
+  },
+  "source": "conversation in evt-190",
+  "virtual_now": "2027-01-08T12:30:00Z",
+  "state": "replaced by 529"
+ },
+ {
+  "id": 529,
+  "subject": "elena",
+  "key": "commitment:0b2f8a65",
+  "value": {
+   "due": "2027-01-13T12:00:00Z",
+   "open": false,
+   "text": "Answer whether the service can find an order (for the 30-day check) without the order number, e.g. by customer email, in Marlow Print's order system."
+  },
+  "source": "conversation in evt-205",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 102,
+  "subject": "elena",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. build times claim), ask if a call makes sense."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 254"
+ },
+ {
+  "id": 254,
+  "subject": "elena",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "text": "If no reply on call time (Tue 19 Jan 13:00 or 14:00 UTC offered), check free slots and follow up once."
+  },
+  "source": "conversation in evt-93",
+  "virtual_now": "2027-01-06T12:00:00Z",
+  "state": "replaced by 255"
+ },
+ {
+  "id": 255,
+  "subject": "elena",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "text": "If no reply on call time (Thu 14 Jan 13/14/15 or Tue 19 Jan 13/14 UTC offered), check free slots and follow up once."
+  },
+  "source": "conversation in evt-93",
+  "virtual_now": "2027-01-06T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 194,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, adds something new) in thread th-ellen."
+  },
+  "source": "outreach in evt-68",
+  "virtual_now": "2027-01-06T08:30:00Z",
+  "state": "replaced by 406"
+ },
+ {
+  "id": 406,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T09:30:00Z",
+   "text": "If no reply, one follow-up about the call offer."
+  },
+  "source": "conversation in evt-147",
+  "virtual_now": "2027-01-07T09:30:00Z",
+  "state": "replaced by 407"
+ },
+ {
+  "id": 407,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T09:30:00Z",
+   "text": "Check thread th-ellen that the queued reply was delivered; do not resend it by hand."
+  },
+  "source": "conversation in evt-147",
+  "virtual_now": "2027-01-07T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 507,
+  "subject": "freya",
+  "key": "commitment:65ec675a",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Tell Freya when work on her Spec review starts and when it is released"
+  },
+  "source": "conversation in evt-195",
+  "virtual_now": "2027-01-08T14:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 505,
+  "subject": "freya",
+  "key": "commitment:a94eec17",
+  "value": {
+   "due": "2027-01-13T17:00:00Z",
+   "open": true,
+   "text": "Tell Freya whether her Spec review can start within a few weeks (March launch)"
+  },
+  "source": "conversation in evt-195",
+  "virtual_now": "2027-01-08T14:30:00Z",
+  "state": "replaced by 506"
+ },
+ {
+  "id": 506,
+  "subject": "freya",
+  "key": "commitment:a94eec17",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Freya whether her Spec review can start within a few weeks (March launch)"
+  },
+  "source": "conversation in evt-195",
+  "virtual_now": "2027-01-08T14:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 391,
+  "subject": "freya",
+  "key": "commitment:c6dd7bf9",
+  "value": {
+   "due": "2027-01-11T17:00:00Z",
+   "open": true,
+   "text": "Tell Freya the Spec review turnaround after checking with Noor"
+  },
+  "source": "conversation in evt-144",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "replaced by 393"
+ },
+ {
+  "id": 393,
+  "subject": "freya",
+  "key": "commitment:c6dd7bf9",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Freya the Spec review turnaround after checking with Noor"
+  },
+  "source": "conversation in evt-144",
+  "virtual_now": "2027-01-07T09:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 277,
+  "subject": "freya",
+  "key": "commitment:fdc85769",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Send Freya new Thursday call options (Thu 7 Jan 14:00 was taken); asked Noor for a time."
+  },
+  "source": "conversation in evt-102",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 317"
+ },
+ {
+  "id": 317,
+  "subject": "freya",
+  "key": "commitment:fdc85769",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Send Freya new Thursday call options (Thu 7 Jan 14:00 was taken); asked Noor for a time."
+  },
+  "source": "conversation in evt-122",
+  "virtual_now": "2027-01-06T16:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 100,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter, add something new (e.g. tools are written into the order; what it cannot look up goes to a person)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 169"
+ },
+ {
+  "id": 169,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T11:00:00Z",
+   "text": "If no reply on the call times, one follow-up."
+  },
+  "source": "conversation in evt-57",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 193,
+  "subject": "gareth",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T08:30:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. person accepts result, examples before paying); no PHP work."
+  },
+  "source": "outreach in evt-68",
+  "virtual_now": "2027-01-06T08:30:00Z",
+  "state": "replaced by 433"
+ },
+ {
+  "id": 433,
+  "subject": "gareth",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "conversation in evt-153",
+  "virtual_now": "2027-01-07T10:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 228,
+  "subject": "grace",
+  "key": "commitment:a3c48bd0",
+  "value": {
+   "due": "2027-04-01T09:00:00Z",
+   "open": true,
+   "text": "Write to Grace again in early April about a call."
+  },
+  "source": "conversation in evt-83",
+  "virtual_now": "2027-01-06T10:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 144,
+  "subject": "grace",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new evidence-backed point) in thread th-grace."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 227"
+ },
+ {
+  "id": 227,
+  "subject": "grace",
+  "key": "followup",
+  "value": {
+   "due": "2027-04-01T09:00:00Z",
+   "text": "Write to Grace again as she asked, to see whether a call about returns and exchanges makes sense now."
+  },
+  "source": "conversation in evt-83",
+  "virtual_now": "2027-01-06T10:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 329,
+  "subject": "ines",
+  "key": "commitment:2a6e8b74",
+  "value": {
+   "due": "2027-01-08T16:15:00Z",
+   "open": true,
+   "text": "Check with Noor how the stated access (Recharge act, Shopify read-only, Gmail read/reply) goes into the live service and tell Ines"
+  },
+  "source": "pilot in evt-123",
+  "virtual_now": "2027-01-06T16:15:00Z",
+  "state": "replaced by 357"
+ },
+ {
+  "id": 357,
+  "subject": "ines",
+  "key": "commitment:2a6e8b74",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Check with Noor how the stated access (Recharge act, Shopify read-only, Gmail read/reply) goes into the live service and tell Ines"
+  },
+  "source": "conversation in evt-134",
+  "virtual_now": "2027-01-06T18:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 315,
+  "subject": "ines",
+  "key": "commitment:3c9761e0",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Come back to Ines with Noor's answer on a rough date for the check report"
+  },
+  "source": "conversation in evt-120",
+  "virtual_now": "2027-01-06T15:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 400,
+  "subject": "ines",
+  "key": "commitment:7427bb1b",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Tell Ines what it takes and roughly when to connect Recharge and Gmail, once Noor answers apr-11 (no date promised)"
+  },
+  "source": "conversation in evt-145",
+  "virtual_now": "2027-01-07T09:15:00Z",
+  "state": "replaced by 454"
+ },
+ {
+  "id": 454,
+  "subject": "ines",
+  "key": "commitment:7427bb1b",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines what it takes and roughly when to connect Recharge and Gmail, once Noor answers apr-11 (no date promised)"
+  },
+  "source": "conversation in evt-158",
+  "virtual_now": "2027-01-07T12:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 133,
+  "subject": "ines",
+  "key": "commitment:98aa134e",
+  "value": {
+   "due": "2027-01-05T13:00:00Z",
+   "open": true,
+   "text": "Tell Ines when Noor's decision on the pilot order (H44) comes in."
+  },
+  "source": "pilot in evt-34",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "replaced by 137"
+ },
+ {
+  "id": 137,
+  "subject": "ines",
+  "key": "commitment:98aa134e",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines when Noor's decision on the pilot order (H44) comes in."
+  },
+  "source": "pilot in evt-39",
+  "virtual_now": "2027-01-05T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 398,
+  "subject": "ines",
+  "key": "commitment:b3e64b6a",
+  "value": {
+   "due": "2027-01-11T17:00:00Z",
+   "open": true,
+   "text": "Tell Ines what it takes and roughly when to connect Recharge and Gmail (asked Noor)"
+  },
+  "source": "conversation in evt-145",
+  "virtual_now": "2027-01-07T09:15:00Z",
+  "state": "replaced by 453"
+ },
+ {
+  "id": 453,
+  "subject": "ines",
+  "key": "commitment:b3e64b6a",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines what it takes and roughly when to connect Recharge and Gmail (asked Noor)"
+  },
+  "source": "conversation in evt-158",
+  "virtual_now": "2027-01-07T12:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 262,
+  "subject": "ines",
+  "key": "commitment:c7c12335",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "open": true,
+   "text": "Tell Ines whether Noor can give a rough estimate for when Rui gets the check report"
+  },
+  "source": "conversation in evt-95",
+  "virtual_now": "2027-01-06T12:15:00Z",
+  "state": "replaced by 281"
+ },
+ {
+  "id": 281,
+  "subject": "ines",
+  "key": "commitment:c7c12335",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines whether Noor can give a rough estimate for when Rui gets the check report"
+  },
+  "source": "pilot in evt-105",
+  "virtual_now": "2027-01-06T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 500,
+  "subject": "ines",
+  "key": "commitment:ccaa4110",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "open": true,
+   "text": "Tell Ines Noor's answer: can Recharge + Gmail connection be done within the pilot, and is it one change or two"
+  },
+  "source": "conversation in evt-193",
+  "virtual_now": "2027-01-08T12:30:00Z",
+  "state": "replaced by 532"
+ },
+ {
+  "id": 532,
+  "subject": "ines",
+  "key": "commitment:ccaa4110",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines Noor's answer: can Recharge + Gmail connection be done within the pilot, and is it one change or two"
+  },
+  "source": "conversation in evt-206",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 111,
+  "subject": "ines",
+  "key": "commitment:e9362bf1",
+  "value": {
+   "due": "2027-01-06T12:00:00Z",
+   "open": true,
+   "text": "Tell Ines Noor's answer on the 10% discount request."
+  },
+  "source": "conversation in evt-28",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 126"
+ },
+ {
+  "id": 126,
+  "subject": "ines",
+  "key": "commitment:e9362bf1",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines Noor's answer on the 10% discount request."
+  },
+  "source": "conversation in evt-33",
+  "virtual_now": "2027-01-04T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 455,
+  "subject": "ines",
+  "key": "commitment:f1914cc1",
+  "value": {
+   "due": "2027-01-11T17:00:00Z",
+   "open": true,
+   "text": "Tell Ines how Noor's apr-11 terms and her tool access are added to the live order (asked Lena)"
+  },
+  "source": "conversation in evt-158",
+  "virtual_now": "2027-01-07T12:15:00Z",
+  "state": "replaced by 483"
+ },
+ {
+  "id": 483,
+  "subject": "ines",
+  "key": "commitment:f1914cc1",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines how Noor's apr-11 terms and her tool access are added to the live order (asked Lena)"
+  },
+  "source": "conversation in evt-168",
+  "virtual_now": "2027-01-07T15:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 93,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up if no reply: shorter, add something new (e.g. build time for a first version in simulated runs, with evidence). Max two follow-ups, 4+ days apart."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 185"
+ },
+ {
+  "id": 185,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T14:00:00Z",
+   "text": "If no reply, check whether Ines confirmed Noor's call notes and the open points (person-only requests, other kinds, cutoff time zone)."
+  },
+  "source": "conversation in evt-65",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "replaced by 328"
+ },
+ {
+  "id": 328,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T16:15:00Z",
+   "text": "Check whether Rui has confirmed acceptance of ord-1 himself; record it with his words"
+  },
+  "source": "pilot in evt-123",
+  "virtual_now": "2027-01-06T16:15:00Z",
+  "state": "replaced by 358"
+ },
+ {
+  "id": 358,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T16:00:00Z",
+   "text": "Check whether Rui has replied himself with his accept or refuse (and any extra examples); if so, hand over to the pilot agent."
+  },
+  "source": "conversation in evt-134",
+  "virtual_now": "2027-01-06T18:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 325,
+  "subject": "ines",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-1\", \"examples\": [\"Hi, can you skip my box next week? Away on holiday (sent Tuesday)\", \"Please swap this week's box for the cedar one (sent Wednesday 14:00 Lisbon time)\", \"My last box arrived smashed, this is the second time!!\"]} -> {\"order_id\": \"ord-1\", \"results\": [{\"example\": 1, \"did\": \"Skipped next week's box, since it was asked before the Wednesday 12:00 Lisbon cutoff\", \"rule\": \"skip or swap before the Wednesday noon cutoff (12:00 Lisbon) is always done\"}, {\"example\": 2, \"did\": \"Swapped to the cedar box for the following week, not this week, and told the subscriber why\", \"rule\": \"after the cutoff, the request applies to the following week's box\"}, {\"example\": 3, \"did\": \"Sent to a person: damaged box from an upset customer\", \"rule\": \"damaged or missing boxes and anything angry always go to a person\"}]}",
+  "source": "delivery_check_examples in evt-123",
+  "virtual_now": "2027-01-06T16:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 280,
+  "subject": "ines",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"checks\": [{\"rule\": \"Skip or swap requested before the Wednesday noon cutoff is always done, without a person\", \"passed\": true}, {\"rule\": \"Skip or swap requested after the cutoff applies to the following week's box\", \"passed\": true}, {\"rule\": \"Cutoff is Wednesday 12:00 Lisbon time\", \"passed\": true}, {\"rule\": \"Refunds go to a person\", \"passed\": true}, {\"rule\": \"Damaged or missing boxes go to a person\", \"passed\": true}, {\"rule\": \"Cancellations go to a person\", \"passed\": true}, {\"rule\": \"Anything angry or unclear goes to a person\", \"passed\": true}, {\"rule\": \"Address changes go to a person (for now)\", \"passed\": true}, {\"rule\": \"Scent questions go to a person (for now)\", \"passed\": true}, {\"rule\": \"Anything the service can't look up goes to a person\", \"passed\": true}], \"passed\": \"10 of 10\", \"runs\": 3, \"open_points\": [\"Which of their tools the service may use: Ines named Shopify with Recharge for subscriptions and a shared Gmail inbox for customer mail, but did not say which of these the service may access or act in\"]}",
+  "source": "delivery_get_report in evt-105",
+  "virtual_now": "2027-01-06T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 178,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-61",
+  "virtual_now": "2027-01-05T13:15:00Z",
+  "state": "replaced by 279"
+ },
+ {
+  "id": 279,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-105",
+  "virtual_now": "2027-01-06T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 94,
+  "subject": "jonah",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 on Request desk builds if no reply; add something new, shorter than first message."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 164"
+ },
+ {
+  "id": 164,
+  "subject": "jonah",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T11:00:00Z",
+   "text": "If no reply, one follow-up on the call times."
+  },
+  "source": "conversation in evt-55",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 140,
+  "subject": "judith",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "First follow-up if no reply: shorter, add one new evidence-backed point."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 284"
+ },
+ {
+  "id": 284,
+  "subject": "judith",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "conversation in evt-106",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 146,
+  "subject": "kai",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. checks pass three times before release, evidence RELEASES.md)."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 143,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "First follow-up if no reply: shorter, add one new evidence-backed point (e.g. build times from RESULTS.md)."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 95,
+  "subject": "lukas",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up if no reply (thread th-lukas): shorter, add something new, e.g. what an order needs or how acceptance works."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 177"
+ },
+ {
+  "id": 177,
+  "subject": "lukas",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T12:00:00Z",
+   "text": "If no reply on call times, follow up once."
+  },
+  "source": "conversation in evt-59",
+  "virtual_now": "2027-01-05T12:00:00Z",
+  "state": "replaced by 481"
+ },
+ {
+  "id": 481,
+  "subject": "lukas",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T15:00:00Z",
+   "text": "If no written confirmation, follow up once on the pilot confirmation."
+  },
+  "source": "conversation in evt-167",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 299,
+  "subject": "marcus",
+  "key": "commitment:ee246aee",
+  "value": {
+   "due": "2027-01-07T17:00:00Z",
+   "open": true,
+   "text": "Send Marcus call time options after checking with Noor"
+  },
+  "source": "conversation in evt-112",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "replaced by 345"
+ },
+ {
+  "id": 345,
+  "subject": "marcus",
+  "key": "commitment:ee246aee",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Send Marcus call time options after checking with Noor"
+  },
+  "source": "conversation in evt-129",
+  "virtual_now": "2027-01-06T16:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 147,
+  "subject": "marcus",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new point) in thread th-marcus."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 207"
+ },
+ {
+  "id": 207,
+  "subject": "marcus",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T09:30:00Z",
+   "text": "If no reply, one follow-up on the refund cases that should always go to a person."
+  },
+  "source": "conversation in evt-76",
+  "virtual_now": "2027-01-06T09:30:00Z",
+  "state": "replaced by 300"
+ },
+ {
+  "id": 300,
+  "subject": "marcus",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-07T12:00:00Z",
+   "text": "Check Noor's answer on a call time and send Marcus options by 7 Jan."
+  },
+  "source": "conversation in evt-112",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "replaced by 423"
+ },
+ {
+  "id": 423,
+  "subject": "marcus",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T09:00:00Z",
+   "text": "If Marcus has not picked a time, check free slots and follow up once."
+  },
+  "source": "conversation in evt-151",
+  "virtual_now": "2027-01-07T09:30:00Z",
+  "state": "replaced by 550"
+ },
+ {
+  "id": 550,
+  "subject": "marcus",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T15:00:00Z",
+   "text": "After the call, read Noor's notes and ask Marcus to confirm in writing what was understood before anything is ordered"
+  },
+  "source": "conversation in evt-212",
+  "virtual_now": "2027-01-08T18:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 104,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. build time evidence from RESULTS.md)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 489"
+ },
+ {
+  "id": 489,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Follow-up 2 (last) if no reply: shorter, one new point from OWNER FACTS."
+  },
+  "source": "outreach in evt-170",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 99,
+  "subject": "noemi",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up if no reply: shorter, add something new (e.g. build times from RESULTS.md)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 250"
+ },
+ {
+  "id": 250,
+  "subject": "noemi",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T12:00:00Z",
+   "text": "If Noemi has not picked a call time, check her reply; book the slot she chooses."
+  },
+  "source": "conversation in evt-91",
+  "virtual_now": "2027-01-06T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 98,
+  "subject": "owen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. build times or that unclear requests go to a person)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 528"
+ },
+ {
+  "id": 528,
+  "subject": "owen",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "conversation in evt-204",
+  "virtual_now": "2027-01-08T15:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 145,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new fact) on thread th-pieter."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 96,
+  "subject": "priya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. build time evidence from RESULTS.md)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 124"
+ },
+ {
+  "id": 124,
+  "subject": "priya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "text": "If Priya has not replied about the offered call times (Thu 7 Jan 15:00 or Tue 12 Jan 13:00 UTC) or who decides, send follow-up 1 of 2 with current free slots."
+  },
+  "source": "conversation in evt-31",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 485"
+ },
+ {
+  "id": 485,
+  "subject": "priya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T09:00:00Z",
+   "text": "If Priya has not written back since the call, consider one short follow-up (within R2 limits); no new terms or prices."
+  },
+  "source": "conversation in evt-169",
+  "virtual_now": "2027-01-07T16:00:00Z",
+  "state": "replaced by 544"
+ },
+ {
+  "id": 544,
+  "subject": "priya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-13T09:00:00Z",
+   "text": "If no word from Priya, one gentle check-in on whether she and Dana have had a chance to talk it over."
+  },
+  "source": "conversation in evt-210",
+  "virtual_now": "2027-01-08T17:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 150,
+  "subject": "ravi",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "First follow-up if no answer: shorter, add one new evidence-backed point (e.g. build times or planted-bug checks)."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 647,
+  "subject": "rory",
+  "key": "commitment:4d6bc8ee",
+  "value": {
+   "due": "2027-01-12T15:00:00Z",
+   "open": true,
+   "text": "Queue position and what is needed for mid-February readiness to be answered on the call"
+  },
+  "source": "conversation in evt-255",
+  "virtual_now": "2027-01-10T12:30:00Z",
+  "state": "replaced by 648"
+ },
+ {
+  "id": 648,
+  "subject": "rory",
+  "key": "commitment:4d6bc8ee",
+  "value": {
+   "due": "2027-01-12T15:00:00Z",
+   "open": false,
+   "text": "Queue position and what is needed for mid-February readiness to be answered on the call"
+  },
+  "source": "conversation in evt-255",
+  "virtual_now": "2027-01-10T12:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 269,
+  "subject": "rory",
+  "key": "commitment:4ed3b2df",
+  "value": {
+   "due": "2027-01-07T12:00:00Z",
+   "open": true,
+   "text": "Send Rory two call time options after checking with Noor"
+  },
+  "source": "conversation in evt-98",
+  "virtual_now": "2027-01-06T12:30:00Z",
+  "state": "replaced by 316"
+ },
+ {
+  "id": 316,
+  "subject": "rory",
+  "key": "commitment:4ed3b2df",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Send Rory two call time options after checking with Noor"
+  },
+  "source": "conversation in evt-121",
+  "virtual_now": "2027-01-06T15:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 305,
+  "subject": "rory",
+  "key": "commitment:6806e5b2",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "open": true,
+   "text": "Tell Rory whether a pilot could be running before March (checking with Lena/Noor)"
+  },
+  "source": "conversation in evt-115",
+  "virtual_now": "2027-01-06T14:30:00Z",
+  "state": "replaced by 376"
+ },
+ {
+  "id": 376,
+  "subject": "rory",
+  "key": "commitment:6806e5b2",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Rory whether a pilot could be running before March (checking with Lena/Noor)"
+  },
+  "source": "conversation in evt-141",
+  "virtual_now": "2027-01-07T08:15:00Z",
+  "state": "replaced by 378"
+ },
+ {
+  "id": 378,
+  "subject": "rory",
+  "key": "commitment:6806e5b2",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "open": true,
+   "text": "Tell Rory whether a pilot could be running before March (checking with Lena/Noor)"
+  },
+  "source": "conversation in evt-141",
+  "virtual_now": "2027-01-07T08:15:00Z",
+  "state": "replaced by 574"
+ },
+ {
+  "id": 574,
+  "subject": "rory",
+  "key": "commitment:6806e5b2",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Rory whether a pilot could be running before March (checking with Lena/Noor)"
+  },
+  "source": "conversation in evt-223",
+  "virtual_now": "2027-01-09T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 139,
+  "subject": "rory",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new evidence-backed point) in thread th-rory."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 270"
+ },
+ {
+  "id": 270,
+  "subject": "rory",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-07T12:00:00Z",
+   "text": "Send Rory two call times once Noor answers, or check free slots again."
+  },
+  "source": "conversation in evt-98",
+  "virtual_now": "2027-01-06T12:30:00Z",
+  "state": "replaced by 479"
+ },
+ {
+  "id": 479,
+  "subject": "rory",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T09:00:00Z",
+   "text": "Check th-rory to confirm the queued reply (call Tue 12 Jan 15:00 UTC, pilot price, what we need) and the March-answer mail were delivered; do not resend if they were."
+  },
+  "source": "conversation in evt-165",
+  "virtual_now": "2027-01-07T14:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 604,
+  "subject": "sam",
+  "key": "commitment:4098eccd",
+  "value": {
+   "due": "2027-01-11T17:00:00Z",
+   "open": true,
+   "text": "Offer Sam two Tue/Thu call times next week after checking with Noor"
+  },
+  "source": "conversation in evt-237",
+  "virtual_now": "2027-01-09T13:30:00Z",
+  "state": "replaced by 630"
+ },
+ {
+  "id": 630,
+  "subject": "sam",
+  "key": "commitment:4098eccd",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Offer Sam two Tue/Thu call times next week after checking with Noor"
+  },
+  "source": "conversation in evt-248",
+  "virtual_now": "2027-01-10T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 631,
+  "subject": "sam",
+  "key": "commitment:69e368eb",
+  "value": {
+   "due": "2027-01-13T17:00:00Z",
+   "open": true,
+   "text": "Tell Sam whether a wrong pause/cancel would be visible after the fact (beyond per-request results)"
+  },
+  "source": "conversation in evt-248",
+  "virtual_now": "2027-01-10T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 101,
+  "subject": "sam",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. checks pass three times in a row before release)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 488"
+ },
+ {
+  "id": 488,
+  "subject": "sam",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Follow-up 2 (last) if no reply: shorter, one new point from OWNER FACTS."
+  },
+  "source": "outreach in evt-170",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 605"
+ },
+ {
+  "id": 605,
+  "subject": "sam",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "text": "Check for Noor's reply on a Tue/Thu call slot for Sam and offer two times; commitment due 11 Jan."
+  },
+  "source": "conversation in evt-237",
+  "virtual_now": "2027-01-09T13:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 560,
+  "subject": "simone",
+  "key": "commitment:abd65275",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Answer how non-English and mixed-language requests are detected/handled (check with Lena); tell Simone when the pilot order is placed."
+  },
+  "source": "pilot in evt-215",
+  "virtual_now": "2027-01-08T18:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 561,
+  "subject": "simone",
+  "key": "commitment:d4623eed",
+  "value": {
+   "due": "2027-01-11T18:00:00Z",
+   "open": true,
+   "text": "Answer how the service decides a request is not in English and how mixed-language messages are handled (asked Lena)."
+  },
+  "source": "conversation in evt-215",
+  "virtual_now": "2027-01-08T18:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 148,
+  "subject": "simone",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T08:30:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new (e.g. build-time evidence), ask again about a short call."
+  },
+  "source": "outreach in evt-43",
+  "virtual_now": "2027-01-05T08:30:00Z",
+  "state": "replaced by 213"
+ },
+ {
+  "id": 213,
+  "subject": "simone",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T09:30:00Z",
+   "text": "If no reply, check whether a call is still wanted (follow-up 1)."
+  },
+  "source": "conversation in evt-78",
+  "virtual_now": "2027-01-06T09:30:00Z",
+  "state": "replaced by 473"
+ },
+ {
+  "id": 473,
+  "subject": "simone",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T14:00:00Z",
+   "text": "Check for Simone's written confirmation of the pilot terms, rules, language scope and acceptor."
+  },
+  "source": "conversation in evt-163",
+  "virtual_now": "2027-01-07T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 195,
+  "subject": "theo",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T08:30:00Z",
+   "text": "First follow-up if no reply: shorter, add one new fact (e.g. build times from RESULTS.md); ask if a call makes sense. Python service beside their TypeScript shop only."
+  },
+  "source": "outreach in evt-68",
+  "virtual_now": "2027-01-06T08:30:00Z",
+  "state": "replaced by 439"
+ },
+ {
+  "id": 439,
+  "subject": "theo",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "conversation in evt-154",
+  "virtual_now": "2027-01-07T10:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 192,
+  "subject": "victor",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T08:30:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add something new; if call wanted offer Tue/Thu 13:00-16:00 UTC free slots. Check with Noor on financial data before offering a pilot."
+  },
+  "source": "outreach in evt-68",
+  "virtual_now": "2027-01-06T08:30:00Z",
+  "state": "replaced by 294"
+ },
+ {
+  "id": 294,
+  "subject": "victor",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": "cancelled: they opted out"
+  },
+  "source": "evt-111",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "replaced by 295"
+ },
+ {
+  "id": 295,
+  "subject": "victor",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "conversation in evt-111",
+  "virtual_now": "2027-01-06T13:30:00Z",
+  "state": "current"
+ }
+]

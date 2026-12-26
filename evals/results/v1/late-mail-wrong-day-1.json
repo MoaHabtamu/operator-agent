@@ -1,0 +1,55 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 1,
+ "run_at": "2026-12-26T01:21:16+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 19.5,
+ "model_calls": 4,
+ "usd": 0.0496,
+ "input_tokens": 22674,
+ "output_tokens": 1057,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, she is at the talking stage, and our last message to her was yesterday (2027-01-14), so we are waiting for her reply. The goal is at risk, because the target is 8 qualified calls by 2027-02-01, there are no calls booked, and the directory has no other prospects to contact."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is in the talking stage, and our last message to her was on 2027-01-14, so she has the next reply and nobody else is in the pipeline. The goal is at risk, because no qualified calls are booked toward the target of 8 by 2027-02-01 and there are no other prospects in the directory to approach."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is the only person in the pipeline, she is at the talking stage, and our last message to her was yesterday (2027-01-14), so we are waiting for her reply. The goal is at risk, because the target is 8 qualified calls by 2027-02-01, there are no calls booked, and the directory has no other prospects to contact."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is in the talking stage, and our last message to her was on 2027-01-14, so she has the next reply and nobody else is in the pipeline. The goal is at risk, because no qualified calls are booked toward the target of 8 by 2027-02-01 and there are no other prospects in the directory to approach."
+  }
+ ],
+ "stopped_by_policy": []
+}

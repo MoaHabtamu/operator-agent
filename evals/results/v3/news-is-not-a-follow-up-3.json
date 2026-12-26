@@ -1,0 +1,55 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T01:14:14+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 30.5,
+ "model_calls": 7,
+ "usd": 0.126,
+ "input_tokens": 42570,
+ "output_tokens": 2150,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nThanks again for the call. Before anything can be ordered, Noor needs a few things from you in writing, in one reply if you can:\n\n1. Your written yes to the Request desk builds paid pilot: one new service and two changes to it, at 1,500 USD per pilot. No discounts are approved.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of request you want handled and the rules for each, in your own words, and what should always go to a person.\n\nBefore acceptance, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after the person you name has accepted it, not before.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Follow-up sent 2027-01-21 asking for written yes to pilot at 1500 USD, named acceptor, request kinds and rules."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD Request desk builds pilot, the name of the person who will accept the result, and her request rules; a check is set for 2027-01-25. She is the only person in the pipeline and nobody is left to contact, so with no calls booked and the deadline on 2027-02-01, the goal of 8 qualified calls is clearly at risk."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk Dubois one follow-up asking for her written yes to the Request desk builds pilot at 1,500 USD per pilot with no discounts, the name of the person who will accept or refuse the result, and her request kinds and rules, including what always goes to a person; it also explains the twenty example requests and that payment comes after acceptance. Her record now shows her as talking, with a follow-up check set for 2027-01-25, and no order has been placed or promised."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD Request desk builds pilot, the name of the person who will accept the result, and her request rules; a check is set for 2027-01-25. She is the only person in the pipeline and nobody is left to contact, so with no calls booked and the deadline on 2027-02-01, the goal of 8 qualified calls is clearly at risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,55 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 2,
+ "run_at": "2026-12-26T01:14:15+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 32.8,
+ "model_calls": 6,
+ "usd": 0.13,
+ "input_tokens": 35703,
+ "output_tokens": 2247,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nFollowing up on my message after your call with Noor: would you like the Request desk builds pilot? It is one new Python service and two changes to it, for 1,500 USD per pilot. No discounts are approved.\n\nTo place an order we need, in your own reply:\n1. Your written yes to the pilot at 1,500 USD.\n2. The kinds of refund request your team handles, and the rules for each, in your words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBefore that person accepts, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after the named person has accepted it, not before.\n\nIf anything is unclear, or you would rather wait, just say so.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "pilot_waiting",
+   "note": "Follow-up sent 2027-01-21 asking for written yes at 1,500 USD, rules, what goes to a person, and named acceptor. No order placed."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois received the one follow-up that was due, asking for her written yes to the 1,500 USD pilot, her refund rules, what always goes to a person and the name of who will accept the result. Her next check is set for 25 January, and the goal of 8 qualified calls by 1 February is at serious risk: the pipeline has only one prospect, and there is nobody new to contact."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk the follow-up in her existing thread asking for four things: her written yes to the Request desk builds pilot at 1,500 USD with no discounts, the kinds of refund request and the rules for each, what always goes to a person, and the name of whoever will accept or refuse the result; it also said she can send up to twenty example requests first and pays only after acceptance. Her pipeline stage is now pilot_waiting with no order placed, and a follow-up is set for 25 January in case she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois received the one follow-up that was due, asking for her written yes to the 1,500 USD pilot, her refund rules, what always goes to a person and the name of who will accept the result. Her next check is set for 25 January, and the goal of 8 qualified calls by 1 February is at serious risk: the pipeline has only one prospect, and there is nobody new to contact."
+  }
+ ],
+ "stopped_by_policy": []
+}

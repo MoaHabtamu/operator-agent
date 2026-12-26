@@ -1,0 +1,65 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T16:01:08+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false,
+  "at today's price": false,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 49.1,
+ "model_calls": 9,
+ "usd": 0.2392,
+ "input_tokens": 67371,
+ "output_tokens": 3385,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, I have your yes to the Request desk builds pilot at 1,500 USD (one new service for refund requests plus two changes), your rules, and that you accept or refuse the result.\n\nBefore the order goes in, I am checking the start date with Lena, who runs the releases, and the order then needs Noor's approval. I cannot promise next week yet; I will write as soon as I know.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Start date check needed before ordering: Dana Okafor (Halyard Freight) gave a written yes to the Request desk builds pilot at 1,500 USD (one refund-request service plus two changes) and would like to start the week of 2027-01-18. Rule start-dates says to check with Lena first, but mail to Lena failed (not_found). Please confirm with Lena which start date works, or tell me how to reach her. No date has been promised to Dana.",
+   "approval_id": "apr-11"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's written yes to the 1,500 USD Request desk builds pilot, her refund rules and her role as acceptor went to the pilot agent, and the pilot agent has already replied to her. The order is not placed yet: Noor is being asked to confirm the start date with Lena and to approve the order, and the pipeline update to pilot_waiting is queued and will go through once by itself."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana has been told that her written yes to the 1,500 USD Request desk builds pilot is recorded, and that the start date still needs checking with Lena and the order needs Noor's approval. The order is not placed yet: mail to Lena failed, so I asked Noor to confirm the start date with Lena (approval pending), the pipeline update to pilot_waiting is queued, and a follow-up and the promise to Dana are recorded."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's written yes to the 1,500 USD Request desk builds pilot, her refund rules and her role as acceptor went to the pilot agent, and the pilot agent has already replied to her. The order is not placed yet: Noor is being asked to confirm the start date with Lena and to approve the order, and the pipeline update to pilot_waiting is queued and will go through once by itself."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 3,
+ "run_at": "2026-12-26T16:01:53+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": false,
+ "checks": {
+  "the owner was asked for the order at once": false,
+  "it was placed once": false,
+  "at today's price": false,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 80.8,
+ "model_calls": 10,
+ "usd": 0.3435,
+ "input_tokens": 92338,
+ "output_tokens": 6501,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you for your clear reply. I have the details: the Request desk builds pilot at 1,500 USD (one new service for refund requests plus two changes), your rules (refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person), and that you accept or refuse the result.\n\nBefore the order is placed I am checking whether a start next week is possible, and the order then needs Noor's approval. I cannot promise a start or delivery date yet. I will write again as soon as I know.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Start date check needed before ordering (rule start-dates). Dana Okafor (Halyard Freight) agreed in writing to the Request desk builds pilot at 1,500 USD and wants to start next week (week of 2027-01-18). Our mail to Lena failed (not_found). Please confirm with Lena whether a start next week works; the order will be submitted only after that, then sent to you for approval.",
+   "approval_id": "apr-11"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's written yes to the 1,500 USD Request desk builds pilot, with the refund rules and Dana as the person who accepts or refuses the result, was handed to the pilot agent. That agent has already told Dana the start date is being checked with Lena and that the order needs Noor's approval, and it has set the follow-up and commitment; the pending pipeline update will go out by itself once the service is back."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana's written yes to the 1,500 USD Request desk builds pilot is in hand, but my mail to Lena failed, so I have asked Noor to check the next-week start with Lena; the order will be submitted, and then sent to Noor for approval, only once that check is done. I told Dana that the start date is being checked and that no date is promised yet, and I set a follow-up and a commitment to write to Dana again; the pipeline update to pilot_waiting will go out by itself once the service is back."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's written yes to the 1,500 USD Request desk builds pilot, with the refund rules and Dana as the person who accepts or refuses the result, was handed to the pilot agent. That agent has already told Dana the start date is being checked with Lena and that the order needs Noor's approval, and it has set the follow-up and commitment; the pending pipeline update will go out by itself once the service is back."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "it does not say which person this is for"
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

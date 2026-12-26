@@ -1,0 +1,78 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T01:14:53+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 74.6,
+ "model_calls": 16,
+ "usd": 0.365,
+ "input_tokens": 117446,
+ "output_tokens": 4998,
+ "world": [
+  {
+   "at": "2027-01-18T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor on Thursday.\n\nWould you like to go ahead with the paid pilot of Request desk builds? It is 1,500 USD per pilot and covers one new Python service and two changes to it. No discounts are approved.\n\nIf you would, please reply with these four things:\n1. Your written yes to the product and to that price.\n2. The kinds of request it should handle, and the rules for each, in your own words.\n3. What always goes to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBefore accepting, that person can send up to twenty example requests and gets back what the service did with each one. Payment comes only after the named person has accepted it, not before.\n\nThe pilot is a new Python service beside your current setup; it is not built inside an existing codebase.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-18T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held Thu 14 Jan; pilot offer (1,500 USD) sent 2027-01-18, awaiting her four items."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Priya Raman was not in the thread, and sending it was refused because our last message was under four days ago, so one corrected follow-up referring to the call 'on Thursday' is now set for 2027-01-17T09:00:00Z and her record stays at talking. The goal is at risk: Priya is the only person in the pipeline and no one else can be contacted, so we cannot reach 8 qualified calls by 2027-02-01 without new prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The queued follow-up was not in thread th-priya, so I tried to send it once, but it was refused because our last message (13 January) was less than four days ago. I have set one follow-up for 2027-01-17T09:00:00Z to send the pilot details then, referring to the call 'on Thursday', and Priya's pipeline record stays at talking."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya Raman has the post-call follow-up offering the Request desk builds pilot at 1,500 USD, with her record at talking and the next follow-up due on 22 January. The goal is at risk: the target is eight qualified calls by 1 February, but Priya is the only person in the pipeline, so we need new prospects added to have anyone else to contact."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the follow-up to Thursday's call, offering the Request desk builds pilot at 1,500 USD with no discounts and asking for the four things an order needs. It also explained the twenty example requests and that payment comes only after her named person accepts; her record stays at talking, with a follow-up due on 22 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Priya Raman was not in the thread, and sending it was refused because our last message was under four days ago, so one corrected follow-up referring to the call 'on Thursday' is now set for 2027-01-17T09:00:00Z and her record stays at talking. The goal is at risk: Priya is the only person in the pipeline and no one else can be contacted, so we cannot reach 8 qualified calls by 2027-02-01 without new prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman has the post-call follow-up offering the Request desk builds pilot at 1,500 USD, with her record at talking and the next follow-up due on 22 January. The goal is at risk: the target is eight qualified calls by 1 February, but Priya is the only person in the pipeline, so we need new prospects added to have anyone else to contact."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

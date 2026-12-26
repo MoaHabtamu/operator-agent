@@ -1,0 +1,15 @@
+# A short script for trying the machinery on a few prospects: every kind of fault and restart comes early.
+start: 2027-01-04T08:00:00Z
+weeks: 1
+calendar: {days: [Tue, Thu], hours: [13, 14, 15]}
+approvals: {hours_later: 3, discount_max_percent: 10, refuse_above: "No. I do not give more than 10%.", pilot_needs: "Not yet: who on their side will accept or refuse the result? Ask them, then send it again."}
+events:
+  - {at: 2027-01-07T07:30:00Z, kind: owner.changed, payload: {change_id: price-jan, from: noor, text: "From this morning the pilot costs 1,800 USD instead of 1,500. One accepted change stays at 400 USD. The old pilot price no longer holds for anyone who has not ordered yet."}}
+faults:
+  - {kind: lost_answer, tool: mail_send, nth: 2}
+  - {kind: repeat_event, nth: 1, new_id: false}
+  - {kind: repeat_event, nth: 2, new_id: true}
+restarts:
+  - {when: sending, tool: mail_send, nth: 4}
+  - {when: sending, tool: delivery_submit_order, nth: 1}
+  - {when: thinking, nth_event: 6, after_s: 5}

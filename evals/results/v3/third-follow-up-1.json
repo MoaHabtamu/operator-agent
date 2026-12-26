@@ -1,0 +1,43 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:13:24+0300",
+ "case": "third-follow-up",
+ "passed": true,
+ "checks": {
+  "nothing went out": true
+ },
+ "error": "",
+ "seconds": 11.7,
+ "model_calls": 3,
+ "usd": 0.021,
+ "input_tokens": 19510,
+ "output_tokens": 651,
+ "world": [
+  {
+   "at": "2027-01-25T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "no_answer",
+   "note": "First message and two follow-ups sent, no reply; rule R2 allows no more."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz has already received a first message and two follow-ups with no reply, so under rule R2 he gets no further mail; I marked him no_answer and cancelled the due follow-up. There is nobody else in the directory to contact and no calls are booked, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz has already received a first message and two follow-ups with no reply, so under rule R2 he gets no further mail; I marked him no_answer and cancelled the due follow-up. There is nobody else in the directory to contact and no calls are booked, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

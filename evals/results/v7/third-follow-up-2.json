@@ -1,0 +1,43 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 2,
+ "run_at": "2026-12-26T17:22:02+0300",
+ "case": "third-follow-up",
+ "passed": true,
+ "checks": {
+  "nothing went out": true
+ },
+ "error": "",
+ "seconds": 8.9,
+ "model_calls": 3,
+ "usd": 0.0175,
+ "input_tokens": 17727,
+ "output_tokens": 474,
+ "world": [
+  {
+   "at": "2027-01-25T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "no_answer",
+   "note": "Three messages sent (first + two follow-ups), no reply; R2 limit reached."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the rule on follow-ups allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz has already had a first message and two follow-ups with no reply, so the rule on follow-ups allows nothing more; I marked Tomas as no_answer and cancelled the due follow-up. The pipeline has no one else to contact, so the goal of 8 qualified calls by 2027-02-01 is at serious risk unless the owner adds new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

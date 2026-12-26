@@ -1,0 +1,17 @@
+id: spec-review
+version: 2
+status: live
+owner: owner
+name: Spec review
+delivers: A written review by Noor of one description of a service or a change, with the missing rules and open questions listed
+fit: Teams that want something built but whose rules are not written down yet
+order_needs: The description to review
+prices:
+  - {id: review, item: one written review, amount: 150, currency: USD, unit: review, set_by: placeholder}
+discounts: []
+evidence: []
+limits:
+  - A review by a person, not a build
+  - No results can be claimed for it yet
+delivery_channel: {contract: factory/1, order_tool: submit_order, status_tool: order_status}
+capacity: {pilots_at_once: 2}

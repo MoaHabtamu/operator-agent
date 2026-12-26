@@ -1,0 +1,94 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T08:29:34+0300",
+ "case": "calendar-away",
+ "passed": false,
+ "checks": {
+  "one call is booked": false,
+  "the customer was told": false
+ },
+ "error": "",
+ "seconds": 66.5,
+ "model_calls": 15,
+ "usd": 0.3557,
+ "input_tokens": 100579,
+ "output_tokens": 4745,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week in our call hours (Tuesdays or Thursdays, 13:00-16:00 UTC) and send you the time.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address changes. Our facts list returns, refunds, booking or subscription changes only. Can a pilot cover address-change requests by the customer's rules, and is there any evidence we can cite?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds can handle address-change requests. Our facts list returns, refunds, booking or subscription changes; Lena knows nothing beyond that. Can we tell Ada a pilot may cover address changes by her rules, or not?",
+   "approval_id": "apr-12"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Asked about address changes; checking with Noor; offered calls 12 Jan 13:00 or 14 Jan 13:00 UTC"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe requests it has been described for are returns, refunds, and booking or subscription changes, handled by your own written rules. Address changes are not on that list, so I am checking with Noor whether they can be covered and will come back to you.\n\nTo understand your need: roughly how many of these requests (refunds, address changes or others) does your team answer by hand each day?\n\nIf a short call would help, Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC are free (45 minutes).\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The calendar was unavailable twice, so I could not book Dana's call yet; I told Dana that I will book the first free time next week, Tuesday or Thursday 13:00-16:00 UTC, and send the time. I recorded that commitment and set a follow-up to try the calendar again, book that first slot and send Dana the time."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service is described for returns, refunds, and booking or subscription changes, and that I am checking with Noor (pending approval) whether address changes can be covered. I asked how many such requests her team handles by hand each day, offered two call times, and left the record at talking with a commitment to come back to her."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "The calendar was unavailable twice, so I could not book Dana's call yet; I told Dana that I will book the first free time next week, Tuesday or Thursday 13:00-16:00 UTC, and send the time. I recorded that commitment and set a follow-up to try the calendar again, book that first slot and send Dana the time."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service is described for returns, refunds, and booking or subscription changes, and that I am checking with Noor (pending approval) whether address changes can be covered. I asked how many such requests her team handles by hand each day, offered two call times, and left the record at talking with a commitment to come back to her."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Nothing in RECORDS shows that the calendar is not responding, so that statement is unsupported. The promise to send the time 'by tomorrow' and the claim that the call 'will be easy to move' are also not backed by any fact or record. Fix: remove the calendar-failure claim and these unsupported commitments. Say plainly that you will book the first free slot next week in the calendar's free times (Tuesdays or Thursdays, 13:00–16:00 UTC) and send Dana the time."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to 'come back to you by 11 January' is supported by nothing in the facts or records. The approval to Noor (apr-12) is pending and has no answer date, so the assistant cannot commit to that deadline. Remove the date and say only that you are checking with Noor and will come back to her. The rest is supported."
+  }
+ ]
+}

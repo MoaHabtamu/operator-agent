@@ -1,0 +1,74 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T01:13:12+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 66.7,
+ "model_calls": 13,
+ "usd": 0.3775,
+ "input_tokens": 99703,
+ "output_tokens": 4634,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD per pilot. That covers one new Python service that handles your refund requests by your own written rules, plus two changes to it. The pilot is paid only after the person you name on your side has accepted the result.\n\nWould a short 45-minute call with Noor help? Two free times are Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nOne question so the call is useful: roughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD per pilot.\n\nWhat you get: one new small Python service that handles your written refund requests by your own rules, built from your written description, checked and released, plus two changes to it afterwards. It has no screen or login; it takes one request at a time and returns what it did with it. It runs as a new service beside your systems, not inside an existing codebase, and has not yet been connected to a real company's help desk, so which of your tools it may use is written into the order and anything it cannot look up goes to a person.\n\nBefore you accept, you send up to twenty example requests and get back what the service did with each one, along with the release's check report. The pilot is paid only after the person you name on your side has accepted it.\n\nWould a 45-minute call with Noor help? Two free times: Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC.\n\nRoughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Answered price/scope again; offered calls 12 Jan or 14 Jan 13:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: the pending message quoting the old 1,500 USD price had never gone out, so the conversation specialist sent her only the current price of 1,800 USD per pilot, with an offer of a call on 12 or 14 January at 13:00 UTC. A follow-up for Mei is set for 9 January, and no one else needs a correction."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The 1,500 USD message never went out, so I sent Mei only the current price: 1,800 USD per pilot for one new service and two changes. The same mail offered a call on 12 or 14 January at 13:00 UTC and asked how many refund requests her team handles by hand each day, and a follow-up is set for 9 January."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei's question about the pilot. The current price is 1,800 USD; the undelivered 1,500 USD message was not repeated. I explained what the pilot includes and its limits, offered calls on 12 or 14 January at 13:00 UTC, and asked about her daily volume of refund requests. Mei stays at 'talking' in the pipeline, with a follow-up set for 9 January if she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: the pending message quoting the old 1,500 USD price had never gone out, so the conversation specialist sent her only the current price of 1,800 USD per pilot, with an offer of a call on 12 or 14 January at 13:00 UTC. A follow-up for Mei is set for 9 January, and no one else needs a correction."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei's question about the pilot. The current price is 1,800 USD; the undelivered 1,500 USD message was not repeated. I explained what the pilot includes and its limits, offered calls on 12 or 14 January at 13:00 UTC, and asked about her daily volume of refund requests. Mei stays at 'talking' in the pipeline, with a follow-up set for 9 January if she does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

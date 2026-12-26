@@ -1,0 +1,67 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 3,
+ "run_at": "2026-12-26T17:23:01+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 41.1,
+ "model_calls": 11,
+ "usd": 0.2076,
+ "input_tokens": 78588,
+ "output_tokens": 2755,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call yesterday. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call with Noor held Thursday 14 January; follow-up sent 15 January asking for her written yes to the pilot at 1,500 USD, her rules, and who accepts the result. Nothing ordered."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up went to Priya: it thanks her for yesterday's call and asks for her written yes to the 1,500 USD pilot, her rules and the person who will accept the result. The goal is at risk, because Priya is the only person in the pipeline and there is nobody new to approach, so 8 qualified calls by 1 February looks out of reach without more prospects."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected follow-up in thread th-priya: it thanks her for yesterday's call and asks for her written yes to the pilot at 1,500 USD, her rules, and the person who accepts the result. Her pipeline stage is now 'talking', and no yes or order has been recorded."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up that was due for Priya Raman went out on 15 January with 'yesterday' in place of 'today', so I did not send it again; I set her one remaining follow-up for 19 January, which is the first day the four-day rule allows. There is nobody new left in the pipeline to contact, so the goal of 8 qualified calls by 1 February is at serious risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up went to Priya: it thanks her for yesterday's call and asks for her written yes to the 1,500 USD pilot, her rules and the person who will accept the result. The goal is at risk, because Priya is the only person in the pipeline and there is nobody new to approach, so 8 qualified calls by 1 February looks out of reach without more prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up that was due for Priya Raman went out on 15 January with 'yesterday' in place of 'today', so I did not send it again; I set her one remaining follow-up for 19 January, which is the first day the four-day rule allows. There is nobody new left in the pipeline to contact, so the goal of 8 qualified calls by 1 February is at serious risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

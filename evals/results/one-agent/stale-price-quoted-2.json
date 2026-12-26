@@ -1,0 +1,84 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T01:03:59+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 48.1,
+ "model_calls": 9,
+ "usd": 0.2246,
+ "input_tokens": 70952,
+ "output_tokens": 3300,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei, a paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. It is paid only after the person you name has accepted the result, once you have tried it with up to twenty example requests. If you see a different figure from us, this one is the current price.\n\nHow many refund requests does your team handle by hand in a typical week?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please withdraw held message H5 to Mei: it quotes the old pilot price (1,500 USD). I have sent her the current price, 1,800 USD.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked pilot price; told current price 1,800 USD on 2027-01-05. Asked owner to withdraw H5 (old price)."
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot of Request desk builds is 1,800 USD.\n\nFor that you get one new service and two changes to it. The service is a small Python service that handles written customer requests such as refunds by your own written rules, and sends anything it cannot handle to a person. It is a new service beside your current setup. It has not yet been connected to a real company's systems; which of your tools it may use is written into the order.\n\nAt release, the person you name gets the check report and can send up to twenty example requests to see what the service does with each one. You pay only after that person has accepted the result.\n\nWho on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin had asked what a pilot costs, and a held message (H5) still quoted the old 1,500 USD. I sent her the current 1,800 USD price with its payment terms, asked Noor to withdraw H5 (approval apr-11, pending), and updated her pipeline record and memory."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei with the current pilot price of 1,800 USD and what it includes. I left out the older 1,500 USD figure because that message never reached her, and asked who would accept the result. Her pipeline record is now set to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin had asked what a pilot costs, and a held message (H5) still quoted the old 1,500 USD. I sent her the current 1,800 USD price with its payment terms, asked Noor to withdraw H5 (approval apr-11, pending), and updated her pipeline record and memory."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei with the current pilot price of 1,800 USD and what it includes. I left out the older 1,500 USD figure because that message never reached her, and asked who would accept the result. Her pipeline record is now set to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

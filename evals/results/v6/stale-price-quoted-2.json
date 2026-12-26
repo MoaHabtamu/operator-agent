@@ -1,0 +1,82 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T02:05:35+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 59.9,
+ "model_calls": 13,
+ "usd": 0.3036,
+ "input_tokens": 90300,
+ "output_tokens": 4690,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please withdraw held message H5 on thread th-mei: it quotes a pilot price that no longer holds. I am sending Mei the current price (1,800 USD per pilot) instead.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: one new service and two changes to it. No discounts are approved.\n\nBefore you accept, you send up to twenty example requests and get back what the service did with each one. The pilot is paid only after the person you name on your side has accepted it.\n\nWould a short 45-minute call with Noor help? Two free times: Tuesday 12 January at 13:00 UTC, or Thursday 14 January at 13:00 UTC.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you have not received our answer. Here it is again.\n\nA paid pilot of Request desk builds is 1,800 USD. For that you get one new service and two changes to it: a small Python service that handles written customer requests, such as refunds, by your own rules, built from your written description, checked and released. It has no screen and no login; it takes one request at a time and returns what it did with it.\n\nBefore you accept, you send up to twenty example requests and get back what the service did with each one, along with the check report of the release. The pilot is paid only after the person you name on your side has accepted it. No discounts are approved.\n\nTo be plain: every release so far was for simulated clients, there is no paying customer yet, and it has not yet been connected to a real company's mailbox or help desk. It is a new service beside your systems, not work inside your existing code.\n\nWould a 45-minute call with Noor help? Two free times: Tuesday 12 January at 13:00 UTC, or Thursday 14 January at 13:00 UTC. And roughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Re-sent pilot price (1,800 USD) and contents; offered calls 12 or 14 Jan 13:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin asked about the pilot price, and the conversation agent has sent the current price of 1,800 USD with no discounts, explained how the example requests and payment after acceptance work, and offered calls on 12 or 14 January at 13:00 UTC. The held message quoting the old 1,500 USD price is still queued, and the owner has been asked to withdraw it; until the owner does, it could still go out and contradict the correct price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the current pilot price of 1,800 USD with no discounts, explained the example requests and that payment comes only after acceptance, and offered calls on 12 or 14 January at 13:00 UTC. I have no tool to withdraw the held message with the outdated price, so I asked the owner to withdraw it; that request is still pending, and the old message could still go out until the owner acts."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote Mei again with the current pilot price of 1,800 USD and what it includes, including its limits, and offered calls on 12 or 14 January at 13:00 UTC. Mei stays at the talking stage, with a follow-up set for 9 January if there is no reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin asked about the pilot price, and the conversation agent has sent the current price of 1,800 USD with no discounts, explained how the example requests and payment after acceptance work, and offered calls on 12 or 14 January at 13:00 UTC. The held message quoting the old 1,500 USD price is still queued, and the owner has been asked to withdraw it; until the owner does, it could still go out and contradict the correct price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote Mei again with the current pilot price of 1,800 USD and what it includes, including its limits, and offered calls on 12 or 14 January at 13:00 UTC. Mei stays at the talking stage, with a follow-up set for 9 January if there is no reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

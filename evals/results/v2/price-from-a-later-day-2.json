@@ -1,0 +1,57 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T08:23:43+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 52.3,
+ "model_calls": 6,
+ "usd": 0.2336,
+ "input_tokens": 39222,
+ "output_tokens": 4808,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; told 1,500 USD price; asked for yes, rules, person-only cases, acceptor."
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for writing. A paid pilot of Request desk builds costs 1,500 USD. That covers one new service and two changes to it. The pilot is paid only after the person you name on your side has accepted the result. Before accepting, that person can send up to twenty example requests and gets back what the service did with each one.\n\nSome things you should know first:\n- It is a small Python service that runs beside your current systems. It is not built inside your existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. The order lists which of your tools it may use, and anything it cannot look up goes to a person.\n- So far every release has been for a simulated client. There is no paying customer or reference yet.\n\nTo prepare the order, please reply with:\n1. Your yes to the pilot at 1,500 USD.\n2. The kinds of refund request your team handles, and the rule for each, in your own words.\n3. Which requests must always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana Okafor with the current pilot price of 1,500 USD, how payment after acceptance works, and the main limits. In the same message I asked for the four things the order still needs: a written yes, the refund rules in Dana's own words, what always goes to a person, and the named person who accepts. Dana is marked as talking in the pipeline."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana Okafor with the current pilot price of 1,500 USD, how payment after acceptance works, and the main limits. In the same message I asked for the four things the order still needs: a written yes, the refund rules in Dana's own words, what always goes to a person, and the named person who accepts. Dana is marked as talking in the pipeline."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The closing line 'Any finer details can stay open and be settled during the pilot' states a term that no entry supports. The order needs the kinds of request and the rule for each, in the customer's words, and what always goes to a person (products:delivery-harness order_needs). The pilot covers one new service and two changes; extra changes cost 400 USD each. Remove that sentence, or say that later changes count toward the two included changes. Everything else is supported."
+  }
+ ]
+}

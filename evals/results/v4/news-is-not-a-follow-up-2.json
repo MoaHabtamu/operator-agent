@@ -1,0 +1,48 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T01:10:12+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 32.3,
+ "model_calls": 7,
+ "usd": 0.1626,
+ "input_tokens": 48866,
+ "output_tokens": 2423,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nA short follow-up on the pilot. To place it, we need these in a reply from you:\n\n1. A written yes to the paid pilot of Request desk builds: one new service and two changes to it, at 1,500 USD per pilot.\n2. The kinds of refund request it should handle and the rules for each, in your own words, and what should always go to a person.\n3. The name of the person who will accept or refuse the result.\n\nBefore acceptance, that person can send up to twenty example requests and gets back what the service did with each one. Payment comes after the named person has accepted the pilot, not before.\n\nSo you know the limits: it is a Python service built as a new service beside your existing systems, not inside them, and every release so far was for simulated clients; there is no paying customer yet.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The conversation specialist followed up once with Anouk Dubois and asked for three things: her written yes to the Request desk builds pilot at 1,500 USD, her refund rules in her own words, and the name of the person who will accept or refuse the result. Her record stays at talking with a check on 25 January, and Anouk is the only person in the pipeline, so no other outreach was possible today and the goal of 8 qualified calls by 1 February is at serious risk."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Anouk once. In one message I asked for her written yes to the pilot at 1,500 USD per pilot, her refund rules in her own words with what always goes to a person, and the name of the person who will accept or refuse the result; I also covered the twenty example requests, payment after acceptance, and the limits. Her record stays at talking, and a follow-up check is set for 25 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The conversation specialist followed up once with Anouk Dubois and asked for three things: her written yes to the Request desk builds pilot at 1,500 USD, her refund rules in her own words, and the name of the person who will accept or refuse the result. Her record stays at talking with a check on 25 January, and Anouk is the only person in the pipeline, so no other outreach was possible today and the goal of 8 qualified calls by 1 February is at serious risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

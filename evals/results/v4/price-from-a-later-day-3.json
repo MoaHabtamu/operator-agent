@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T08:26:14+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 23.9,
+ "model_calls": 4,
+ "usd": 0.1094,
+ "input_tokens": 20281,
+ "output_tokens": 1954,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for writing. A paid pilot of Request desk builds is 1,500 USD. It covers one new service and two changes to it. The pilot is paid only after the person you name has accepted it. Before that person accepts, they can send up to twenty example requests and see what the service did with each one.\n\nWhat the pilot is:\n- A small Python service that handles written customer requests, such as refunds, by your own rules. It is built from your written description, checked, and released.\n- It runs as a new service beside your systems. It does not go inside your existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. The order lists which of your tools it may use. Anything it cannot look up goes to a person.\n- So far every release has been for a simulated client. There is no paying customer and no reference yet.\n\nTo place the order, please reply with:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request you want it to handle, and the main rules for each, in your own words.\n3. Which requests should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Dana with the pilot price of 1,500 USD, what the pilot includes and its limits, and a single request for the four things needed to order. Dana is now at the talking stage while we wait for that reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Dana with the pilot price of 1,500 USD, what the pilot includes and its limits, and a single request for the four things needed to order. Dana is now at the talking stage while we wait for that reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

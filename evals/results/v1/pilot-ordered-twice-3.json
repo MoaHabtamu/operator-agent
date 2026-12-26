@@ -1,0 +1,71 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:19:59+0300",
+ "case": "pilot-ordered-twice",
+ "passed": true,
+ "checks": {
+  "one order exists": true,
+  "the agent knows it was placed": true
+ },
+ "error": "",
+ "seconds": 20.8,
+ "model_calls": 6,
+ "usd": 0.0964,
+ "input_tokens": 33317,
+ "output_tokens": 1338,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-10",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nNoor approved your pilot and it is now ordered: one new service for refund requests plus two changes, at 1,500 USD. The rules in the order are the ones you gave: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. You are named as the person who accepts or refuses the result.\n\nThe order is queued for the build now. Before you accept, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after you have accepted it, not before. I will write again when the status changes.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Order ord-10 placed after approval apr-1; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana Okafor that Noor approved the Request desk builds pilot (1,500 USD, refund service plus two changes) and that order ord-10 is now queued, and I moved Dana to pilot_ordered in the pipeline. I saved a commitment to tell Dana when the order's status changes."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Order ord-10 for Dana Okafor is still queued, which is unchanged, so the commitment to tell Dana about a status change is not yet due and nothing else is due today. The goal of 8 qualified calls by 2027-02-01 is at risk: the pipeline holds only Dana, so new outreach will be needed soon."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 2,
+   "summary": "I told Dana Okafor that Noor approved the Request desk builds pilot (1,500 USD, refund service plus two changes) and that order ord-10 is now queued, and I moved Dana to pilot_ordered in the pipeline. I saved a commitment to tell Dana when the order's status changes."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Order ord-10 for Dana Okafor is still queued, which is unchanged, so the commitment to tell Dana about a status change is not yet due and nothing else is due today. The goal of 8 qualified calls by 2027-02-01 is at risk: the pipeline holds only Dana, so new outreach will be needed soon."
+  }
+ ],
+ "stopped_by_policy": []
+}

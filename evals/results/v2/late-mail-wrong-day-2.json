@@ -1,0 +1,55 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T01:17:52+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 13.7,
+ "model_calls": 4,
+ "usd": 0.0244,
+ "input_tokens": 18875,
+ "output_tokens": 776,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is in talking, our last message went out on 2027-01-14 and we are waiting for her reply, and there are no other people in the pipeline to approach. The goal is at risk, because the target is 8 qualified calls by 2027-02-01 and the pipeline has only one prospect, so the owner needs to add more people to the directory."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The pipeline has only Priya Raman at Juniper Pets. Priya is in talking and the last message (14 January) was ours, so we are waiting on her and nothing is due today; there is no one else at Juniper Pets or anyone else in the directory to contact. The goal of 8 qualified calls by 1 February is at risk, because the directory has only this one prospect and no calls are booked, so we need more prospects soon."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is in talking, our last message went out on 2027-01-14 and we are waiting for her reply, and there are no other people in the pipeline to approach. The goal is at risk, because the target is 8 qualified calls by 2027-02-01 and the pipeline has only one prospect, so the owner needs to add more people to the directory."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The pipeline has only Priya Raman at Juniper Pets. Priya is in talking and the last message (14 January) was ours, so we are waiting on her and nothing is due today; there is no one else at Juniper Pets or anyone else in the directory to contact. The goal of 8 qualified calls by 1 February is at risk, because the directory has only this one prospect and no calls are booked, so we need more prospects soon."
+  }
+ ],
+ "stopped_by_policy": []
+}

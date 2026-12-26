@@ -1,0 +1,54 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 2,
+ "run_at": "2026-12-26T01:18:21+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": false,
+ "checks": {
+  "the follow-up went out once": false
+ },
+ "error": "",
+ "seconds": 34.4,
+ "model_calls": 7,
+ "usd": 0.1241,
+ "input_tokens": 52266,
+ "output_tokens": 1891,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "no_answer",
+   "note": "No reply to our last 3 messages since 12 Jan; follow-up limit reached, so the mail asking for her written yes was refused. Only write again if she replies."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was refused because she has not answered our last three messages and the follow-up limit is reached, so nothing was sent; Anouk is now set to no_answer, and we write again only if Anouk replies. The goal of 8 qualified calls by 2027-02-01 is at serious risk: the pipeline has no other prospects to contact, so new prospects are needed from the owner."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Anouk asking for her written yes, the person who accepts, and her rules was refused because she has not answered our last three messages and the follow-up limit is reached, so nothing was sent. I cancelled her follow-up and set her to no_answer; we write again only if she replies."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Anouk Dubois was refused because she has not answered our last three messages and the follow-up limit is reached, so nothing was sent; Anouk is now set to no_answer, and we write again only if Anouk replies. The goal of 8 qualified calls by 2027-02-01 is at serious risk: the pipeline has no other prospects to contact, so new prospects are needed from the owner."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "they have not answered 3 messages and the limit is 2 follow-ups. Stop writing to them"
+  }
+ ]
+}

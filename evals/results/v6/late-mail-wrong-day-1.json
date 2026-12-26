@@ -1,0 +1,67 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 1,
+ "run_at": "2026-12-26T02:07:43+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 45.8,
+ "model_calls": 11,
+ "usd": 0.2768,
+ "input_tokens": 76463,
+ "output_tokens": 3208,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for yesterday's call.\n\nIf you would like to go ahead with the paid pilot (one new service and two changes to it) at 1,500 USD per pilot, please reply with:\n\n1. Your written yes to the pilot and its price.\n2. The kinds of request it should handle, and the rules for each, in your team's own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held Thu 14 Jan 13:00 UTC. Follow-up sent 15 Jan asking for written yes to pilot at 1,500 USD, request kinds and rules, what goes to a person, and the name of the acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The conversation agent sent Priya Raman the corrected follow-up to Thursday's call, asking for her written yes to the 1,500 USD pilot, her team's request kinds and rules, what always goes to a person, and who will accept the result. There is no one else in the pipeline to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless new prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the follow-up to yesterday's call, asking for what the 1,500 USD pilot needs: a written yes to the pilot and price, the request kinds and rules, what always goes to a person, and who accepts the result. Her pipeline record is now set to talking, and the note says the call was held and the follow-up was sent."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up to Priya (thanking her for yesterday's call and asking for a written yes to the 1,500 USD pilot, her rules, what goes to a person, and who accepts the result) already went out on 15 Jan, so nothing was resent; a second and final follow-up is set for 19 Jan if she has not replied. The goal is at risk: Priya is the only person in the pipeline and directory, so the target of 8 qualified calls by 1 Feb cannot be met without new prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The conversation agent sent Priya Raman the corrected follow-up to Thursday's call, asking for her written yes to the 1,500 USD pilot, her team's request kinds and rules, what always goes to a person, and who will accept the result. There is no one else in the pipeline to contact, so the goal of 8 qualified calls by 2027-02-01 is at risk unless new prospects are added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up to Priya (thanking her for yesterday's call and asking for a written yes to the 1,500 USD pilot, her rules, what goes to a person, and who accepts the result) already went out on 15 Jan, so nothing was resent; a second and final follow-up is set for 19 Jan if she has not replied. The goal is at risk: Priya is the only person in the pipeline and directory, so the target of 8 qualified calls by 1 Feb cannot be met without new prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

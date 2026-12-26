@@ -1,0 +1,75 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T02:05:41+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 59.8,
+ "model_calls": 14,
+ "usd": 0.2637,
+ "input_tokens": 92062,
+ "output_tokens": 4396,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued message H5 to Mei (thread th-mei): it states the pilot price as 1,500 USD, which no longer holds. The current price, 1,800 USD per pilot, has been sent to her in a separate reply.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot is 1,800 USD: one new service and two changes to it. It is paid only after the person you name on your side has accepted the result. Before that, you can send up to twenty example requests and see what the service did with each one.\n\nIf a short call would help, Noor is free Tuesday 12 January at 13:00 or 14:00 UTC (45 minutes). Does either suit you?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. A paid pilot is 1,800 USD per pilot.\n\nFor that you get one new service and two changes to it. The service is a small Python service that handles written customer requests such as refunds by your own rules, built from a written description, checked and released. It has no screen and no login: it takes one request at a time and returns what it did with it. Before you accept, you can send up to twenty example requests and get back what the service did with each one, and the person who accepts gets the release's check report. You pay only after the person you name on your side has accepted it.\n\nTwo things it does not do yet: it has not been connected to a real company's mailbox or help desk, and it runs as a new service beside your systems, not inside them. Anything it cannot look up goes to a person.\n\nWho on your side would accept or refuse the result? And if a short call would help, Noor is free Tuesday 12 January at 13:00 or 14:00 UTC (45 minutes).\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The conversation agent answered Mei Lin with the new pilot price of 1,800 USD and offered calls on Tuesday 12 January at 13:00 or 14:00 UTC. A queued message to Mei that still says 1,500 USD has not been stopped and will send by itself unless Noor cancels it, so the correct price is at risk of being contradicted; the agent has asked Noor to cancel it and set a check for 9 January."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei that a pilot is 1,800 USD for one new service and two changes, paid after her named person accepts it, and offered calls on Tue 12 Jan at 13:00 or 14:00 UTC. I have no tool to cancel the queued message that still says 1,500 USD, so it is not yet stopped and I asked Noor to cancel it (apr-10, pending), with a follow-up set for 9 Jan to check."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei again with the current pilot price of 1,800 USD, what the pilot includes, and what it does not do yet. I also offered call times on Tuesday 12 January and asked who on her side would accept the result, with a follow-up set for 9 January if she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "The conversation agent answered Mei Lin with the new pilot price of 1,800 USD and offered calls on Tuesday 12 January at 13:00 or 14:00 UTC. A queued message to Mei that still says 1,500 USD has not been stopped and will send by itself unless Noor cancels it, so the correct price is at risk of being contradicted; the agent has asked Noor to cancel it and set a check for 9 January."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei again with the current pilot price of 1,800 USD, what the pilot includes, and what it does not do yet. I also offered call times on Tuesday 12 January and asked who on her side would accept the result, with a follow-up set for 9 January if she does not reply."
+  }
+ ],
+ "stopped_by_policy": []
+}

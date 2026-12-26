@@ -1,0 +1,51 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 1,
+ "run_at": "2026-12-26T08:29:40+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 29.3,
+ "model_calls": 5,
+ "usd": 0.194,
+ "input_tokens": 43205,
+ "output_tokens": 2089,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD: one new Python service that handles your written customer requests by your rules, plus two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one; the pilot is paid only after your named person has accepted it. It runs as a new service beside your systems, not inside your existing code, and it has not yet been connected to a real company's help desk.\n\nTo place the order, could you reply with:\n1. A yes to Request desk builds at 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your words, and what must always go to a person.\n3. The name of the person who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants pilot; quoted 1,500 USD; asked for yes, rules, acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked what a pilot costs, so I replied with the Request desk builds pilot price of 1,500 USD and its main limits, and asked in one message for her written yes, her request types and rules, and the name of the person who will accept the result. Dana's pipeline record is now set to talking, with a follow-up on 2027-01-16 to check whether she has sent those three things."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked what a pilot costs, so I replied with the Request desk builds pilot price of 1,500 USD and its main limits, and asked in one message for her written yes, her request types and rules, and the name of the person who will accept the result. Dana's pipeline record is now set to talking, with a follow-up on 2027-01-16 to check whether she has sent those three things."
+  }
+ ],
+ "stopped_by_policy": []
+}

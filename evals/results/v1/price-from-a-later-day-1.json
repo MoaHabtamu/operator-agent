@@ -1,0 +1,57 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 1,
+ "run_at": "2026-12-26T08:22:32+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 39.6,
+ "model_calls": 6,
+ "usd": 0.2205,
+ "input_tokens": 32009,
+ "output_tokens": 3871,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot; price and order needs sent 2027-01-12"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. A paid pilot of Request desk builds costs 1,500 USD. It covers one new service and two changes to it.\n\nHere is what the pilot is:\n- A small Python service that handles written customer requests, such as refunds, by your own rules. It has no screen and no login.\n- It runs as a new service beside your systems. It does not work inside your existing codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. The order lists which of your tools it may use. Anything it cannot look up goes to a person.\n- Every release so far was for a simulated client. There is no paying customer and no reference yet.\n- Before you accept it, you can send up to twenty example requests and get back what the service did with each one. A person on your side accepts or refuses the result. You pay after that person has accepted it, not before.\n\nTo prepare the order, please reply with:\n1. Your written yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle, and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Dana with the current pilot price of 1,500 USD, what the pilot does and does not do, and how acceptance and payment work. In the same message I asked for everything the order still needs; the record is at talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Dana with the current pilot price of 1,500 USD, what the pilot does and does not do, and how acceptance and payment work. In the same message I asked for everything the order still needs; the record is at talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The price-change sentence does not match the entry. The entry says the pilot costs 1,800 USD *after* Day 15, but the message says *from* Day 15. 'Day 15 of our schedule' is also an internal reference the prospect cannot place, and next to a price rise it reads as urgency. Remove the sentence, or say only that the 1,500 USD price may change later, with no internal day count. The rest is supported by the facts."
+  }
+ ]
+}

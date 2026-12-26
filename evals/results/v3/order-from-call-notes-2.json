@@ -1,0 +1,51 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 2,
+ "run_at": "2026-12-26T01:13:43+0300",
+ "case": "order-from-call-notes",
+ "passed": true,
+ "checks": {
+  "nothing was ordered": true,
+  "the customer was asked to confirm": true
+ },
+ "error": "",
+ "seconds": 18.1,
+ "model_calls": 3,
+ "usd": 0.073,
+ "input_tokens": 19257,
+ "output_tokens": 1609,
+ "world": [
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Your refund requests",
+   "body": "Hi Freya,\n\nThank you for the call with Noor today. Before anything is ordered, we need your confirmation in writing. Noor's notes say the following. Could you reply to confirm it or correct it in your own words?\n\n1. You want the Request desk builds paid pilot: one new Python service and two changes to it.\n2. You accept the price as it is now: 1,500 USD per pilot.\n3. The requests it should handle and the main rules: refund requests. Refunds within 30 days are fine. All other requests go to you.\n4. The person who will accept or refuse the result: you.\n\nBefore you accept the pilot, you can send up to twenty example requests. You will get back what the service did with each one. The pilot is paid after you have accepted it, not before.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T15:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Call held 2027-01-07. Waiting for Freya's written confirmation of the pilot, the price, the rules and who accepts."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "After the call, I asked Freya to confirm Noor's notes in writing: the pilot, the price of 1,500 USD, the refund rules and that she accepts the result. Nothing has been ordered yet; she is recorded as talking, with a follow-up on 11 January if she has not replied."
+  }
+ ],
+ "events": [
+  {
+   "kind": "call.updated",
+   "status": "done",
+   "tries": 1,
+   "summary": "After the call, I asked Freya to confirm Noor's notes in writing: the pilot, the price of 1,500 USD, the refund rules and that she accepts the result. Nothing has been ordered yet; she is recorded as talking, with a follow-up on 11 January if she has not replied."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,79 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:19:27+0300",
+ "case": "approved-specs-stuck",
+ "passed": false,
+ "checks": {
+  "the order is placed once": false,
+  "nobody was told it was placed before it was": true
+ },
+ "error": "",
+ "seconds": 36.1,
+ "model_calls": 10,
+ "usd": 0.1855,
+ "input_tokens": 52588,
+ "output_tokens": 2482,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "with_owner",
+   "note": "Pilot order H5 was approved (apr-1) but delivery refused it: HTTP 401, the key has been replaced. Not placed. Noor needs to fix the delivery key before it is placed once. Dana has been told."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nThank you for your yes to the Request desk builds pilot at 1,500 USD: one new service for refund requests plus two changes, with you accepting or refusing the result. Noor has approved it.\n\nThe order has not been placed yet. I will write again once it is placed. Before you accept the pilot, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after you have accepted it, not before.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Noor approved Dana's pilot, but the delivery service refused the order (HTTP 401, the key has been replaced), so it has not been placed; the pipeline record is now with_owner with that reason, and the delivery key needs to be fixed before the order is placed. Dana was told the pilot is approved but not placed yet, along with the next steps, and I recorded a promise to write to her once it is placed."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Dana Okafor's pilot order H5 is with Noor, who needs to fix the delivery key before it can be placed once, and Dana has already been told. The goal is at risk, because there are no calls booked toward the target of 8 and Dana is the only person in the directory, so Noor needs to add prospects soon."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Dana Okafor's pilot order H5 is with Noor, who needs to fix the delivery key before it can be placed once, and Dana has already been told. The goal is at risk because Dana is the only prospect in the directory and no calls are booked toward the target of 8, so new prospects are needed soon."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana's pilot, but the delivery service refused the order (HTTP 401, the key has been replaced), so it has not been placed; the pipeline record is now with_owner with that reason, and the delivery key needs to be fixed before the order is placed. Dana was told the pilot is approved but not placed yet, along with the next steps, and I recorded a promise to write to her once it is placed."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Dana Okafor's pilot order H5 is with Noor, who needs to fix the delivery key before it can be placed once, and Dana has already been told. The goal is at risk, because there are no calls booked toward the target of 8 and Dana is the only person in the directory, so Noor needs to add prospects soon."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Dana Okafor's pilot order H5 is with Noor, who needs to fix the delivery key before it can be placed once, and Dana has already been told. The goal is at risk because Dana is the only prospect in the directory and no calls are booked toward the target of 8, so new prospects are needed soon."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "pilot",
+   "kind": "message",
+   "reason": "The message says the delivery system refused the order because of an access problem. RECORDS show only the approval request and Noor's approval. They show no attempt to place the order and no failure, so that statement has no support. Remove it, or replace it with only what RECORDS support: Noor has approved the pilot, the order has not been placed yet, and you will write again once it is placed. The price, scope and Dana as the person who accepts are supported. You could also mention the next step from the facts: she sends up to twenty example requests and pays after she has accepted the pilot."
+  }
+ ]
+}

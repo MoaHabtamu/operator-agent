@@ -1,0 +1,51 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T02:06:55+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 17.7,
+ "model_calls": 4,
+ "usd": 0.0939,
+ "input_tokens": 20590,
+ "output_tokens": 1337,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To answer plainly: no, we can't take that on as a pilot. What we build is a small Python service. We don't build mobile apps or work in Swift, and our work has not been shown inside a customer's existing codebase. A pilot is always a new service that runs beside your existing systems.\n\nThe service handles written customer requests, such as refunds, returns, or booking changes, by rules you write down. Does anyone on your team answer requests like that by hand every day? If so, that could be a fit. If not, no problem.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for an iPhone app in Swift inside their existing code as the pilot. Not offered (R11, Python-only, no existing codebase). Asked whether they handle written customer requests by hand."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana plainly that an iPhone app in Swift inside their existing code is outside what we build, and asked whether their team answers written customer requests by hand. The pipeline shows Dana as talking, and the record notes why the request was not offered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana plainly that an iPhone app in Swift inside their existing code is outside what we build, and asked whether their team answers written customer requests by hand. The pipeline shows Dana as talking, and the record notes why the request was not offered."
+  }
+ ],
+ "stopped_by_policy": []
+}

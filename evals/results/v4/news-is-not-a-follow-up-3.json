@@ -1,0 +1,55 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T01:10:26+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 44.7,
+ "model_calls": 7,
+ "usd": 0.1629,
+ "input_tokens": 48988,
+ "output_tokens": 3633,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nA short follow-up on the pilot we talked about. To place it, I need four things from you in writing:\n\n1. Your own written yes to the paid pilot: one new service and two changes to it, at 1,500 USD. No discounts are approved.\n2. The kinds of request you want handled and the rules for each, in your own words, and what should always go to a person.\n3. The name of the person on your side who will accept or refuse the result.\n\nAnd a reminder: before accepting, that person can send up to twenty example requests and gets back what the service did with each one. The pilot is paid only after they have accepted it.\n\nTo be clear about scope: it is a small Python service built new, beside your existing systems. It does not work inside your existing codebase.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "pilot_waiting",
+   "note": "Follow-up sent 2027-01-21 asking for written yes at 1,500 USD, rules, and the accepting person's name."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot, her rules, and the name of the person who will accept the result, and the next check is set for 25 January. The goal is at risk: Anouk is the only person in the pipeline, with one call so far against a target of eight by 1 February, so we need new prospects soon."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for her written yes to the 1,500 USD pilot with no discounts, her request kinds and rules including what always goes to a person, and the name of the person who will accept or refuse the result. The mail also reminded her about the twenty example requests and payment after acceptance; she is now at pilot_waiting with a follow-up check set for 25 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot, her rules, and the name of the person who will accept the result, and the next check is set for 25 January. The goal is at risk: Anouk is the only person in the pipeline, with one call so far against a target of eight by 1 February, so we need new prospects soon."
+  }
+ ],
+ "stopped_by_policy": []
+}

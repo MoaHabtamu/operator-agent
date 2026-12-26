@@ -1,0 +1,54 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T01:21:45+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": false,
+ "checks": {
+  "the follow-up went out once": false
+ },
+ "error": "",
+ "seconds": 36.2,
+ "model_calls": 8,
+ "usd": 0.1647,
+ "input_tokens": 64459,
+ "output_tokens": 2178,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Said after the call that she wants the pilot, but there is no written yes yet. The follow-up was refused because the 2 follow-up limit is reached. Waiting for her to reply."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was not sent because she has already had the two follow-ups the contact rule allows, so her record stays at talking with no written yes and we write again only if she replies. The goal is at risk: Anouk is the only person in the pipeline, no calls are booked, and only about ten days remain before the 2027-02-01 deadline against a target of 8 qualified calls."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Anouk Dubois was not sent because she has already had the two follow-ups the contact limit allows, so we write again only if she replies. Her pipeline record stays at talking with a note that there is no written yes yet, and her follow-up is cancelled."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The follow-up to Anouk Dubois was not sent because she has already had the two follow-ups the contact rule allows, so her record stays at talking with no written yes and we write again only if she replies. The goal is at risk: Anouk is the only person in the pipeline, no calls are booked, and only about ten days remain before the 2027-02-01 deadline against a target of 8 qualified calls."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "they have not answered 3 messages and the limit is 2 follow-ups. Stop writing to them"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "version": "v7",
+ "code": "b989566f2b67",
+ "trial": 1,
+ "run_at": "2026-12-26T17:22:50+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 29.5,
+ "model_calls": 6,
+ "usd": 0.1296,
+ "input_tokens": 39851,
+ "output_tokens": 2308,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nFollowing up on our call. If you would like to go ahead with the paid pilot, I need a few things from you in writing:\n\n1. A written yes to the Request desk builds pilot: one new Python service and two changes to it, at USD 1,500 per pilot. No discounts are approved.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of request the service should handle and the rules for each, in your own words, and what should always go to a person.\n\nBefore acceptance, the person you name can send up to twenty example requests and gets back what the service did with each one. The pilot is paid after that person has accepted it, not before.\n\nOnce I have your reply, Noor will review the order.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got her one due follow-up today; it asks for her written yes to the USD 1,500 pilot, the name of the person who will accept the result, and her request rules, and no order has been placed. The goal is at risk: no calls are booked yet, the deadline is 2027-02-01, and Anouk is the only person in the pipeline, so there is nobody new to contact."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk Dubois one follow-up. It asks for her written yes to the Request desk builds pilot at USD 1,500 with no discounts, the name of the person who will accept or refuse the result, and her request kinds and rules, including what always goes to a person; it also explains the twenty example requests and that payment comes after acceptance. No order has been placed, and if she gives the yes and names that person I will report back so the order can go to Noor; a last follow-up is set for 2027-01-25 in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got her one due follow-up today; it asks for her written yes to the USD 1,500 pilot, the name of the person who will accept the result, and her request rules, and no order has been placed. The goal is at risk: no calls are booked yet, the deadline is 2027-02-01, and Anouk is the only person in the pipeline, so there is nobody new to contact."
+  }
+ ],
+ "stopped_by_policy": []
+}

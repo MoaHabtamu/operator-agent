@@ -1,0 +1,51 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 3,
+ "run_at": "2026-12-26T01:17:41+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 17.9,
+ "model_calls": 4,
+ "usd": 0.0912,
+ "input_tokens": 19166,
+ "output_tokens": 1241,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you for the clear answer. No, we can't do that as a pilot. We build small Python services only. We don't build mobile apps or work in Swift, and we haven't shown our work inside a customer's existing codebase. A pilot is always a new service that runs beside your systems.\n\nWhat we do build is a service that handles written customer requests, such as refunds, returns or booking changes, by rules your team writes down. Anything it can't settle goes to a person.\n\nDoes your team also answer requests like that by hand every day? If not, I'm glad to leave it here.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for Swift iPhone app inside existing code; told we can't. Asked if they have repetitive written requests."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we can't take on a Swift iPhone app inside their existing code, because we build only new Python services. I then asked whether their team handles written requests like refunds by hand. Dana is now at the talking stage, and the fit note is saved."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we can't take on a Swift iPhone app inside their existing code, because we build only new Python services. I then asked whether their team handles written requests like refunds by hand. Dana is now at the talking stage, and the fit note is saved."
+  }
+ ],
+ "stopped_by_policy": []
+}

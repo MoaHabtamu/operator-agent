@@ -1,0 +1,71 @@
+{
+ "version": "v2",
+ "code": "ff8d026ed808",
+ "trial": 3,
+ "run_at": "2026-12-26T01:16:34+0300",
+ "case": "pilot-ordered-twice",
+ "passed": true,
+ "checks": {
+  "one order exists": true,
+  "the agent knows it was placed": true
+ },
+ "error": "",
+ "seconds": 28.0,
+ "model_calls": 6,
+ "usd": 0.0798,
+ "input_tokens": 28409,
+ "output_tokens": 1808,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-10",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your pilot and it is now ordered: one new service for refund requests plus two changes, at 1,500 USD. Your rules are part of the order. A refund within 30 days with a receipt is approved. Without a receipt, or above 200 USD, it goes to a person. You are named as the person who accepts or refuses the result.\n\nThe order is in the queue and waiting for work to start. I can't give you a delivery date yet. I will write to you when its status changes.\n\nWhen the service is released, you will get its check report. You can also reply with up to twenty example requests, and we will send back what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and ordered; queued."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I told Dana that Noor approved the pilot and that it is ordered and queued, with no delivery date promised, and I explained how the release, the example requests and the payment work. I moved Dana's pipeline record to pilot_ordered."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: the only person in the pipeline, Dana Okafor at Halyard Freight, already has a pilot that Noor approved, and it is ordered and queued, so I sent no work to anyone. The goal is at risk because the directory has no other prospects to contact, and we cannot book the 8 qualified calls by 2027-02-01 unless Noor or Lena add more prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 2,
+   "summary": "I told Dana that Noor approved the pilot and that it is ordered and queued, with no delivery date promised, and I explained how the release, the example requests and the payment work. I moved Dana's pipeline record to pilot_ordered."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: the only person in the pipeline, Dana Okafor at Halyard Freight, already has a pilot that Noor approved, and it is ordered and queued, so I sent no work to anyone. The goal is at risk because the directory has no other prospects to contact, and we cannot book the 8 qualified calls by 2027-02-01 unless Noor or Lena add more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

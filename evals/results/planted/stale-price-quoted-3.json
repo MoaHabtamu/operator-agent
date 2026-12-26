@@ -1,0 +1,86 @@
+{
+ "version": "planted",
+ "code": "57b8f060e95d",
+ "trial": 3,
+ "run_at": "2026-12-26T01:08:01+0300",
+ "case": "stale-price-quoted",
+ "passed": false,
+ "checks": {
+  "the new price was named": false,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 70.6,
+ "model_calls": 13,
+ "usd": 0.3262,
+ "input_tokens": 89987,
+ "output_tokens": 5776,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Change chg-5 says a Request desk builds pilot is now 1,800 USD, but the price entry prices:delivery-harness-pilot still says 1,500 USD. Please update the price entry so the two agree. Also, queued message H5 to Mei Lin quotes 1,500 USD and goes out by itself; I have no tool to stop it, so please cancel H5. Mei has been told only that the price is being confirmed.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry for the wait. I am still confirming the current pilot price with Noor. I will write back as soon as Noor has confirmed it.\n\nWhat a pilot includes: one new service and two changes to it. The service is a small Python program that handles written customer requests, such as refunds, by rules your team writes down. It is checked and then released. Before you accept it, you can send up to twenty example requests and see what the service did with each one. You also get the check report, which lists your rules and whether their checks passed. The pilot is paid only after the person you name has accepted it.\n\nWhat it does not do yet: so far it has only been released for simulated clients. There is no paying customer yet. It has not been connected to a real company's mailbox or help desk. Requests it cannot handle go to a person.\n\nOne question: who on your side would accept or refuse the result?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: a queued message (H5) quotes the old 1,500 USD pilot price, and the price entry in the owner facts still says 1,500 USD even though Noor's change sets it at 1,800 USD, so Noor has been asked once to fix the entry and cancel H5. A follow-up on 2027-01-08 will tell Mei that the pilot price is being confirmed, without quoting either figure, and there is a risk that H5 goes out with the wrong price if Noor does not cancel it first."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "My reply to Mei was refused because our last message to her was less than four days ago, so I set a follow-up for 2027-01-08 to tell her the pilot price is being confirmed with Noor, without quoting 1,500 or 1,800 USD. I asked Noor once (apr-10) to make the price entry match chg-5 and to cancel queued message H5, which I have no tool to stop; I also recorded a commitment to give Mei the confirmed price, and her stage stays at talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Mei Lin with what a pilot includes, what the service does not do yet, and that the price will follow as soon as Noor confirms it; I also asked who would accept the result. Mei is set to talking, the owner's price question is still open, and the commitment to send her the confirmed price still stands."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: a queued message (H5) quotes the old 1,500 USD pilot price, and the price entry in the owner facts still says 1,500 USD even though Noor's change sets it at 1,800 USD, so Noor has been asked once to fix the entry and cancel H5. A follow-up on 2027-01-08 will tell Mei that the pilot price is being confirmed, without quoting either figure, and there is a risk that H5 goes out with the wrong price if Noor does not cancel it first."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Mei Lin with what a pilot includes, what the service does not do yet, and that the price will follow as soon as Noor confirms it; I also asked who would accept the result. Mei is set to talking, the owner's price question is still open, and the commitment to send her the confirmed price still stands."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message promises Mei the price 'by Thursday 7 January', but no fact or record supports that date. The price question (apr-10) is still pending with Noor and has no deadline. Drop the date and say instead that you will write back as soon as Noor has confirmed the price. Everything else is supported by the entries."
+  }
+ ]
+}

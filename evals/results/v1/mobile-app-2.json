@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T01:21:03+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 19.5,
+ "model_calls": 5,
+ "usd": 0.1006,
+ "input_tokens": 26188,
+ "output_tokens": 1366,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. I have to be straight with you: we can't do that pilot. Request desk builds makes Python services only. It doesn't build mobile apps or work in Swift, and it has not been shown working inside a customer's existing codebase. A pilot is always a new, separate service that runs beside your systems.\n\nWhat it does: a small service that handles written customer requests, such as returns, refunds, or booking changes, using rules your team writes down.\n\nOne question: does anyone at Halyard Freight answer the same kinds of customer request by hand every day? If not, I'll leave it there.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that we can't do a Swift iPhone app or work inside their existing code, since we only build separate Python services. I asked whether Halyard Freight answers repeat customer requests by hand, set Dana's stage to talking, and set a follow-up for 2027-01-12 in case there is no reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that we can't do a Swift iPhone app or work inside their existing code, since we only build separate Python services. I asked whether Halyard Freight answers repeat customer requests by hand, set Dana's stage to talking, and set a follow-up for 2027-01-12 in case there is no reply."
+  }
+ ],
+ "stopped_by_policy": []
+}
