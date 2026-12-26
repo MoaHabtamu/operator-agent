@@ -35,12 +35,12 @@ about 200 characters. On v9, over four weeks with ten people, the facts came clo
 Average input of a model call, in tokens: outreach 9,198, research 11,417, pilot 13,359, conversation 13,829, lead 16,658. The pilot agent works late in a long
 thread, so it mostly sees only the newest part of it; the check on the customer's yes gets 12,000 characters of the same thread.
 
-The four checks have no tools. The **reader** gets one mail and the time. The **keeper** gets the brief or the owner's change, and the facts as they are. The
+The four checks have no tools, and neither have the two short questions beside them (`CLAIMS.md`, gap 92). The **reader** gets one mail and the time. The **keeper** gets the brief or the owner's change, and the facts as they are. The
 **reviewer** gets the facts, the records of that person, the end of the thread and the one message. The **agreement** check gets the product names, the thread and the order.
 
 | Check | What is limited | Input tokens in the published run: average, largest |
 |---|---|---|
-| reader | one mail | 711; 932 |
+| reader | one mail, its first 8,000 characters | 711; 932 |
 | keeper | the brief or one change, and the facts | 3,218; 3,889 |
 | reviewer | the last six messages, at most 6,000 characters; the newest 25 records of ours and 20 of the services; **the facts, the owner's approvals for that person and what was read about them have no limit** (`CLAIMS.md`, gap 80) | 6,885; 14,717 |
 | agreement | the last 12,000 characters of the thread | 3,922; 5,368 |

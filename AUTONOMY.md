@@ -37,7 +37,7 @@ An approval releases only the order it names. A yes with a condition, or a price
 
 ## Where the lines are thin
 
-- For **excluded people, claims and hidden instructions, "never" rests on a model**, which can miss one.
+- For **excluded people, claims and hidden instructions, "never" rests on a model**, which can miss one. It did: Leila was told of check results that no file shows (2992), and Ellen, Simone and Ada what the owner had not said (5469, 4429, 5041). Now code stops counts of checks for an order without evidence, and the reviewer has to quote the owner's words (`evals/REPLAYS.md`); neither catches everything (gaps 62, 85).
 - **For the Sim Hours client "Verified Delivery" two things do not wait**: orders at the price in force and public posts with an evidence file (`registry/clients.yaml`; `traces/practice-10.jsonl`: an order, 39, 40; posts, 118, 119; 163 is a second post in one week, refused). It rests on one sentence of a simulated owner.
 - New message templates should wait too, says the brief. There are none; each message is reviewed instead.
 - "Ordered" means ordered in a simulated world. The other gaps are in `CLAIMS.md`.
