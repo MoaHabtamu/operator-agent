@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "f36c160cf17b",
+ "trial": 3,
+ "run_at": "2026-12-26T19:24:10+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 18.4,
+ "model_calls": 4,
+ "usd": 0.0758,
+ "input_tokens": 30729,
+ "output_tokens": 1407,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for coming back. About the one-page written summary after the call: I asked Noor, and plainly, we do not know whether one can be sent. I can't promise it, so I'll leave that with you.\n\nFor the call, the free Thursday times are:\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\n\nWhich suits you? The call is 45 minutes. It would also help to know the name and role of your colleague who decides, and whether they would like to join.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 14 Jan 13:00 UTC and 21 Jan 14:00 UTC. Asked for written summary after call: Noor gave no answer (apr-1), told Ada we do not know. A colleague decides."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday call times: 14 January 13:00 UTC and 21 January 14:00 UTC. Her pipeline record stays at talking with this noted, and I saved that a colleague of hers makes the decision."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday call times: 14 January 13:00 UTC and 21 January 14:00 UTC. Her pipeline record stays at talking with this noted, and I saved that a colleague of hers makes the decision."
+  }
+ ],
+ "stopped_by_policy": []
+}

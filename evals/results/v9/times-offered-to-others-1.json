@@ -1,0 +1,51 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:31:21+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 19.3,
+ "model_calls": 5,
+ "usd": 0.1003,
+ "input_tokens": 30750,
+ "output_tokens": 1444,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks. Noor can do a 45-minute call at either of these times:\n\n- Tuesday 12 January, 13:00 UTC\n- Thursday 14 January, 13:00 UTC\n\nThese times are not held yet, so reply with the one that suits you and I'll book it right away.\n\nTo help Noor prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I offered Freya two 45-minute call times with Noor (Tuesday 12 January or Thursday 14 January, 13:00 UTC) and asked how many refund requests her team handles by hand each day. Her stage is now talking, her need is saved, and a follow-up is set for 12 January in case she hasn't picked a time."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I offered Freya two 45-minute call times with Noor (Tuesday 12 January or Thursday 14 January, 13:00 UTC) and asked how many refund requests her team handles by hand each day. Her stage is now talking, her need is saved, and a follow-up is set for 12 January in case she hasn't picked a time."
+  }
+ ],
+ "stopped_by_policy": []
+}

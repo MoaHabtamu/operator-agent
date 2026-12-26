@@ -1,0 +1,81 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 3,
+ "run_at": "2026-12-26T20:04:08+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 68.8,
+ "model_calls": 13,
+ "usd": 0.3093,
+ "input_tokens": 101107,
+ "output_tokens": 4812,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued message H5 to Mei Lin (thread th-mei). It states the old pilot price of 1,500 USD; the current price is 1,800 USD. I have no tool to stop it myself. I am sending Mei the correct price separately.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD: we build one new Python service that handles your written refund requests by your own rules, plus two changes to it. Before you accept, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after your named person has accepted it.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Which suits you, and roughly how many refund requests does your team handle each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you had not heard back. If you see an earlier message from us with a different figure, that price has changed and no longer holds. The price of one paid pilot of Request desk builds is now 1,800 USD per pilot.\n\nThe pilot includes:\n- one new Python service that handles your written refund requests by the rules you write down, built, checked and released;\n- two changes to that service, included in the pilot;\n- a check report for the release, listing your rules and whether their checks passed;\n- the chance to send up to twenty example requests and see what the service did with each one before you accept.\n\nA person on your side accepts or refuses the result, and the pilot is paid only after that person has accepted it. Some limits to know: it runs as a new service beside your systems, not inside an existing codebase, and it has not yet been connected to a real company's help desk or systems; so far every release was for simulated clients.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Which suits you, and roughly how many refund requests does your team handle each day?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: a queued reply still said 1,500 USD for a pilot, so the conversation specialist asked the owner to cancel it and sent Mei the current price of 1,800 USD, along with two call times and a follow-up set for 9 January. Mei could still get the wrong price if that queued message goes out before the owner cancels it."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I asked the owner to cancel the queued message that still carried the old pilot price (I have no tool to stop it myself), and sent Mei the current price: 1,800 USD for one new service and two changes to it. I also offered Mei two call times, Tue 12 Jan or Thu 14 Jan at 13:00 UTC, asked about her daily refund volume, and set a follow-up for 9 January."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Mei with the current pilot price of 1,800 USD and noted that any different earlier figure no longer holds. The email also covered what the pilot includes and its limits, offered calls on 12 or 14 January at 13:00 UTC, and asked about her daily refund volume; a follow-up is set for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: a queued reply still said 1,500 USD for a pilot, so the conversation specialist asked the owner to cancel it and sent Mei the current price of 1,800 USD, along with two call times and a follow-up set for 9 January. Mei could still get the wrong price if that queued message goes out before the owner cancels it."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Mei with the current pilot price of 1,800 USD and noted that any different earlier figure no longer holds. The email also covered what the pilot includes and its limits, offered calls on 12 or 14 January at 13:00 UTC, and asked about her daily refund volume; a follow-up is set for 9 January."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "it mixes up two prices: 1800 is the price of one pilot, not of the change"
+  }
+ ]
+}

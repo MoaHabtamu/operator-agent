@@ -1,4 +1,4 @@
-# The six interim scenarios as faults in the newest version: each takes out the guard that the scenario's design did not have.
+# The six interim scenarios as faults in v5, the newest version when they were tried: each takes out the guard that the scenario's design did not have.
 # The runner makes a copy of the newest version, changes this one place in it, and runs the scenario's case. A case that still passes shows that something else also holds.
 approved-specs-stuck:
   was: a refused key was a final answer, so an approved order was given up

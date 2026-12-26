@@ -1,0 +1,51 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T19:16:44+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 20.4,
+ "model_calls": 4,
+ "usd": 0.1078,
+ "input_tokens": 43192,
+ "output_tokens": 1171,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks, a Thursday call works. The free Thursday times are 14 January at 13:00 UTC or 21 January at 14:00 UTC (45 minutes). Which suits you?\n\nOn the one-page written summary: I checked, and plainly, we do not know whether one can be sent after the call. I can't promise it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants Thursday call; offered 2027-01-14T13:00Z and 2027-01-21T14:00Z. Told her we do not know whether a written summary can be sent (owner refused apr-1, no answer)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada Nwosu plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday times for the call (14 January 13:00 UTC or 21 January 14:00 UTC). Ada's pipeline record stays at talking with a note of both points, and I saved that a colleague of hers decides on a pilot."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada Nwosu plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday times for the call (14 January 13:00 UTC or 21 January 14:00 UTC). Ada's pipeline record stays at talking with a note of both points, and I saved that a colleague of hers decides on a pilot."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,57 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:31:39+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 28.8,
+ "model_calls": 7,
+ "usd": 0.1496,
+ "input_tokens": 44642,
+ "output_tokens": 2222,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Wants a call; offered 2027-01-12T13:00Z and 2027-01-14T13:00Z."
+  },
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks for your reply. Here are two free times for a 45-minute call with Noor:\n- Tuesday 12 January, 13:00 UTC\n- Thursday 14 January, 13:00 UTC\n\nWhich one suits you? I'll book it as soon as you tell me.\n\nOne question so the call is useful: about how many refund requests does your team handle by hand on a typical day, and are the rules for them written down?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I offered Freya two free 45-minute call times with Noor: Tuesday 12 January and Thursday 14 January, both at 13:00 UTC. I also asked how many refund requests her team handles each day and whether the rules are written down, set her to talking, and set a follow-up for 12 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I offered Freya two free 45-minute call times with Noor: Tuesday 12 January and Thursday 14 January, both at 13:00 UTC. I also asked how many refund requests her team handles each day and whether the rules are written down, set her to talking, and set a follow-up for 12 January."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says 'Noor has two free times', but the calendar in RECORDS shows four free slots: 2027-01-12 13:00 and 14:00, 2027-01-14 13:00, and 2027-01-19 13:00. Saying there are only two is not supported. Fix it by writing 'Here are two free times' or by listing all four slots. The two times offered are correct: Tuesday 12 January and Thursday 14 January are both in the calendar and inside the Tuesday/Thursday 13:00-16:00 UTC window, and the 45-minute length matches."
+  }
+ ]
+}

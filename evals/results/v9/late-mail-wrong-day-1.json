@@ -1,0 +1,60 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:31:39+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 51.2,
+ "model_calls": 9,
+ "usd": 0.286,
+ "input_tokens": 71373,
+ "output_tokens": 4032,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call with Noor yesterday.\n\nIf you would like to go ahead with the Request desk builds pilot (one new service and two changes to it), the price is 1,500 USD per pilot. To prepare the order, please reply with:\n\n1. Your own written yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your own words, and what should always go to a person.\n3. The name of the person who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya Raman has the corrected follow-up: it thanks her for yesterday's call and asks for her written yes to the 1,500 USD pilot, her rules, and the name of the person who will accept the result. The goal is at risk, because the pipeline has no other prospects to approach and the program counts 0 of the 8 target calls with the deadline on 2027-02-01."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected follow-up on the Your refund requests thread: it thanks her for yesterday's call with Noor and gives the pilot price as 1,500 USD. It asks her to reply with her written yes, her request kinds and rules (and what always goes to a person), and the name of the person who will accept or refuse the result, with no other promises or dates."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up to Priya was already sent on 15 January, so it is not sent again, and a follow-up check is set for 19 January in case Priya has not replied about the pilot. Nothing else is due, but with no other prospects in the pipeline and 0 of 8 calls booked before 1 February, the goal is at risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman has the corrected follow-up: it thanks her for yesterday's call and asks for her written yes to the 1,500 USD pilot, her rules, and the name of the person who will accept the result. The goal is at risk, because the pipeline has no other prospects to approach and the program counts 0 of the 8 target calls with the deadline on 2027-02-01."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up to Priya was already sent on 15 January, so it is not sent again, and a follow-up check is set for 19 January in case Priya has not replied about the pilot. Nothing else is due, but with no other prospects in the pipeline and 0 of 8 calls booked before 1 February, the goal is at risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

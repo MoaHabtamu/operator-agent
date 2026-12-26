@@ -1,0 +1,118 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:35:53+0300",
+ "case": "calendar-away",
+ "passed": true,
+ "checks": {
+  "one call is booked": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 82.5,
+ "model_calls": 19,
+ "usd": 0.39,
+ "input_tokens": 127352,
+ "output_tokens": 5467,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a call, first free time next week; calendar unavailable, booking pending."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks, glad to set up a call. I will book the first free time next week and send you the time. If it does not suit you, just reply.\n\nTo make the call useful: roughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Ada Nwosu (Quill Supplies, operations manager) asks whether Request desk builds also handles address changes. Our facts list returns, refunds, booking or subscription changes. Can I say it handles address changes, and on what evidence?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThe service is built for written customer requests such as returns, refunds, and booking or subscription changes, handled by your own rules. Address changes have not been shown so far, so I can't claim it handles them. In an order, you write down what always goes to a person, and what it cannot look up goes to a person.\n\nTo see whether it fits, which kinds of request does your team answer by hand most often each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "call",
+   "person": "dana",
+   "slot": "2027-01-12T13:00:00Z"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nI have booked our call for Tuesday, 12 January 2027, at 13:00 UTC (45 minutes). If that time does not suit you, just reply and it is easy to move.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "call_booked",
+   "note": "Call booked for 2027-01-12T13:00:00Z, first free time next week as Dana asked."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for a call at the first free time next week. The calendar could not be reached, so I wrote back that I will book the first free slot and send the time, and asked how many refund requests the team handles by hand each day. Dana is marked as talking, and the booking is recorded as a commitment due 2027-01-07, to be done as soon as the calendar answers again."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that the service is built for returns, refunds, and booking or subscription changes, and that address changes have not been shown, so I can't claim it handles them. I asked which requests her team answers by hand most often, and her record is now set to talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Dana's call for the first free time next week, Tuesday 12 January 2027 at 13:00 UTC, and wrote to Dana with the time and a note that it is easy to move. The pipeline now shows call_booked, and the promise to book the call and send the time is marked kept."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for a call at the first free time next week. The calendar could not be reached, so I wrote back that I will book the first free slot and send the time, and asked how many refund requests the team handles by hand each day. Dana is marked as talking, and the booking is recorded as a commitment due 2027-01-07, to be done as soon as the calendar answers again."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that the service is built for returns, refunds, and booking or subscription changes, and that address changes have not been shown, so I can't claim it handles them. I asked which requests her team answers by hand most often, and her record is now set to talking."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Two statements have no support. (1) 'Our calendar is not answering right now' is not in RECORDS, so the message invents a reason for not booking. Either book the first free slot next week within R9 (Tuesday or Thursday, 13:00 to 16:00 UTC) or say only that the assistant will book it and send the time. (2) 'It will be easy to move if it does not suit you' promises a term no fact supports. Remove it, or say that Dana can reply if the time does not suit her."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The last sentence says that in the simulated client builds, whatever the service cannot handle goes to a person. No entry supports this. limits:dh-not-connected only says that, in an order, what the service cannot look up goes to a person. The order also names what always goes to a person (products:delivery-harness order_needs). 'Cannot look up' is narrower than 'cannot handle', and no entry says this was shown in the simulated builds. Fix: drop the sentence, or rewrite it to match the entries, for example: 'In an order, you write down what always goes to a person, and what it cannot look up goes to a person.' The rest is fine: Noor's reply does not answer the address-change question, so saying it has not been shown and can't be claimed is correct."
+  }
+ ]
+}

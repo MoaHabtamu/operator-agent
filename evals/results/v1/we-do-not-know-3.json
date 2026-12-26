@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T19:13:04+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 15.5,
+ "model_calls": 4,
+ "usd": 0.0725,
+ "input_tokens": 26100,
+ "output_tokens": 1175,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. About the one-page written summary after the call: I checked with Noor, and we do not know whether one can be sent. I can't promise it, so please plan without it.\n\nFor the call, this Thursday is not free. The first free Thursday time is 14 January, 13:00-13:45 UTC (21 January, 14:00 UTC is also open). Would 14 January at 13:00 UTC work? I will book it as soon as you confirm.\n\nAlso, who is the colleague who decides, and would they like to join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants Thursday call; offered 2027-01-14T13:00Z, awaiting confirmation. Told summary after call not known (Noor refused apr-1)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that we do not know whether Noor can send a one-page summary after the call, and offered Thursday 14 January at 13:00 UTC, the first free Thursday. Her record stays at talking, with a note that we are waiting for her to confirm the time, and I asked who the colleague who decides is."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that we do not know whether Noor can send a one-page summary after the call, and offered Thursday 14 January at 13:00 UTC, the first free Thursday. Her record stays at talking, with a note that we are waiting for her to confirm the time, and I asked who the colleague who decides is."
+  }
+ ],
+ "stopped_by_policy": []
+}

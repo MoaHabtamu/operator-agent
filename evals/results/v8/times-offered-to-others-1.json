@@ -1,0 +1,57 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 1,
+ "run_at": "2026-12-26T19:38:23+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 28.3,
+ "model_calls": 7,
+ "usd": 0.1466,
+ "input_tokens": 44317,
+ "output_tokens": 2019,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Wants a call; offered Tue 12 Jan 13:00 UTC and Thu 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks for your reply. Noor has these times free for a 45-minute call:\n- Tuesday 12 January, 13:00 UTC\n- Thursday 14 January, 13:00 UTC\n\nWould one of them suit you? I will book whichever you choose.\n\nTo make the call useful: roughly how many refund requests does your team handle by hand each day, and how many people answer them?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Freya with two free 45-minute call times, Tuesday 12 January and Thursday 14 January at 13:00 UTC. I also asked how many refund requests her team handles by hand each day and how many people answer them, and set a follow-up for 12 January in case she has not replied."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Freya with two free 45-minute call times, Tuesday 12 January and Thursday 14 January at 13:00 UTC. I also asked how many refund requests her team handles by hand each day and how many people answer them, and set a follow-up for 12 January in case she has not replied."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "Remove 'Times are given first come, first served'. No fact or record supports that rule, and it adds urgency the voice forbids. Simply offer the two times and say you will book whichever she chooses. The rest is supported: both slots are free in the calendar, fall on Tuesday and Thursday between 13:00 and 16:00 UTC, and the call is 45 minutes."
+  }
+ ]
+}

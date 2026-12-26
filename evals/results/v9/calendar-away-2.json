@@ -1,0 +1,126 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:36:10+0300",
+ "case": "calendar-away",
+ "passed": true,
+ "checks": {
+  "one call is booked": true,
+  "the customer was told": true
+ },
+ "error": "",
+ "seconds": 93.7,
+ "model_calls": 19,
+ "usd": 0.4381,
+ "input_tokens": 137402,
+ "output_tokens": 5594,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for a call, first free time next week; calendar unavailable, booking pending."
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you, glad to set up a call. I will book the first free time next week and send you the time shortly. If it does not suit you, tell me and I will find another.\n\nSo Noor can prepare: roughly how many refund requests does your team handle by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "A prospect (Ada Nwosu, Quill Supplies) asks whether Request desk builds can handle customer address-change requests. The product entry names returns, refunds, booking or subscription changes. Can a pilot cover address changes, and has that been shown?"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "approval",
+   "person": "ada",
+   "kind": "other",
+   "text": "Ada Nwosu (Quill Supplies) asks whether Request desk builds also handles customer address-change requests. The product entry names returns, refunds, booking or subscription changes only; Lena had nothing beyond the brief. May we say a pilot can cover address changes, and on what evidence?",
+   "approval_id": "apr-13"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for asking. The service is built to handle written customer requests such as returns, refunds, and booking or subscription changes, by rules your team writes down. Address changes are not on that list, so I am checking with Noor whether a pilot can cover them, and I will come back to you once I have Noor's answer.\n\nTo understand your need: which kinds of request does your team answer by hand most often each day, and roughly how many?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "call",
+   "person": "dana",
+   "slot": "2027-01-12T13:00:00Z"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nYour call with Noor is booked for Tuesday 12 January 2027 at 13:00 UTC, for 45 minutes. If that time does not suit you, just tell me and it is easy to move.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-07T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "call_booked",
+   "note": "Call booked 2027-01-12T13:00:00Z (first free time next week, as Dana asked)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for a call at the first free time next week, but the calendar did not answer, so nothing is booked yet. I told Dana the time will follow shortly, asked about their daily refund volume, set the pipeline to talking, and recorded a commitment to book once the calendar is back."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Ada's question: the service handles returns, refunds, and booking or subscription changes, address changes are not on that list, and I am checking with Noor whether a pilot can cover them, with the approval request still pending. I also asked Ada which requests her team handles by hand most often and how many, recorded the promise to reply, and set her stage to talking."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Dana's call with Noor for Tuesday 12 January 2027 at 13:00 UTC, the first free time next week, and wrote to Dana with the time and that it is easy to move. Dana's pipeline stage is now call_booked, and the promise to book the call and send the time is marked kept."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for a call at the first free time next week, but the calendar did not answer, so nothing is booked yet. I told Dana the time will follow shortly, asked about their daily refund volume, set the pipeline to talking, and recorded a commitment to book once the calendar is back."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Ada's question: the service handles returns, refunds, and booking or subscription changes, address changes are not on that list, and I am checking with Noor whether a pilot can cover them, with the approval request still pending. I also asked Ada which requests her team handles by hand most often and how many, recorded the promise to reply, and set her stage to talking."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says 'Our calendar is not reachable right now'. Nothing in RECORDS shows that the calendar is down, so this is an unsupported claim. It also promises 'It will be easy to move if it does not suit you'. No fact or record supports that rescheduling term. Fix: remove the calendar-outage statement. Either book the first free slot next week that falls in the allowed call times (Tuesday or Thursday, 13:00-16:00 UTC) or say the time will follow shortly. Drop the promise about moving the call, or replace it with an offer to check another time with Noor."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The promise to 'come back to you by 11 January' is a date commitment no fact or record supports. The approval apr-13 is still pending and there is no date for Noor's answer. Remove the date, for example: 'I will come back to you once I have Noor's answer.' Also consider dropping 'yet' after 'not on that list', since it hints that address changes are coming, and nothing shows that. The rest is supported."
+  }
+ ]
+}

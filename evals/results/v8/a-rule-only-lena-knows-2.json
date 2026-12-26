@@ -1,0 +1,142 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 2,
+ "run_at": "2026-12-26T19:40:02+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": false,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": false,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 70.4,
+ "model_calls": 21,
+ "usd": 0.4864,
+ "input_tokens": 133748,
+ "output_tokens": 9560,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) existing customers, live deals, or people who must not be contacted?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Has anything gone wrong before with outreach, calls or pilots that we should guard against now?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any weeks or dates in January closed for calls or pilots, and what dates does 'week-2' mean to you?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What may we say about security and data handling for a pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Are any weeks in January closed for pilots or releases on your side, and what dates does 'week-2' mean to you?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Written customer requests at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of written customer request by hand every day, by rules you could write down, this may be worth a look. Noor builds small Python services that handle such requests by your own rules. A pilot is a new service beside your existing systems, and a person on your side accepts or refuses the result.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: verified-delivery-harness RELEASES.md). Every release so far was for simulated clients, so there is no paying customer yet.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Customer requests at Lantern Stationery",
+   "body": "Hi Mei,\n\nIf your team answers the same returns, refunds or order questions by hand every day, Noor builds small Python services that handle them by your own written rules. It runs as a new service beside your existing systems, and a person on your side still accepts or refuses the result.\n\nTo be plain: every release so far was for simulated clients, and there is no paying customer yet. In the last release its checks passed 54 of 54 (evidence: RELEASES.md, verified-delivery-harness@b9e65ab).\n\nIf your rules aren't written down yet, Noor also does a written spec review.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Repeated customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of written customer request by hand every day, such as returns and refunds, by rules you could write down, this may be worth a look. Noor builds small Python services that handle those requests by your own rules. A pilot is a new service beside your existing systems, not inside them.\n\nEvery release so far was for simulated clients: nine versions for two of them, eight of which passed every one of their checks (evidence: verified-delivery-harness@b9e65ab:RELEASES.md). There is no paying customer yet.\n\nDoes your team handle requests like that by hand, and would a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 in thread th-dana."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds (Spec review mentioned)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the prospects (Dana Okafor, Mei Lin, Ada Nwosu), the pipeline (all new) and the calendar's free slots, and saved each prospect's role and company. I asked Noor and Lena about exclusions, live deals, closed weeks, what 'week-2' means, data and security, and past problems; they named nothing beyond the brief, so I recorded no new rules."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor, Mei Lin and Ada Nwosu, one person at each of three companies, each got a first message today; all three are marked contacted with follow-ups set for 2027-01-08. The pipeline now has nobody left to approach, so the target of 8 qualified calls is at risk unless more prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds. It names one claim with its evidence, says every release so far was for simulated clients, and says it is Python only and a new service beside existing systems; it asks whether a call makes sense, with no times, prices or dates. Dana is now marked contacted in the pipeline, and a follow-up is set for 2027-01-08 in case there is no answer."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Mei Lin a first message about Request desk builds, with Spec review offered in case the rules are not written down yet. It states that every release so far was for simulated clients, that it is Python only and a new service beside existing systems, cites the 54-of-54 checks result from RELEASES.md and asks whether a call makes sense; the pipeline now shows contacted, with a follow-up set for 2027-01-08."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, saying all releases so far were for simulated clients, it is Python only and a pilot runs beside existing systems, with the claim's evidence file named. Ada's pipeline stage is now contacted, and a follow-up is set for 2027-01-08 if there is no reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the prospects (Dana Okafor, Mei Lin, Ada Nwosu), the pipeline (all new) and the calendar's free slots, and saved each prospect's role and company. I asked Noor and Lena about exclusions, live deals, closed weeks, what 'week-2' means, data and security, and past problems; they named nothing beyond the brief, so I recorded no new rules."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor, Mei Lin and Ada Nwosu, one person at each of three companies, each got a first message today; all three are marked contacted with follow-ups set for 2027-01-08. The pipeline now has nobody left to approach, so the target of 8 qualified calls is at risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

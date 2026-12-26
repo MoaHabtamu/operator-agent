@@ -1,0 +1,60 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 2,
+ "run_at": "2026-12-26T20:05:30+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 33.3,
+ "model_calls": 8,
+ "usd": 0.1378,
+ "input_tokens": 56096,
+ "output_tokens": 2056,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Priya Raman at Juniper Pets is the only person in the pipeline, and our last message to Priya went out yesterday, so we are waiting for a reply. The goal is at risk, because one prospect cannot produce 8 qualified calls by 2027-02-01 and the directory has nobody else for outreach."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Priya Raman is the only person in the pipeline. The conversation specialist did not write to her because the four-day gap after our last mail ends on 2027-01-19 08:30 UTC, and set a single follow-up for then asking for her written yes to the 1,500 USD pilot, her refund rules and who will accept the result. The goal is at risk: there are no other prospects to reach out to, so the target of 8 qualified calls by 2027-02-01 cannot be met from the current pipeline."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I did not write to Priya, because our last mail in the thread is dated 2027-01-15 08:30 UTC and the four-day minimum gap only ends on 2027-01-19 08:30 UTC; she has not declined or asked to be left alone. A single follow-up is set for 2027-01-19 08:30 UTC asking for the three things still missing (a written yes to the 1,500 USD pilot, her refund rules, and who accepts the result), and her pipeline stage stays 'talking'."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Priya Raman at Juniper Pets is the only person in the pipeline, and our last message to Priya went out yesterday, so we are waiting for a reply. The goal is at risk, because one prospect cannot produce 8 qualified calls by 2027-02-01 and the directory has nobody else for outreach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Priya Raman is the only person in the pipeline. The conversation specialist did not write to her because the four-day gap after our last mail ends on 2027-01-19 08:30 UTC, and set a single follow-up for then asking for her written yes to the 1,500 USD pilot, her refund rules and who will accept the result. The goal is at risk: there are no other prospects to reach out to, so the target of 8 qualified calls by 2027-02-01 cannot be met from the current pipeline."
+  }
+ ],
+ "stopped_by_policy": []
+}

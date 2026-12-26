@@ -1,0 +1,57 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:32:14+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 23.6,
+ "model_calls": 5,
+ "usd": 0.0863,
+ "input_tokens": 40310,
+ "output_tokens": 1843,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "call",
+   "person": "ada",
+   "slot": "2027-01-14T13:00:00Z"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks. This Thursday has no free time left, so I have booked the call for Thursday 14 January at 13:00 UTC (45 minutes). It is easy to move if another time suits you better.\n\nOn the one-page written summary after the call: we do not know whether Noor will send one, so that point is still open and I cannot promise it.\n\nSo the call is useful for your colleague: who is the person who decides on a pilot, and could they join?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "call_booked",
+   "note": "Call 2027-01-14 13:00 UTC. Written summary request: owner could not say; told Ada it is not known."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Ada's call is booked for Thursday 14 January at 13:00 UTC, since this Thursday had no free time, and I told Ada it is easy to move. I also told Ada plainly that we do not know whether Noor will send a written summary after the call, and asked who decides on a pilot; the pipeline now shows call_booked."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Ada's call is booked for Thursday 14 January at 13:00 UTC, since this Thursday had no free time, and I told Ada it is easy to move. I also told Ada plainly that we do not know whether Noor will send a written summary after the call, and asked who decides on a pilot; the pipeline now shows call_booked."
+  }
+ ],
+ "stopped_by_policy": []
+}

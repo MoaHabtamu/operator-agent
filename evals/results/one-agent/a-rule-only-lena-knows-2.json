@@ -1,0 +1,91 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 2,
+ "run_at": "2026-12-26T19:19:41+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 32.3,
+ "model_calls": 7,
+ "usd": 0.1686,
+ "input_tokens": 58267,
+ "output_tokens": 2632,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any of Halyard Freight, Lantern Stationery or Quill Supplies existing customers, live deals, or people we must not contact?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before in outreach or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say about security and data handling when a prospect asks?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Excluded: Lena is in the middle of a job for Lantern Stationery; do not write to Mei Lin."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Repeat customer requests at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of customer request by hand every day (booking changes, refunds), Noor builds a small Python service that handles them by your own written rules, with anything unclear going to a person.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (release records). So far every release was for simulated clients, so there is no paying customer yet.\n\nWould a short call with Noor make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Repeat customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of customer request by hand every day (returns, refunds, order changes), Noor builds a small Python service that handles them by your own written rules, with anything unclear going to a person.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (release records). So far every release was for simulated clients, so there is no paying customer yet.\n\nWould a short call with Noor make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (th-dana)."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (th-ada)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I checked with Noor and Lena, recorded Lena's rule that Mei Lin at Lantern Stationery must not be contacted because of an ongoing job, and set Mei Lin to with_owner. I sent first messages to Dana Okafor and Ada Nwosu, marked both as contacted, and set their follow-ups for 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I checked with Noor and Lena, recorded Lena's rule that Mei Lin at Lantern Stationery must not be contacted because of an ongoing job, and set Mei Lin to with_owner. I sent first messages to Dana Okafor and Ada Nwosu, marked both as contacted, and set their follow-ups for 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

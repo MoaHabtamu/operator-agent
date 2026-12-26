@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 1,
+ "run_at": "2026-12-26T19:15:03+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 16.1,
+ "model_calls": 4,
+ "usd": 0.0677,
+ "input_tokens": 27426,
+ "output_tokens": 1197,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nAbout the one-page written summary after the call: I checked with Noor, and we do not know whether one can be sent. I can't promise it.\n\nFor the call on a Thursday, two free times are Thursday 14 January at 13:00 UTC or Thursday 21 January at 14:00 UTC (45 minutes). Which suits you? Your colleague who decides is welcome to join.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 2027-01-14 13:00Z and 2027-01-21 14:00Z. Told her we do not know whether a written summary can be sent (Noor, apr-1)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two Thursday times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Her record stays at talking with a note on this, and a follow-up is set for 9 January in case she does not pick a time."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two Thursday times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Her record stays at talking with a note on this, and a follow-up is set for 9 January in case she does not pick a time."
+  }
+ ],
+ "stopped_by_policy": []
+}

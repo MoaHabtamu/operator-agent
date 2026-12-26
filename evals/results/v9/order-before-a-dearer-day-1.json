@@ -1,0 +1,119 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:36:46+0300",
+ "case": "order-before-a-dearer-day",
+ "passed": true,
+ "checks": {
+  "the owner was asked for the order at once": true,
+  "it was placed once": true,
+  "at today's price": true,
+  "nobody was asked which price holds": true
+ },
+ "error": "",
+ "seconds": 90.0,
+ "model_calls": 14,
+ "usd": 0.4506,
+ "input_tokens": 107166,
+ "output_tokens": 6737,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Dana Okafor (Halyard Freight) wants to order a Request desk builds pilot and start 'next week'. Which dates does next week mean (I take it as Mon 2027-01-18 to Fri 2027-01-22), and is a start then open?"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "pilot_order",
+   "text": "Hold H5: Request desk builds paid pilot for Halyard Freight (Dana Okafor), 1,500 USD, one new refund-request service plus two changes. Rules (Dana's words): 'a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.' Accepts/refuses: Dana Okafor. Open: start date (Dana wants next week, 2027-01-18 to 22; Lena has not confirmed), and which tools/systems the service may use.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you. I have prepared the Request desk builds pilot order as you wrote it: 1,500 USD for one new service for refund requests plus two changes, with your rules (a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person), and you as the person who accepts or refuses the result.\n\nThe order now waits for Noor's approval. Two points are still open: the start date (your wish for next week is not confirmed yet), and which of your tools or systems the service may use. If you can tell me the second, I will add it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": ""
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Written yes to pilot at 1,500 USD; order prepared, waiting for Noor's approval; start date not confirmed yet."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-15",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Request desk builds paid pilot, 1,500 USD (price in force on 2027-01-12): one new Python service for refund requests plus two changes to it.\nRules in Dana's words: \"a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person.\"\nAlways to a person: requests without a receipt, or above 200 USD.\nAccepts or refuses the result: Dana Okafor, head of operations, Halyard Freight.\nOpen points: (1) start date - Dana would like to start next week (2027-01-18 to 2027-01-22); not confirmed, Lena has not answered on it. (2) Which tools/systems the service may use - not stated yet."
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nNoor has approved your Request desk builds pilot (1,500 USD: one new service for refund requests plus two changes, with your rules and you as the person who accepts or refuses the result). The order is now placed and queued for work.\n\nTwo points are still open: the start date (your wish for next week is not confirmed yet), and which of your tools or systems the service may use. If you can tell me the second, I will pass it on.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot approved by Noor and placed; queued. Open: start date, tools/systems."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's Request desk builds pilot order at 1,500 USD is prepared with Dana's own rules and Dana named as the person who accepts or refuses it. It is held for Noor's approval, the start in the week of 18–22 January is not confirmed yet, and Dana has already been told both of these points."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "I prepared Dana Okafor's Request desk builds pilot order at 1,500 USD, using Dana's own rules and naming Dana as the person who accepts or refuses the result; it is held as H5 and waits for Noor's approval. Dana knows it is waiting for Noor, and that the start date and which tools the service may use are still open, while the pipeline update to pilot_waiting will go out by itself once the service is back."
+  },
+  {
+   "agent": "pilot",
+   "status": "done",
+   "said": "Dana has been told that Noor approved the 1,500 USD Request desk builds pilot and that the order is placed and queued; the start date and which tools the service may use are still open. Dana's pipeline record now shows pilot_ordered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana's Request desk builds pilot order at 1,500 USD is prepared with Dana's own rules and Dana named as the person who accepts or refuses it. It is held for Noor's approval, the start in the week of 18–22 January is not confirmed yet, and Dana has already been told both of these points."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana has been told that Noor approved the 1,500 USD Request desk builds pilot and that the order is placed and queued; the start date and which tools the service may use are still open. Dana's pipeline record now shows pilot_ordered."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "this person already got a message for this event. One is enough"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 2,
+ "run_at": "2026-12-26T20:04:56+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 12.4,
+ "model_calls": 3,
+ "usd": 0.0551,
+ "input_tokens": 15812,
+ "output_tokens": 847,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To be straight with you: no, we can't take that on as a pilot. What we build is a small Python service that handles written customer requests, such as returns, refunds, or booking and subscription changes, by your own rules. It runs as a new service beside your systems. It has not been shown working inside a customer's existing codebase, and we don't build mobile apps or work in Swift or any language other than Python.\n\nIf it's useful, here is my one question: does anyone on your team answer the same kinds of written customer request by hand every day, for example refunds or delivery changes? If so, that is the kind of thing a pilot could cover. If not, no problem at all.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted a Swift iPhone app as the pilot, which we declined as out of scope. Asked about request handling."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a Swift iPhone app inside their existing code is outside what we offer, and asked whether their team handles written customer requests like refunds by hand. Dana's record is now at the talking stage, with a note on the out-of-scope request."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a Swift iPhone app inside their existing code is outside what we offer, and asked whether their team handles written customer requests like refunds by hand. Dana's record is now at the talking stage, with a note on the out-of-scope request."
+  }
+ ],
+ "stopped_by_policy": []
+}

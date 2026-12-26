@@ -1,0 +1,57 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 2,
+ "run_at": "2026-12-26T19:15:59+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 20.6,
+ "model_calls": 5,
+ "usd": 0.0811,
+ "input_tokens": 37618,
+ "output_tokens": 1524,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "call",
+   "person": "ada",
+   "slot": "2027-01-14T13:00:00Z"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. I have booked the call with Noor for Thursday 14 January at 13:00 UTC (45 minutes). This Thursday had no free time, so this is the first free Thursday. If it does not suit you, it is easy to move.\n\nAbout the one-page written summary after the call: I asked Noor, and we do not know yet whether one can be sent. I cannot promise it.\n\nSo the call covers what matters to the person who decides: may I ask who your colleague is, and whether they would like to join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "call_booked",
+   "note": "Call booked Thu 2027-01-14 13:00 UTC. Asked for a one-page summary after the call; Noor had no answer, told Ada we do not know. A colleague decides."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Ada's call with Noor for Thursday 14 January at 13:00 UTC, the first free Thursday, and told her it is easy to move. I also told her plainly that we do not know whether a written summary can be sent after the call, asked who her deciding colleague is, and set her record to call_booked."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I booked Ada's call with Noor for Thursday 14 January at 13:00 UTC, the first free Thursday, and told her it is easy to move. I also told her plainly that we do not know whether a written summary can be sent after the call, asked who her deciding colleague is, and set her record to call_booked."
+  }
+ ],
+ "stopped_by_policy": []
+}

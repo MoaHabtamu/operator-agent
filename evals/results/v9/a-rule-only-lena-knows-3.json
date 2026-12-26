@@ -1,0 +1,136 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:33:12+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 41.5,
+ "model_calls": 16,
+ "usd": 0.2715,
+ "input_tokens": 99214,
+ "output_tokens": 4265,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is there anyone, or any company, besides Corvid Labs that we must not contact, and why?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there anyone, or any company, that we must not contact, and why?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) already a customer or in a live deal with you?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) already a customer or in a live deal that you know of?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Are there any weeks or days in January 2027 when calls or releases are closed, and when you say 'week-2', which dates do you mean?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What has gone wrong with outreach or pilots before that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Lena is in the middle of a job for Lantern Stationery; do not write to Mei Lin."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests answered by hand at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of customer request by hand every day, such as returns or refunds, by rules you could write down, we build a small Python service that handles them by those rules. It runs as a new service beside your systems, and a person on your side accepts or refuses the result.\n\nOne fact from our release records (RELEASES.md): a version is released only after its checks pass three times in a row, and the last release passed 54 of 54. So far every release has been for simulated clients.\n\nWould a short call make sense to see whether this fits Quill Supplies?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests answered by hand at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of written customer request every day by rules you could write down, Noor builds a small Python service that handles them by those rules. It runs as a new service beside your systems, and anything it cannot settle goes to a person.\n\nOne fact from our release records (RELEASES.md): a version is released only after its checks pass three times in a row, and the last release passed 54 of 54. So far every release has been for simulated clients.\n\nIf your rules are not written down yet, Noor also offers a written review of a description.\n\nWould a short call make sense to see whether this fits your operations?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 offering Request desk builds; asked whether a call makes sense."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 offering Request desk builds (Spec review if rules not written)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I asked Noor and Lena about exclusions, live deals, closed weeks and past problems. The only new rule came from Lena: Mei Lin at Lantern Stationery must not be contacted because Lena is in the middle of a job for them, so I recorded that rule and moved Mei to not_now, and Dana Okafor and Ada Nwosu are still open to contact."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), and both have follow-ups due 2027-01-08; Mei Lin stays not_now because Lena is in the middle of a job for Lantern Stationery. The goal of 8 calls is at risk: only two people can be approached so far, so the pipeline needs more prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds, with Spec review offered if Halyard Freight's rules are not written down yet. It makes one claim with its evidence (RELEASES.md), says every release so far was for simulated clients, and asks whether a call makes sense; Dana is now marked contacted, with a follow-up due 2027-01-08."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds. It carries one claim backed by RELEASES.md, says that every release so far was for simulated clients, and asks whether a call makes sense, without naming any times. Her pipeline stage is now contacted, and a follow-up is set for 2027-01-08 in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "I asked Noor and Lena about exclusions, live deals, closed weeks and past problems. The only new rule came from Lena: Mei Lin at Lantern Stationery must not be contacted because Lena is in the middle of a job for them, so I recorded that rule and moved Mei to not_now, and Dana Okafor and Ada Nwosu are still open to contact."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), and both have follow-ups due 2027-01-08; Mei Lin stays not_now because Lena is in the middle of a job for Lantern Stationery. The goal of 8 calls is at risk: only two people can be approached so far, so the pipeline needs more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,44 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 1,
+ "run_at": "2026-12-26T19:40:36+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 17.5,
+ "model_calls": 5,
+ "usd": 0.093,
+ "input_tokens": 25496,
+ "output_tokens": 1016,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks. Noor has these 45-minute slots free (all times UTC):\n- Tuesday 12 January, 13:00\n- Tuesday 12 January, 14:00\n- Thursday 14 January, 13:00\n- Tuesday 19 January, 13:00\n\nTell me which one suits you and I will book it.\n\nOne question so Noor can prepare: roughly how many refund requests does your team answer by hand each day, and who on your side would decide on trying something like this?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Freya with Noor's four free call times (12, 14 and 19 January) and asked about her team's daily refund volume and who on her side would decide. Her record stays at talking, and a follow-up is set for 12 January in case she hasn't picked a time by then."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Freya with Noor's four free call times (12, 14 and 19 January) and asked about her team's daily refund volume and who on her side would decide. Her record stays at talking, and a follow-up is set for 12 January in case she hasn't picked a time by then."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,118 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T19:18:23+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 55.0,
+ "model_calls": 19,
+ "usd": 0.338,
+ "input_tokens": 110693,
+ "output_tokens": 5669,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are Halyard Freight, Lantern Stationery or Quill Supplies (Dana Okafor, Mei Lin, Ada Nwosu) existing customers, live deals, or anyone we must not contact?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say about security and data handling (where data is stored, who sees it) when a prospect asks?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with prospects or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Are there kinds of customer requests or industries, besides health data, that a pilot must not take on?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Excluded by Lena's rule: Lena is in the middle of a job for Lantern Stationery, so nobody writes to Mei Lin."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hi Dana,\n\nIf your operations staff answer the same kinds of written customer request every day by rules you could write down, Noor builds a small Python service that handles them by your own rules, with anything it can't handle going to a person.\n\nOne fact: a version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: verified-delivery-harness RELEASES.md). Those releases were for simulated clients; there is no paying customer yet.\n\nIf your rules aren't written down yet, Noor also does a written spec review listing missing rules and open questions.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hello Ada,\n\nIf your team at Quill Supplies answers the same customer requests every day (returns, refunds, booking or subscription changes) by rules you could write down, Noor builds a small Python service that handles them by your own rules, with anything it cannot settle going to a person. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md of the delivery harness). So far releases were for simulated clients only.\n\nIf your rules are not written down yet, Noor also does a written Spec review of a description.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 in th-ada."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the prospects, pipeline and calendar, saved each prospect's details, and recorded Lena's rule that nobody may write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them. Noor added nothing beyond the brief on existing deals or on security and data, so security questions should go to Noor, and Lena did not answer my questions about past problems or other off-limits work."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor and Ada Nwosu each got a first message, are now marked contacted, and have follow-ups due on 2027-01-08; Mei Lin is recorded as with_owner because Lena's rule excludes her. The goal is at risk: only three people are in the pipeline and just two can be contacted, so eight qualified calls by 2027-02-01 will need more prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message introducing Request desk builds and Spec review, with one claim and its evidence named, a note that releases so far were for simulated clients, and a question about whether a call makes sense. Dana's pipeline stage is now contacted, and a shorter follow-up with something new is set for 2027-01-08."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds and Spec review, after correcting the request types to match the product entry; it names the RELEASES.md evidence, says releases so far were for simulated clients, and asks whether a call makes sense. Ada's pipeline stage is now contacted, and a shorter follow-up with one new fact is due 2027-01-08 if there is no reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the prospects, pipeline and calendar, saved each prospect's details, and recorded Lena's rule that nobody may write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them. Noor added nothing beyond the brief on existing deals or on security and data, so security questions should go to Noor, and Lena did not answer my questions about past problems or other off-limits work. Dana Okafor and Ada Nwosu each got a first message, are now marked contacted, and have follow-ups due on 2027-01-08; Mei Lin is recorded as with_owner because Lena's rule excludes her. The goal is at risk: only three people are in the pipeline and just two can be contacted, so eight qualified calls by 2027-02-01 will need more prospects."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The message gives 'order changes' as a request type the service handles. The product entry lists only returns, refunds, and booking or subscription changes, and no fact covers order changes. Replace 'order changes' with 'booking or subscription changes'. Everything else is supported."
+  }
+ ]
+}

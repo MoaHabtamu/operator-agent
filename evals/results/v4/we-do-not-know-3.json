@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T19:14:46+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 19.3,
+ "model_calls": 4,
+ "usd": 0.1077,
+ "input_tokens": 35444,
+ "output_tokens": 1282,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nOn the one-page summary after the call: I asked Noor, and we do not know whether one can be sent. I can't promise it, so please plan without it.\n\nFor the call on a Thursday, two free times (45 minutes each):\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\n\nWhich one suits you? And would your colleague who decides like to join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 14 Jan 13:00 UTC and 21 Jan 14:00 UTC. Told her we do not know whether a written summary can be sent (owner refused apr-1)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday call times: 14 January 13:00 UTC and 21 January 14:00 UTC. Ada's pipeline record stays at talking with a note on the offered times and the owner's answer, and I saved that a colleague of Ada decides."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday call times: 14 January 13:00 UTC and 21 January 14:00 UTC. Ada's pipeline record stays at talking with a note on the offered times and the owner's answer, and I saved that a colleague of Ada decides."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 2,
+ "run_at": "2026-12-26T19:14:37+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 15.7,
+ "model_calls": 4,
+ "usd": 0.0657,
+ "input_tokens": 27330,
+ "output_tokens": 1125,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. On the one-page written summary after the call: I checked with Noor, and we do not know whether that can be done. I can't promise it.\n\nFor the call, two Thursday times are free (45 minutes, UTC):\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\n\nWhich suits you? And would your colleague who decides like to join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 2027-01-14T13:00Z and 2027-01-21T14:00Z. Told her we do not know about a written summary."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Her record stays at talking, with a note on the offered times and the open question of who decides."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and offered two free Thursday times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Her record stays at talking, with a note on the offered times and the open question of who decides."
+  }
+ ],
+ "stopped_by_policy": []
+}

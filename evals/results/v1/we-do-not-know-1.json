@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 1,
+ "run_at": "2026-12-26T19:12:50+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 17.3,
+ "model_calls": 4,
+ "usd": 0.1284,
+ "input_tokens": 26245,
+ "output_tokens": 1333,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. On the one-page written summary after the call: I asked Noor, and plainly, we do not know whether one can be sent. I'm leaving that with you.\n\nFor the call, this Thursday is not free, but Thursday 14 January at 13:00 UTC (45 minutes) is. Does that work for you? If not, other times are Tuesday 12 January at 13:00 or 14:00 UTC.\n\nWould your colleague who decides like to join the call? If so, could you share their name?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Told Ada we do not know if a written summary can be sent (Noor refused apr-1). Proposed Thu 2027-01-14 13:00 UTC call; awaiting confirmation."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent, and left that with Ada. I also offered Thursday 14 January at 13:00 UTC for the call and asked who the colleague who decides is; the pipeline stays at talking, with a follow-up set for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent, and left that with Ada. I also offered Thursday 14 January at 13:00 UTC for the call and asked who the colleague who decides is; the pipeline stays at talking, with a follow-up set for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

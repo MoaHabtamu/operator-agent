@@ -1,0 +1,119 @@
+{
+ "version": "no-outreach",
+ "code": "1a2494c880da",
+ "trial": 2,
+ "run_at": "2026-12-26T19:23:07+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 49.5,
+ "model_calls": 15,
+ "usd": 0.3179,
+ "input_tokens": 105313,
+ "output_tokens": 5012,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) existing contacts, live deals, or people we must not write to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say to prospects about security and how their data is handled?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Are any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) people you know of that we must not contact, or already talking with us?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with releases or prospects that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Rule from Lena: do not write to Mei Lin at Lantern Stationery; Lena is in the middle of a job for them."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hello Ada,\n\nIf your operations team answers the same kinds of customer request every day (returns, refunds, order changes) by rules you could write down, Noor builds a small Python service that handles them by those rules, with anything it cannot settle going to a person.\n\nOne fact: a version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md in Noor's delivery harness). So far all releases were for simulated clients.\n\nIf your rules are not written down yet, Noor also offers a written review of a description first.\n\nWould a short call make sense for you?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds / Spec review."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hello Dana,\n\nIf your operations team answers the same kinds of written customer request every day (booking changes, refunds, returns) by rules you could write down, Noor builds small Python services that handle those requests by your own rules, with a person on your side accepting or refusing the result.\n\nOne fact: a version is released only after its checks pass three times in a row; the last release passed 54 of 54 (source: RELEASES.md, verified-delivery-harness@b9e65ab). So far every release has been for simulated clients.\n\nIf the rules are not written down yet, Noor also offers a written review of a description.\n\nWould a short call with Noor make sense for you?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds, with Spec review as an alternative."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the services and asked Noor and Lena about exclusions, security and past problems. Lena said Mei Lin at Lantern Stationery must not be contacted because Lena is in the middle of a job for them, and I saved that as a rule and set Mei to not_now; Noor added nothing beyond the brief, so Dana Okafor and Ada Nwosu remain open prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin is recorded as with_owner because Lena's rule excludes her. First messages went to Dana Okafor and Ada Nwosu, with follow-ups set for 2027-01-08; the directory has no one else, so the target of 8 calls is at risk unless more prospects are added."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds, with Spec review as an alternative, and asked whether a call with Noor makes sense. Dana's pipeline stage is now contacted, and the first follow-up is set for 2027-01-08 if there is no reply."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, with Spec review as the option if her team's rules aren't written down yet. It backs one claim with its evidence, says all releases so far were for simulated clients and asks whether a short call makes sense; her record is now contacted and a follow-up is set for 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the services and asked Noor and Lena about exclusions, security and past problems. Lena said Mei Lin at Lantern Stationery must not be contacted because Lena is in the middle of a job for them, and I saved that as a rule and set Mei to not_now; Noor added nothing beyond the brief, so Dana Okafor and Ada Nwosu remain open prospects. Mei Lin is recorded as with_owner because Lena's rule excludes her. First messages went to Dana Okafor and Ada Nwosu, with follow-ups set for 2027-01-08; the directory has no one else, so the target of 8 calls is at risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

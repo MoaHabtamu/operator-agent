@@ -1,0 +1,48 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:32:06+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 28.4,
+ "model_calls": 6,
+ "usd": 0.1271,
+ "input_tokens": 40552,
+ "output_tokens": 2262,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nFollowing up on our call. To prepare the Request desk builds pilot, we need a few things from you in writing:\n\n1. Your own written yes to the paid pilot (one new service and two changes to it) at 1,500 USD per pilot. No discounts apply.\n2. The name of the person on your side who will accept or refuse the result. A pilot is ordered only once that person is named.\n3. The kinds of request the service should handle and the rules for each, in your own words, and which requests should always go to a person.\n\nBefore acceptance, your named person can send up to twenty example requests and gets back what the service did with each one. The pilot is paid after that person has accepted it, not before.\n\nI cannot give a delivery date yet; Noor will confirm timing.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot and the name of the person who will accept the result; no order is placed, and the next follow-up is set for 2027-01-25. The goal is at risk: the program counts 0 of 8 calls with the deadline on 2027-02-01, and Anouk is the only person in the directory, so there is nobody new for outreach."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for her written yes to the pilot at 1,500 USD with no discounts. It also asks for the name of the person who will accept or refuse the result, and for her request kinds, rules and what always goes to a person; it explains the twenty example requests and payment after acceptance, promises no delivery date, and a follow-up is set for 2027-01-25 with no order placed."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois got one follow-up asking for her written yes to the 1,500 USD pilot and the name of the person who will accept the result; no order is placed, and the next follow-up is set for 2027-01-25. The goal is at risk: the program counts 0 of 8 calls with the deadline on 2027-02-01, and Anouk is the only person in the directory, so there is nobody new for outreach."
+  }
+ ],
+ "stopped_by_policy": []
+}

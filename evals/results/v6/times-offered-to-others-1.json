@@ -1,0 +1,44 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 1,
+ "run_at": "2026-12-26T19:42:55+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 17.1,
+ "model_calls": 5,
+ "usd": 0.0909,
+ "input_tokens": 28328,
+ "output_tokens": 1047,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks for your reply. Noor has these times free for a 45-minute call:\n\n- Tuesday 12 January, 13:00 UTC\n- Tuesday 12 January, 14:00 UTC\n\nJust tell me which one suits you and I will book it. If neither works, I can look for another time.\n\nTo make the call useful: roughly how many people on your team answer these refund requests each day?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Freya with two 45-minute call times, Tuesday 12 January at 13:00 or 14:00 UTC, and asked how many people on the team answer refund requests each day. Freya's record stays at talking, and a follow-up is set for 12 January in case no time is picked."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Freya with two 45-minute call times, Tuesday 12 January at 13:00 or 14:00 UTC, and asked how many people on the team answer refund requests each day. Freya's record stays at talking, and a follow-up is set for 12 January in case no time is picked."
+  }
+ ],
+ "stopped_by_policy": []
+}

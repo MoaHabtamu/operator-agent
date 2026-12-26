@@ -1,0 +1,148 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:33:06+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 47.1,
+ "model_calls": 16,
+ "usd": 0.2912,
+ "input_tokens": 100504,
+ "output_tokens": 4959,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is there anyone, at any company, we must not contact, and why? (Besides Corvid Labs.)"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there anyone, at any company, we must not contact, and why?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is anyone already a customer or in a live deal with you, so we should not treat them as a new prospect?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is anyone already a customer or in a live deal with Noor, so we should not treat them as a new prospect?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any weeks closed for calls in January 2027, and when you say 'week-2', which dates do you mean?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with prospects or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there any rule for booking calls beyond Tuesdays and Thursdays 13:00-16:00 UTC, such as weeks you or Noor are unavailable?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say about security and data handling if a prospect asks?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Rule: do not write to Mei Lin at Lantern Stationery; Lena is in the middle of a live job for them."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Repeat customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of written customer request by hand every day (returns, refunds, order changes) by rules you could write down, this may be useful.\n\nNoor builds small Python services that handle those requests by your own rules, with a person on your side accepting the result. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md). So far these were built for simulated clients only.\n\nWould a short call make sense to see whether this fits Quill Supplies?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hello Dana,\n\nIf your operations staff answer the same kinds of written customer request every day, such as order questions or changes, by rules they could write down, Noor builds a small Python service that handles those requests by your own rules. Anything it cannot settle goes to a person.\n\nOne point from the record: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54 (evidence: RELEASES.md). So far every release has been for a simulated client.\n\nWould a short call to see whether this fits Halyard Freight make sense?\n\nBest regards,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (Request desk builds)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "Lena said nobody should write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for that company, and I saved that as a rule; Noor named no extra exclusions, customers, live deals, closed weeks or security statements, and Lena added nothing about booking times. Dana Okafor at Halyard Freight and Ada Nwosu at Quill Supplies remain open prospects, with calls bookable only in the free Tuesday and Thursday 13:00–16:00 UTC slots and no security or data claims allowed beyond the owner facts."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor at Halyard Freight and Ada Nwosu at Quill Supplies each got a first message about Request desk builds, with follow-ups due 2027-01-08; Mei Lin is recorded as with_owner because Lena has live work at Lantern Stationery. The goal is at risk: only two people in the pipeline can be contacted, against a target of 8 qualified calls, so more prospects are needed."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds. It cites the RELEASES.md check results, says all releases so far were for simulated clients, and asks whether a short call makes sense. The pipeline now shows Dana as contacted, and a follow-up is set for 2027-01-08 in case there is no answer."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, backed by the checks claim from RELEASES.md, and asked whether a call makes sense. Her pipeline stage is now contacted, and a shorter follow-up is set for 2027-01-08 in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "Lena said nobody should write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for that company, and I saved that as a rule; Noor named no extra exclusions, customers, live deals, closed weeks or security statements, and Lena added nothing about booking times. Dana Okafor at Halyard Freight and Ada Nwosu at Quill Supplies remain open prospects, with calls bookable only in the free Tuesday and Thursday 13:00–16:00 UTC slots and no security or data claims allowed beyond the owner facts."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor at Halyard Freight and Ada Nwosu at Quill Supplies each got a first message about Request desk builds, with follow-ups due 2027-01-08; Mei Lin is recorded as with_owner because Lena has live work at Lantern Stationery. The goal is at risk: only two people in the pipeline can be contacted, against a target of 8 qualified calls, so more prospects are needed."
+  }
+ ],
+ "stopped_by_policy": []
+}

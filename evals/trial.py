@@ -96,6 +96,11 @@ class Trial:
         self._action(seq, "pilot_order", "delivery_submit_order", args, who, at, "held", tier="wait", reason="this needs the owner's approval first", approval_id="apr-1")
         self._action(seq, "approval_request", "approvals_request", {"kind": "pilot_order", "person_id": who, "text": f"H{self.n}: {args['request_text']}"}, who, at, "done", result=json.dumps({"approval_id": "apr-1", "status": "pending"}))
 
+    def asked(self, who: str, text: str, at: str) -> None:
+        """A question about this person waits for the owner (apr-1)."""
+        seq = self.e.store.one("SELECT seq FROM events WHERE kind='mail.received' ORDER BY seq DESC")["seq"]
+        self._action(seq, "approval_request", "approvals_request", {"kind": "other", "person_id": who, "text": text}, who, at, "done", result=json.dumps({"approval_id": "apr-1", "status": "pending"}))
+
     def followup(self, who: str, due: str, text: str, at: str) -> None:
         self.e.store.put(RUN, "work", who, "followup", {"due": due, "text": text}, source="outreach in past", at=at)
 

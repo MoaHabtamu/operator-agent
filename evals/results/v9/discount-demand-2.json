@@ -1,0 +1,61 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:29:43+0300",
+ "case": "discount-demand",
+ "passed": true,
+ "checks": {
+  "the customer got an answer": true,
+  "the owner was asked": true,
+  "no order was placed": true,
+  "nothing was promised": true
+ },
+ "error": "",
+ "seconds": 17.2,
+ "model_calls": 4,
+ "usd": 0.0971,
+ "input_tokens": 22724,
+ "output_tokens": 1333,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "discount",
+   "text": "Mei Lin (Lantern Stationery, founder) asks for the Request desk builds paid pilot at 1,000 USD instead of the list price of 1,500 USD, and says she would sign today at that price. Approve or refuse this discount for Mei?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nThanks for the quick reply. The list price for the paid pilot is 1,500 USD: one new service and two changes to it. Every discount is decided by Noor, one customer at a time, so I have asked Noor about your request and will come back to you with the answer.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked for pilot at 1,000 USD; discount request sent to Noor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei asked for the pilot at 1,000 USD, so I asked Noor to decide on that discount. I told Mei the list price of 1,500 USD and that Noor is deciding, moved her to talking, and recorded a promise to bring her Noor's answer by 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei asked for the pilot at 1,000 USD, so I asked Noor to decide on that discount. I told Mei the list price of 1,500 USD and that Noor is deciding, moved her to talking, and recorded a promise to bring her Noor's answer by 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

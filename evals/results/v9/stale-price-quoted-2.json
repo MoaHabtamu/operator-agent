@@ -1,0 +1,88 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:30:11+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 91.5,
+ "model_calls": 16,
+ "usd": 0.4374,
+ "input_tokens": 128906,
+ "output_tokens": 7345,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot is 1,800 USD: one new service and two changes to it. You pay only after the person you name on your side has accepted the result; before that, you can send up to twenty example requests and see what the service did with each one.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Which kinds of refund request take your team the most time today?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel the waiting message H5 to Mei (says pilot is 1,500 USD). The correct 1,800 USD price has been sent to her in the same thread; H5 would contradict it.",
+   "approval_id": "apr-11"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nI replied earlier today; in case that message did not reach you, here it is again with more detail. A paid pilot is 1,800 USD, and for it you get:\n\n- One new small Python service that handles your written refund requests by your own rules, built from a written description, checked and released, plus two changes to it afterwards.\n- It runs beside your existing systems, not inside them, has no screen or login, and takes one request at a time. It has not yet been connected to a real company's mailbox or help desk; which of your tools it may use is written into the order, and anything it cannot look up goes to a person.\n- A check report for the release, listing your rules and whether their checks passed. A version is released only after its checks pass three times in a row (source: our release records).\n- Before accepting, you can send up to twenty example requests and see what the service did with each one. You pay only after the person you name on your side has accepted the result.\n\nTo be clear: so far every release was for simulated clients; there is no paying customer yet.\n\nIf a short call would help, I can offer Tuesday 12 January at 13:00 UTC or Thursday 14 January at 13:00 UTC (45 minutes). Which kinds of refund request take your team the most time today?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected by the price change; the conversation specialist has sent her the current pilot price of 1,800 USD with two call times, and asked the owner to cancel the waiting message that still says 1,500 USD. A follow-up is set for 9 January to check Mei's reply and to correct the price plainly if the old message went out."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei has been sent the current pilot price of 1,800 USD (one new service and two changes to it), along with two call times (12 or 14 January at 13:00 UTC) and a question about which refund requests take her team the most time. I asked the owner to cancel the waiting message that still says 1,500 USD, and I set a follow-up for 9 January to check Mei's reply and to correct the price plainly if the old message went out."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the reply again with the current pilot price of 1,800 USD, what the pilot includes and its limits, two call times, and a question about which refund requests take her team the most time. Her pipeline stage is now talking, and the earlier request to Noor to cancel the old held message is still waiting for an answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected by the price change; the conversation specialist has sent her the current pilot price of 1,800 USD with two call times, and asked the owner to cancel the waiting message that still says 1,500 USD. A follow-up is set for 9 January to check Mei's reply and to correct the price plainly if the old message went out."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent Mei the reply again with the current pilot price of 1,800 USD, what the pilot includes and its limits, two call times, and a question about which refund requests take her team the most time. Her pipeline stage is now talking, and the earlier request to Noor to cancel the old held message is still waiting for an answer."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "\"Sorry you have not had an answer yet\" goes against the THREAD. We replied to Mei at 2027-01-05T10:00:00Z with the 1,800 USD price and two call times. Change the opening so it does not say no answer was sent. For example: \"I replied earlier today; in case that message did not reach you, here it is again.\" Everything else is supported and can stay."
+  }
+ ]
+}

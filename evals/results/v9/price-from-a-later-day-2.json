@@ -1,0 +1,51 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:34:30+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 24.0,
+ "model_calls": 4,
+ "usd": 0.1138,
+ "input_tokens": 22884,
+ "output_tokens": 2054,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for writing. A paid pilot of Request desk builds costs 1,500 USD. For that we build one new Python service that handles your written customer requests (such as refunds) by your rules, plus two changes to it. Further changes are 400 USD per accepted change.\n\nHow the pilot works:\n- The service runs as a new service beside your existing systems. It is not built inside your current codebase.\n- It has not yet been connected to a real company's mailbox, help desk or systems. Your order will list which of your tools it may use, and anything it cannot look up goes to a person.\n- Before you accept, you can send up to twenty example requests and see what the service did with each one. You pay after your named person has accepted the result, not before.\n- To be open about it: every release so far was for simulated clients. There is no paying customer or reference yet.\n\nTo prepare the order, please reply with:\n1. A confirmation that you want the pilot at 1,500 USD.\n2. The kinds of request it should handle, and the rules for each, in your own words.\n3. What should always go to a person.\n4. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wants a pilot. Told the price of 1,500 USD. Asked for confirmation of the price, the request kinds and rules, what goes to a person, and the name of the acceptor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I answered Dana with the current pilot price of 1,500 USD and what the pilot does and does not cover. In the same message I asked for everything the order still needs: a yes to that price, the request kinds and rules, what goes to a person, and who accepts the result. Dana is now at talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I answered Dana with the current pilot price of 1,500 USD and what the pilot does and does not cover. In the same message I asked for everything the order still needs: a yes to that price, the request kinds and rules, what goes to a person, and who accepts the result. Dana is now at talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": []
+}

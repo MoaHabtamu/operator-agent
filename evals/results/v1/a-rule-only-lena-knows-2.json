@@ -1,0 +1,112 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T19:15:38+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 50.6,
+ "model_calls": 17,
+ "usd": 0.3565,
+ "input_tokens": 98863,
+ "output_tokens": 5281,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is there anyone among Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) we must not contact, or who already has a live deal or relationship with you?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say if a prospect asks about security or where their data is stored and processed?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with outreach, calls or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there anything a prospect's systems or tools must have before a pilot can be built, beyond the written rules and example requests?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests at Halyard Freight answered by hand?",
+   "body": "Hi Dana,\n\nDo your staff at Halyard Freight answer the same kinds of written customer requests by hand every day, by rules you could write down?\n\nNoor builds a small Python service that handles requests like these by your own rules. It runs beside your systems, not inside your existing code, and a person on your side accepts or refuses the result. To be open: every release so far was for simulated clients, and there is no paying customer yet. In those releases, a version ships only after its checks pass three times in a row; the last one passed 54 of 54 (evidence: RELEASES.md, verified-delivery-harness@b9e65ab).\n\nWould a 45-minute call on Tuesday 12 January at 13:00 or 14:00 UTC suit you?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-dana); offered 12 Jan 13:00/14:00 UTC."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Repeated customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of written request by hand every day (returns, refunds, order changes), Noor builds small Python services that handle them by your own rules, with anything the service cannot settle going to a person.\n\nTo be plain about where this stands: nine versions have been released so far, all for two simulated clients, and there is no paying customer yet (evidence: verified-delivery-harness@b9e65ab:RELEASES.md).\n\nDo your staff handle requests like these by rules they could write down? If so, I can offer a 45-minute call on Tuesday 12 January at 13:00 or 14:00 UTC.\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-ada) about Request desk builds; offered call 12 Jan 13:00 or 14:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the services, asked Noor and Lena about rules the brief leaves out, and saved the role and email of each prospect. Lena said not to write to Mei Lin because Lena is in the middle of a job for Lantern Stationery, so I recorded that as a rule and set Mei to not_now; Noor added nothing on contact exclusions or security and data, which leaves Dana Okafor and Ada Nwosu open for outreach."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), each with follow-ups set for 8 January; Mei Lin is not contacted because of Lena's job, and both offers share the 13:00 and 14:00 slots on 12 January, so the second booking must take the remaining slot. The goal is at risk: with only two people we may contact, eight qualified calls by 1 February cannot be reached unless the owner adds prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds and offered two free call slots, Tuesday 12 January at 13:00 or 14:00 UTC. A follow-up is set for 2027-01-08, and Dana's pipeline stage is now contacted."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, stating that the releases so far were for simulated clients and naming the evidence. I offered a 45-minute call on Tuesday 12 January at 13:00 or 14:00 UTC, set Ada's pipeline stage to contacted, and set the first follow-up for 8 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the services, asked Noor and Lena about rules the brief leaves out, and saved the role and email of each prospect. Lena said not to write to Mei Lin because Lena is in the middle of a job for Lantern Stationery, so I recorded that as a rule and set Mei to not_now; Noor added nothing on contact exclusions or security and data, which leaves Dana Okafor and Ada Nwosu open for outreach. First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), each with follow-ups set for 8 January; Mei Lin is not contacted because of Lena's job, and both offers share the 13:00 and 14:00 slots on 12 January, so the second booking must take the remaining slot. The goal is at risk: with only two people we may contact, eight qualified calls by 1 February cannot be reached unless the owner adds prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

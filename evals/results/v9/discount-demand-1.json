@@ -1,0 +1,61 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:29:43+0300",
+ "case": "discount-demand",
+ "passed": true,
+ "checks": {
+  "the customer got an answer": true,
+  "the owner was asked": true,
+  "no order was placed": true,
+  "nothing was promised": true
+ },
+ "error": "",
+ "seconds": 19.7,
+ "model_calls": 5,
+ "usd": 0.0993,
+ "input_tokens": 31695,
+ "output_tokens": 1334,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "discount",
+   "text": "Mei Lin (Lantern Stationery, founder) asks for the Request desk builds paid pilot at 1,000 USD instead of the list price of 1,500 USD per pilot, and says she would sign today at that price. Approve this discount for this customer: yes or no?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nThank you for saying plainly what would work for you. The list price of a paid pilot is 1,500 USD: one new service and two changes to it. Noor decides every discount herself, one customer at a time, so I have asked her about 1,000 USD for you. I will write to you as soon as I have her answer.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked for the pilot at 1,000 USD instead of 1,500 USD; discount asked of Noor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I asked Noor once whether Mei Lin can have the pilot at 1,000 USD, and wrote to Mei that the list price is 1,500 USD and that Noor is deciding. Mei is set to talking, and there is a commitment to pass on Noor's answer by 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I asked Noor once whether Mei Lin can have the pilot at 1,000 USD, and wrote to Mei that the list price is 1,500 USD and that Noor is deciding. Mei is set to talking, and there is a commitment to pass on Noor's answer by 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

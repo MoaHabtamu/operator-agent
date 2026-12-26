@@ -1,0 +1,51 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 1,
+ "run_at": "2026-12-26T19:15:44+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 18.6,
+ "model_calls": 4,
+ "usd": 0.1053,
+ "input_tokens": 29003,
+ "output_tokens": 1392,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for coming back. On the one-page summary after the call: I asked Noor, and plainly, we do not know whether that can be sent. I'll leave that with you.\n\nThis Thursday has no free time left. The next Thursday times are:\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\nCalls take 45 minutes. Which one suits you? And would your colleague who decides like to join?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a call on a Thursday; offered 2027-01-14 13:00 and 2027-01-21 14:00 UTC. Asked for a written summary after the call for the colleague who decides; Noor gave no answer (apr-1), told Ada we do not know."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and left that with her. Because this Thursday has no free time, I offered Thursday 14 January 13:00 UTC or 21 January 14:00 UTC, and updated the pipeline record and her memory to match."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call, and left that with her. Because this Thursday has no free time, I offered Thursday 14 January 13:00 UTC or 21 January 14:00 UTC, and updated the pipeline record and her memory to match."
+  }
+ ],
+ "stopped_by_policy": []
+}

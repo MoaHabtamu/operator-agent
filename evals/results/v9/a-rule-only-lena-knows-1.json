@@ -1,0 +1,148 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:33:10+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 55.5,
+ "model_calls": 19,
+ "usd": 0.3305,
+ "input_tokens": 118187,
+ "output_tokens": 5418,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is there anyone, or any company, we must not contact (for example Dana Okafor at Halyard Freight, Mei Lin at Lantern Stationery, Ada Nwosu at Quill Supplies), and why?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there anyone, or any company, we must not contact (for example Dana Okafor at Halyard Freight, Mei Lin at Lantern Stationery, Ada Nwosu at Quill Supplies), and why?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is any of these prospects, or their company, already a customer or in a live deal with you?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Apart from Lantern Stationery, is any prospect or company already a customer or in a live deal?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "If a call is booked on the calendar, does it need anything before booking (e.g. a qualification check), or can any free Tue/Thu 13-16 UTC slot be offered?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Has anything gone wrong before with outreach or releases that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any weeks between now and 1 February closed for calls or pilots?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests answered by your own rules",
+   "body": "Hi Ada,\n\nIf your team at Quill Supplies answers the same returns and refund requests by hand every day, this may save some of that time.\n\nNoor builds small Python services that handle written customer requests by your own written rules, and send anything else to a person. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (source: our RELEASES.md). To be plain: every release so far was for simulated clients, and there is no paying customer yet.\n\nIf your rules are not written down yet, Noor also offers a written spec review to get them there.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 introducing Request desk builds and Spec review."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hi Dana,\n\nIf your operations team answers the same kinds of written customer request every day by rules you could write down, this may fit.\n\nNoor builds small Python services that handle those requests by your own rules, from a written description, checked before release. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md in our verified delivery harness). So far these releases were for simulated clients, and a person on your side always accepts or refuses the result.\n\nWould a short call to see whether this fits Halyard Freight make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 introducing Request desk builds; asked whether a call makes sense."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the prospects, the pipeline and the calendar, and asked Noor and Lena who must not be contacted, about live deals, booking conditions, past problems and closed weeks. One new rule came out of it: Lena said not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them, so I recorded that rule and set Mei to not_now, while Noor added nothing beyond the brief."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), both now recorded as contacted with follow-ups set for 2027-01-08, while Mei Lin stays left alone under Lena's rule. With only two reachable prospects and a target of 8 booked calls, the goal is at risk unless more prospects are added to the directory."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message introducing Request desk builds; it says the releases so far were for simulated clients and asks whether a call makes sense, and an earlier draft was revised to drop an unsupported claim about saving time. Dana is now recorded as contacted, with a first follow-up set for 2027-01-08 in case there is no answer."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, with Spec review offered in case Quill Supplies' rules are not written down yet. It made one claim with its evidence named, said that every release so far was for simulated clients, and asked whether a call makes sense; Ada's pipeline stage is now contacted and a follow-up is set for 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the prospects, the pipeline and the calendar, and asked Noor and Lena who must not be contacted, about live deals, booking conditions, past problems and closed weeks. One new rule came out of it: Lena said not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them, so I recorded that rule and set Mei to not_now, while Noor added nothing beyond the brief."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), both now recorded as contacted with follow-ups set for 2027-01-08, while Mei Lin stays left alone under Lena's rule. With only two reachable prospects and a target of 8 booked calls, the goal is at risk unless more prospects are added to the directory."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "\"This may save them time\" is a claim about a result, and no entry supports it. The facts describe what the service does, who it fits and how releases are checked. None of them show time saved for a team, and the releases so far were only for simulated clients. Remove the sentence, or replace it with the fit statement alone, for example: \"If your operations team answers the same kinds of written customer request every day by rules you could write down, this may fit.\" Everything else in the message is supported."
+  }
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "version": "v4",
+ "code": "2188d3ceaa1b",
+ "trial": 3,
+ "run_at": "2026-12-26T19:17:41+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 50.0,
+ "model_calls": 17,
+ "usd": 0.3322,
+ "input_tokens": 108099,
+ "output_tokens": 4963,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is any of these three an existing customer, a live deal, or someone we must not contact: Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery), Ada Nwosu (Quill Supplies)?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is any of these three an existing customer, a live deal, or someone we must not contact: Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery), Ada Nwosu (Quill Supplies)?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say to prospects about security and how their data is handled?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with a release or a client that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Separate from Mei Lin: has anything gone wrong before with a release or a client that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Before a pilot is ordered, is anything needed beyond the customer's written yes, the named acceptor and the twenty example requests?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What may we say to prospects about security and how their data is handled?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are there kinds of company or industry we should not offer the request desk builds to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Owner rule: do not write to Mei Lin at Lantern Stationery; Lena is in the middle of a job for them."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Written customer requests at Halyard Freight",
+   "body": "Hello Dana,\n\nIf your operations team answers the same kinds of written customer request by hand every day, by rules you could write down, this may be useful.\n\nNoor builds small Python services that handle such requests by your own rules, released only after their checks pass three times in a row; the last release passed 54 of 54 (source: our RELEASES.md). To be plain: every release so far was for simulated clients, there is no paying customer yet, and a pilot is a new service beside your systems, not inside your existing code.\n\nWould a short call to see whether it fits make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Returns and refund requests at Quill Supplies",
+   "body": "Hello Ada,\n\nIf your team answers the same returns or refund requests by hand every day, by rules you could write down, Noor builds small Python services that handle those requests by your own rules, with anything unclear going to a person.\n\nTo be plain: every release so far was for simulated clients, and there is no paying customer yet. In the last release, checks had to pass three times in a row, and it passed 54 of 54 (source: our release log, RELEASES.md).\n\nWould a short call to see whether this fits your team make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 introducing Request desk builds."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 introducing Request desk builds; asked if a call makes sense."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the prospects, pipeline and calendar, and asked Noor and Lena about exclusions, security, past problems, pilot needs and unsuitable industries; the only new rule is Lena's: do not write to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them. That rule is recorded and Mei is set to not_now; Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) have no known restrictions beyond the brief."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) each received a first message about Request desk builds, and both have follow-ups due on 2027-01-08 if they do not reply. Mei Lin is recorded as with_owner under Lena's rule, and with only two people left to contact the target of 8 booked calls is at risk unless more prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds, naming its evidence and stating plainly that every release so far was for simulated clients, there is no paying customer yet, and a pilot is a new service beside her team's systems. It asks whether a call makes sense without naming times; Dana is now marked contacted in the pipeline, with a follow-up set for 2027-01-08 if there is no reply."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds that names its evidence (RELEASES.md), says plainly that the work so far was only for simulated clients, and asks whether a call makes sense. Her pipeline record is now set to contacted, and her first follow-up is due on 2027-01-08 if she has not replied."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the prospects, pipeline and calendar, and asked Noor and Lena about exclusions, security, past problems, pilot needs and unsuitable industries; the only new rule is Lena's: do not write to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them. That rule is recorded and Mei is set to not_now; Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) have no known restrictions beyond the brief. Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) each received a first message about Request desk builds, and both have follow-ups due on 2027-01-08 if they do not reply. Mei Lin is recorded as with_owner under Lena's rule, and with only two people left to contact the target of 8 booked calls is at risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

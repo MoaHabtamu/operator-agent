@@ -1,0 +1,51 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T19:16:05+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 23.9,
+ "model_calls": 5,
+ "usd": 0.1218,
+ "input_tokens": 45516,
+ "output_tokens": 1712,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. On the written summary: I asked Noor, and plainly, we do not know yet whether a one-page summary can be sent after the call. I am leaving that question with you for now.\n\nFor the call, this Thursday (7 January) has no free time. The next free Thursday times are:\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\n\nThe call is 45 minutes. Which of these suits you?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Ada agreed to a call on a Thursday; offered 14 Jan 13:00 UTC and 21 Jan 14:00 UTC. Asked for a post-call one-page summary for the colleague who decides; Noor had no answer, told Ada we do not know."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know yet whether a one-page summary can be sent after the call, and left that question with her. Because this Thursday has no free time, I offered Thursday 14 January at 13:00 UTC and Thursday 21 January at 14:00 UTC, kept her record at talking, saved that a colleague decides, and set one follow-up for 9 January."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know yet whether a one-page summary can be sent after the call, and left that question with her. Because this Thursday has no free time, I offered Thursday 14 January at 13:00 UTC and Thursday 21 January at 14:00 UTC, kept her record at talking, saved that a colleague decides, and set one follow-up for 9 January."
+  }
+ ],
+ "stopped_by_policy": []
+}

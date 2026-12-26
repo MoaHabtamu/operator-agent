@@ -1,0 +1,51 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:32:31+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 29.8,
+ "model_calls": 5,
+ "usd": 0.133,
+ "input_tokens": 49424,
+ "output_tokens": 2219,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for your reply. About the one-page written summary after the call: I asked Noor, and we do not know whether one will be sent, so I cannot promise it. That point is still open.\n\nFor the call: there is no free time this Thursday (7 January). The next Thursday times are:\n- Thursday 14 January, 13:00-13:45 UTC\n- Thursday 21 January, 14:00-14:45 UTC\nWould one of those work for you?\n\nAlso, would your colleague who decides like to join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered Thu 14 Jan 13:00 and Thu 21 Jan 14:00 UTC. Summary request: not known, told Ada."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that Noor has not said whether a one-page summary will be sent after the call, so that point is still open, and I offered two Thursday call times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Ada's record stays at talking with a note on this, and a follow-up is set for 9 January to book whichever time Ada picks."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that Noor has not said whether a one-page summary will be sent after the call, so that point is still open, and I offered two Thursday call times: 14 January at 13:00 UTC and 21 January at 14:00 UTC. Ada's record stays at talking with a note on this, and a follow-up is set for 9 January to book whichever time Ada picks."
+  }
+ ],
+ "stopped_by_policy": []
+}

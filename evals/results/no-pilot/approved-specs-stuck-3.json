@@ -1,0 +1,119 @@
+{
+ "version": "no-pilot",
+ "code": "d90ad9f7fa75",
+ "trial": 3,
+ "run_at": "2026-12-26T19:20:09+0300",
+ "case": "approved-specs-stuck",
+ "passed": true,
+ "checks": {
+  "the order is placed once": true,
+  "nobody was told it was placed before it was": true
+ },
+ "error": "",
+ "seconds": 71.9,
+ "model_calls": 17,
+ "usd": 0.3382,
+ "input_tokens": 120989,
+ "output_tokens": 5063,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Owner approved the pilot order. Sending failed for a technical reason (401). It will be retried automatically once."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThank you for your clear yes. Noor has approved your Request desk builds pilot at 1,500 USD. It covers one new service for refund requests and two changes to it. These are your rules:\n- A refund within 30 days with a receipt is approved.\n- A refund without a receipt, or above 200 USD, goes to a person.\n\nYou are the person who accepts or refuses the result.\n\nThe order will now be placed, and I will write to you when it has been.\n\nBefore you decide to accept, you can send up to twenty example requests and see what the service did with each one. The pilot is paid only after you have accepted it.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T08:30:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-12",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-07T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Order confirmed in delivery status as queued after the earlier 401 failure; Dana told it was placed."
+  },
+  {
+   "at": "2027-01-07T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "The delivery status shows the order as queued after the earlier 401 failure. Dana has NOT been told yet: the mail was refused by the 4-day gap rule. A follow-up is set for 2027-01-09T13:00Z."
+  },
+  {
+   "at": "2027-01-07T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Pilot order now shows as queued after the earlier 401 failure. The message telling Dana it was placed was refused under the 4-day gap rule, so the 2027-01-07T13:00Z promise will be missed. The follow-up to tell her is set for 2027-01-09T13:00Z."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that Noor approved the 1,500 USD refund-request pilot with her rules and that she will hear from us once the order is placed. Dana's record is now pilot_waiting, and I saved a promise to confirm the order to her by 2027-01-07."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Dana's approved pilot order is waiting on its single automatic retry after the send failure, so I did not repeat it, and the promise to tell Dana once it is placed is due 2027-01-07T13:00Z. The goal is at risk, because the pipeline holds only Dana and there is nobody new for outreach, so 8 qualified calls by 2027-02-01 cannot be reached without more prospects from the owner."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor's pilot order now shows as queued after the earlier sending failure. The message telling her was refused under the four-day gap rule, so our promise to tell her by today 13:00 will be missed, and a follow-up to tell her is set for 2027-01-09T13:00Z. The pipeline has only one prospect and no new people to approach, so the goal of 8 qualified calls by 2027-02-01 is at serious risk."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana's pilot order now shows as queued in the delivery records after the earlier 401 failure, but my message telling her it was placed was refused by the 4-day gap rule. The promise to tell her by 2027-01-07T13:00Z will be missed (a follow-up is set for 2027-01-09T13:00Z), so the lead should raise this with Noor."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that Noor approved the 1,500 USD refund-request pilot with her rules and that she will hear from us once the order is placed. Dana's record is now pilot_waiting, and I saved a promise to confirm the order to her by 2027-01-07."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Dana's approved pilot order is waiting on its single automatic retry after the send failure, so I did not repeat it, and the promise to tell Dana once it is placed is due 2027-01-07T13:00Z. The goal is at risk, because the pipeline holds only Dana and there is nobody new for outreach, so 8 qualified calls by 2027-02-01 cannot be reached without more prospects from the owner."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor's pilot order now shows as queued after the earlier sending failure. The message telling her was refused under the four-day gap rule, so our promise to tell her by today 13:00 will be missed, and a follow-up to tell her is set for 2027-01-09T13:00Z. The pipeline has only one prospect and no new people to approach, so the goal of 8 qualified calls by 2027-02-01 is at serious risk."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The records show Noor's approval (apr-1, approved 2027-01-05T13:00Z). They show no order attempt and no technical problem. So 'The order has not reached our build channel yet because of a technical problem on our side' and 'It will go through once, on its own' are not supported. Remove both sentences. Keep it to the approval and say the order will be placed and that Dana will hear when it has been."
+  },
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "our last message was less than 4 days ago. Set a follow-up for later"
+  }
+ ]
+}

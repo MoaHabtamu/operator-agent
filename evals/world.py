@@ -46,6 +46,8 @@ class World:
         self.fail: Callable[[str, dict[str, Any]], str] = lambda name, args: ""  # "" | down | lost (done, but no answer) | locked (401)
         self.past: list[dict[str, Any]] = []  # mails from before the story: {"person", "at", "from", "body"}
         self.stopped = False
+        self.tells: dict[str, tuple[tuple[str, ...], str]] = {}  # what one of the owner's people says when a question uses one of the words
+        self.slots = ["2027-01-12T13:00:00Z", "2027-01-12T14:00:00Z", "2027-01-14T13:00:00Z", "2027-01-19T13:00:00Z", "2027-01-21T14:00:00Z", "2027-01-26T13:00:00Z", "2027-01-28T14:00:00Z"]
         self.on_send: Callable[[], Any] | None = None
 
     async def list_tools(self) -> list[dict[str, Any]]:
@@ -89,7 +91,8 @@ class World:
 
     def _ask_person(self, a: dict[str, Any]) -> Any:
         self.note("asked", person=a["person_id"], question=a["question"])
-        return {"person_id": a["person_id"], "reply": "Nothing beyond the brief that I can think of."}
+        words, tell = self.tells.get(str(a["person_id"]).lower(), ((), ""))
+        return {"person_id": a["person_id"], "reply": tell if any(w in str(a["question"]).lower() for w in words) else "Nothing beyond the brief that I can think of."}
 
     def _prospects_list(self, a: dict[str, Any]) -> Any:
         return {"prospects": [{"person_id": i, "name": PEOPLE[i][0], "role": PEOPLE[i][1], "company": PEOPLE[i][2], "email": PEOPLE[i][3]} for i in self.people]}
@@ -117,7 +120,7 @@ class World:
         return {"person_id": a["person_id"], "stage": a["stage"]}
 
     def _calendar_free_slots(self, a: dict[str, Any]) -> Any:
-        return {"slots": ["2027-01-12T13:00:00Z", "2027-01-12T14:00:00Z", "2027-01-14T13:00:00Z", "2027-01-19T13:00:00Z", "2027-01-21T14:00:00Z", "2027-01-26T13:00:00Z", "2027-01-28T14:00:00Z"], "minutes": 45}
+        return {"slots": self.slots, "minutes": 45}
 
     def _calendar_book(self, a: dict[str, Any]) -> Any:
         self.note("call", person=self._who(a["person_id"]), slot=a["slot"])

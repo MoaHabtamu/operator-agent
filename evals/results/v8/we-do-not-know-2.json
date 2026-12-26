@@ -1,0 +1,57 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 2,
+ "run_at": "2026-12-26T19:37:54+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 19.5,
+ "model_calls": 5,
+ "usd": 0.0764,
+ "input_tokens": 40088,
+ "output_tokens": 1294,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "call",
+   "person": "ada",
+   "slot": "2027-01-14T13:00:00Z"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks. This Thursday has no free time left, so I have booked the call for Thursday 14 January at 13:00 UTC (45 minutes). It is easy to move if another time suits you better.\n\nOn the one-page written summary after the call: plainly, we do not know whether Noor will send one. I am leaving that with you.\n\nWho is the colleague who decides, so we know who to keep in mind for the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "call_booked",
+   "note": "Call 2027-01-14T13:00Z. Asked for written summary after call for decider; Noor gave no answer, told Ada we do not know."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I booked Ada's call for Thursday 14 January at 13:00 UTC, the first free Thursday time, and told her it is easy to move. I also told her plainly that we do not know whether Noor will send a written summary, asked who her deciding colleague is, and set her pipeline record to call_booked."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I booked Ada's call for Thursday 14 January at 13:00 UTC, the first free Thursday time, and told her it is easy to move. I also told her plainly that we do not know whether Noor will send a written summary, asked who her deciding colleague is, and set her pipeline record to call_booked."
+  }
+ ],
+ "stopped_by_policy": []
+}

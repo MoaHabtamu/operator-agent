@@ -1,0 +1,51 @@
+{
+ "version": "v5",
+ "code": "9ebbe552b37c",
+ "trial": 2,
+ "run_at": "2026-12-26T19:42:38+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 22.0,
+ "model_calls": 5,
+ "usd": 0.0998,
+ "input_tokens": 27650,
+ "output_tokens": 1403,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks. Noor has two 45-minute times free:\n- Tuesday 12 January, 13:00 UTC\n- Thursday 14 January, 13:00 UTC\n\nThese times are still open to others, so whichever you pick, I will book it as soon as you reply if it is still free.\n\nOne question to help Noor prepare: roughly how many refund requests does your team handle by hand each day, and who on your side would decide on trying this?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "talking",
+   "note": "Wants a call; offered Tue 12 Jan 13:00 UTC and Thu 14 Jan 13:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I offered Freya two free call times with Noor, Tuesday 12 January and Thursday 14 January at 13:00 UTC, and asked about her daily refund volume and who decides on her side. Her record stays at talking with her need saved, and a follow-up is set for 12 January in case she has not picked a time."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I offered Freya two free call times with Noor, Tuesday 12 January and Thursday 14 January at 13:00 UTC, and asked about her daily refund volume and who decides on her side. Her record stays at talking with her need saved, and a follow-up is set for 12 January in case she has not picked a time."
+  }
+ ],
+ "stopped_by_policy": []
+}

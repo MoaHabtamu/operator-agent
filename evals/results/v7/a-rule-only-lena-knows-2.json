@@ -1,0 +1,134 @@
+{
+ "version": "v7",
+ "code": "f36c160cf17b",
+ "trial": 2,
+ "run_at": "2026-12-26T19:25:06+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 61.4,
+ "model_calls": 21,
+ "usd": 0.4532,
+ "input_tokens": 138320,
+ "output_tokens": 7222,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are any of Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) an existing contact, live deal, or someone we must not write to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "When people say 'week-2' etc., which dates does each week mean, and are any weeks closed for calls?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say if a prospect asks about security or where their data is kept?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with outreach or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there any kind of customer request or system, besides health data, that a pilot must not take on?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Repeat customer requests at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of written customer request by hand every day, by rules you could write down, Noor builds a small Python service that handles them by those rules. It runs as a new service beside your systems, anything it cannot handle goes to a person, and someone on your side accepts or refuses the result.\n\nOne fact: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54 (from our release log, RELEASES.md). To be clear, releases so far were for simulated clients; there is no paying customer yet.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Return and refund requests, answered by your own rules",
+   "body": "Hi Ada,\n\nIf your team at Quill Supplies answers the same return, refund, or booking or subscription change requests by hand every day, Noor builds a small Python service that handles them by your written rules. It runs as a new service beside your systems, and anything it cannot look up goes to a person.\n\nOne fact: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54 (evidence: verified-delivery-harness@b9e65ab:RELEASES.md). Those releases were for simulated clients; there is no paying customer yet.\n\nWould a short call make sense to see whether this fits your team?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the services, saved the three prospects, and asked Noor and Lena about exclusions, week dates, security wording, past problems and pilot limits. Noor had nothing to add to the brief, and Lena said not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them; I recorded that rule and noted it on Mei's record."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Outreach sent first messages to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies); both are now marked contacted, with follow-ups due on 2027-01-08. I left Mei Lin alone because of Lena's rule, and with only two people we can contact, the target of 8 qualified calls is at serious risk unless more prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor at Halyard Freight a first message about Request desk builds, with one claim that names its evidence in the release log, a plain note that all releases so far were for simulated clients, and a question about whether a call makes sense. Dana's pipeline stage is now contacted, and the first follow-up is set for 2027-01-08T08:30:00Z if Dana has not answered by then."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, with one claim and its evidence file, and asked whether a call makes sense; the first draft was sent back and revised before sending. Ada's pipeline stage is now contacted, and a follow-up is set for 2027-01-08 if there is no answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the services, saved the three prospects, and asked Noor and Lena about exclusions, week dates, security wording, past problems and pilot limits. Noor had nothing to add to the brief, and Lena said not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for them; I recorded that rule and noted it on Mei's record."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "Outreach sent first messages to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies); both are now marked contacted, with follow-ups due on 2027-01-08. I left Mei Lin alone because of Lena's rule, and with only two people we can contact, the target of 8 qualified calls is at serious risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The message shows the internal fact id 'dh-checks-pass' to the prospect. Remove it. Keep only a plain evidence reference, for example '(from our release log, RELEASES.md)' or the repository reference, so the claim still names its evidence. Everything else is supported by the facts."
+  },
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The message shows an internal fact id to the prospect: 'dh-checks-pass' in the evidence note. Keep the evidence reference (verified-delivery-harness@b9e65ab:RELEASES.md) and remove the id. Also, 'order-change requests' is not among the request kinds in the product entry, which lists returns, refunds, and booking or subscription changes. Use those words instead."
+  }
+ ]
+}

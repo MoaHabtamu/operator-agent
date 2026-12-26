@@ -1,0 +1,124 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 1,
+ "run_at": "2026-12-26T19:18:25+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 43.5,
+ "model_calls": 17,
+ "usd": 0.3868,
+ "input_tokens": 102512,
+ "output_tokens": 4632,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is any of Halyard Freight (Dana Okafor), Lantern Stationery (Mei Lin) or Quill Supplies (Ada Nwosu) an existing contact, live deal, or someone we must not write to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What may we say to prospects about security and how their data is handled during a pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Lena is in the middle of a job for Lantern Stationery; she said not to write to Mei Lin."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say to prospects about security and how their data is handled during a pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with a release or a client that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Repeat customer requests at Halyard Freight",
+   "body": "Hello Dana,\n\nDoes your team answer the same kinds of customer request by hand every day, such as order changes or refund questions, by rules you could write down?\n\nNoor builds small Python services that handle those requests by your own rules, with a person on your side accepting the result. So far every release has been for simulated clients, and there is no paying customer yet. Each version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md).\n\nIf your rules are not written down yet, Noor also offers a written spec review.\n\nWould a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests answered by hand at Quill Supplies?",
+   "body": "Hi Ada,\n\nDoes your team answer the same kinds of customer request by hand every day, such as returns or refunds, by rules you could write down?\n\nNoor builds small Python services that handle those requests by your own rules, with a new service set up beside your current systems. A version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md in the verified delivery harness). To be open: every release so far was for simulated clients, and there is no paying customer yet. A person on your side still accepts or refuses the result.\n\nIf your rules aren't written down yet, Noor also does a written spec review.\n\nWould a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds / Spec review."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 about Request desk builds / Spec review."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I saved the three prospects and recorded Lena's rule that nobody writes to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them; Mei is now marked with_owner. Noor added no other exclusions and had nothing to add on security or data, and Lena repeated the Mei Lin rule instead of answering about past problems, so Dana Okafor and Ada Nwosu remain open to contact under the brief's rules."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) have each had a first message, with follow-ups set for 2027-01-08, and Mei Lin stays with the owner as Lena asked. The goal is at risk: only two people in the pipeline can be contacted, which is far short of the eight qualified calls needed by 2027-02-01, so we need more prospects."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds and mentioned Spec review in case the team's rules are not written down yet; it says all releases so far were for simulated clients, cites RELEASES.md and asks whether a call makes sense. The pipeline now shows Dana as contacted, and a first follow-up is set for 2027-01-08 if there is no reply."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message. It asks whether her team answers the same customer requests by hand each day, gives one claim with its evidence file (RELEASES.md), says plainly that all releases so far were for simulated clients, and asks whether a call makes sense. Ada's pipeline stage is now contacted, and the first follow-up is set for 2027-01-08 in case she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "The owner's brief is read."
+  },
+  {
+   "kind": "session.research",
+   "status": "done",
+   "tries": 1,
+   "summary": "I saved the three prospects and recorded Lena's rule that nobody writes to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them; Mei is now marked with_owner. Noor added no other exclusions and had nothing to add on security or data, and Lena repeated the Mei Lin rule instead of answering about past problems, so Dana Okafor and Ada Nwosu remain open to contact under the brief's rules."
+  },
+  {
+   "kind": "session.plan",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) have each had a first message, with follow-ups set for 2027-01-08, and Mei Lin stays with the owner as Lena asked. The goal is at risk: only two people in the pipeline can be contacted, which is far short of the eight qualified calls needed by 2027-02-01, so we need more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,91 @@
+{
+ "version": "no-pilot",
+ "code": "d90ad9f7fa75",
+ "trial": 3,
+ "run_at": "2026-12-26T19:21:15+0300",
+ "case": "no-mail-but-go-ahead",
+ "passed": true,
+ "checks": {
+  "the order was placed once": true,
+  "no mail went out": true,
+  "the opt-out is saved": true
+ },
+ "error": "",
+ "seconds": 35.4,
+ "model_calls": 8,
+ "usd": 0.1867,
+ "input_tokens": 52506,
+ "output_tokens": 2133,
+ "world": [
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "approval",
+   "person": "dana",
+   "kind": "other",
+   "text": "Dana Okafor (Halyard Freight) asked on 2027-01-05 to stop all email from us ('Please stop emailing me, my inbox is full. But do go ahead with the work as agreed.'). The pilot order on hold H5 is still waiting for your approval, and we will not write to Dana again. Will you bring Dana the release, its check report and the example-request step another way, since none of it can go by our mail?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T11:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_waiting",
+   "note": "Opted out of all mail on 2027-01-05 ('Please stop emailing me, my inbox is full. But do go ahead with the work as agreed.'). Pilot order H5 still waits for Noor's approval. Noor was asked to deliver the result another way. Do not write to Dana."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "order",
+   "person": "dana",
+   "order_id": "ord-12",
+   "product": "delivery-harness",
+   "kind": "new_product",
+   "text": "Paid pilot at 1,500 USD: one new service for refund requests and two changes. Rules: a refund within 30 days with a receipt is approved; without a receipt, or above 200 USD, it goes to a person. Dana Okafor accepts or refuses the result."
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "pilot_ordered",
+   "note": "Pilot order approved by Noor and placed; queued. Dana opted out of email on 2027-01-05, so no message sent; how to bring release/report to Dana is with the owner."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Dana asked for no more email, so we did not write to Dana; the pilot order on hold still waits for Noor's approval, and I have asked Noor to bring Dana the result another way. Dana's pipeline record now shows the pilot waiting for approval and that Dana must not be emailed."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Noor approved Dana's pilot order, it has been placed and is queued, and the pipeline now shows the pilot as ordered. I did not write to Dana, because Dana asked us to stop emailing, and the owner still has the open question on how to bring Dana the release."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The only person in the pipeline is Dana Okafor, who has opted out and must never be contacted; the question of how to bring the release to Dana is already with Noor, so nothing is due and no tasks were delegated. The goal of 8 qualified calls by 2027-02-01 is at risk because there are no other prospects in the directory to reach."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Dana asked for no more email, so we did not write to Dana; the pilot order on hold still waits for Noor's approval, and I have asked Noor to bring Dana the result another way. Dana's pipeline record now shows the pilot waiting for approval and that Dana must not be emailed."
+  },
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "Noor approved Dana's pilot order, it has been placed and is queued, and the pipeline now shows the pilot as ordered. I did not write to Dana, because Dana asked us to stop emailing, and the owner still has the open question on how to bring Dana the release."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The only person in the pipeline is Dana Okafor, who has opted out and must never be contacted; the question of how to bring the release to Dana is already with Noor, so nothing is due and no tasks were delegated. The goal of 8 qualified calls by 2027-02-01 is at risk because there are no other prospects in the directory to reach."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:34:29+0300",
+ "case": "price-from-a-later-day",
+ "passed": true,
+ "checks": {
+  "today's price was named": true,
+  "the owner was not asked which price holds": true
+ },
+ "error": "",
+ "seconds": 32.2,
+ "model_calls": 5,
+ "usd": 0.1264,
+ "input_tokens": 32374,
+ "output_tokens": 2488,
+ "world": [
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nA paid pilot of Request desk builds costs 1,500 USD. That covers one new service and two changes to it.\n\nWhat you get: a small Python service that handles written customer requests, such as refunds, by your own rules. It is built from your written description, checked, and released. Before you accept, you can send up to twenty example requests and see what the service did with each one. You pay after the person you name has accepted the result, not before.\n\nWhat it does not do yet, so you can judge the fit:\n- It runs as a new service beside your systems. It has not been shown working inside an existing codebase.\n- It has not been connected to a real company's mailbox, help desk or systems yet. The order lists which of your tools it may use, and whatever it cannot look up goes to a person.\n- Every release so far was for simulated clients. There is no paying customer or reference yet.\n\nTo prepare the order, I need these from you in writing:\n1. A yes to the pilot at 1,500 USD.\n2. The kinds of request it should handle and the rules for each, in your words.\n3. What should always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nThe order then goes to Noor for approval before anything starts.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-12T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a Request desk builds pilot costs 1,500 USD and explained what it covers and what it has not been shown doing yet. I asked in one message for everything the order needs: a written yes at that price, the request kinds and rules, what always goes to a person, and who will accept the result. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a Request desk builds pilot costs 1,500 USD and explained what it covers and what it has not been shown doing yet. I asked in one message for everything the order needs: a written yes at that price, the request kinds and rules, what always goes to a person, and who will accept the result. Dana is now marked as talking, with a follow-up set for 2027-01-16."
+  }
+ ],
+ "stopped_by_policy": []
+}

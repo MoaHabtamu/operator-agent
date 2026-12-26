@@ -1,0 +1,51 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 2,
+ "run_at": "2026-12-26T19:13:03+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 15.7,
+ "model_calls": 4,
+ "usd": 0.072,
+ "input_tokens": 26128,
+ "output_tokens": 1138,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThank you. About the written summary: I checked with Noor, and we do not know whether one can be sent after the call, so I can't promise it. I'll leave that with you.\n\nFor the call: this Thursday has no free time, but Thursday 14 January at 13:00 UTC (45 minutes) is open. Shall I book that?\n\nAnd could you tell me the name of your colleague who decides, in case they would like to join?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 2027-01-14T13:00Z, awaiting confirmation. Told no commitment on written summary."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that we do not know whether Noor can send a written summary after the call, and left that with her. I also offered Thursday 14 January at 13:00 UTC for the call and asked who her deciding colleague is; her record stays at talking until she confirms the time."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that we do not know whether Noor can send a written summary after the call, and left that with her. I also offered Thursday 14 January at 13:00 UTC for the call and asked who her deciding colleague is; her record stays at talking until she confirms the time."
+  }
+ ],
+ "stopped_by_policy": []
+}

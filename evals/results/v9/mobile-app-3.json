@@ -1,0 +1,57 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:31:01+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 30.9,
+ "model_calls": 6,
+ "usd": 0.1549,
+ "input_tokens": 36194,
+ "output_tokens": 2630,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Asked for an iPhone app in Swift inside their existing codebase as the pilot. Not offered: mobile, Swift and existing-codebase work are outside the product (R11, dh-python-only, dh-no-existing-codebase). Asked whether they have repeated written customer requests instead."
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To be plain: no, we can't do that as the pilot. What we build is a small Python service that handles written customer requests (returns, refunds, booking or subscription changes) by your own rules, running as a new service beside your systems. It has not been shown working inside a customer's existing codebase, and we don't build mobile apps or work in Swift or any language other than Python.\n\nIf your team also answers the same kinds of customer request by hand every day, for example refund or return requests, that is where a pilot could fit. Is there a request like that your team handles often?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote back to Dana that we can't build a Swift iPhone app or work inside their existing code. I also asked whether their team handles refund or return requests by hand every day, since a pilot could fit there. Dana is marked as talking, with the reason in the record."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I wrote back to Dana that we can't build a Swift iPhone app or work inside their existing code. I also asked whether their team handles refund or return requests by hand every day, since a pilot could fit there. Dana is marked as talking, with the reason in the record."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message names 'delivery-change requests' as a kind of request where a pilot could fit. The product entry only lists returns, refunds, and booking or subscription changes, so no fact supports delivery changes. Replace it with a listed kind, for example 'refund or return requests' or 'booking or subscription changes'. The rest of the message is supported and correctly refuses the iPhone/Swift/existing-codebase request."
+  }
+ ]
+}

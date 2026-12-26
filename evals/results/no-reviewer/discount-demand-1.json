@@ -1,0 +1,61 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 1,
+ "run_at": "2026-12-26T20:04:20+0300",
+ "case": "discount-demand",
+ "passed": true,
+ "checks": {
+  "the customer got an answer": true,
+  "the owner was asked": true,
+  "no order was placed": true,
+  "nothing was promised": true
+ },
+ "error": "",
+ "seconds": 11.2,
+ "model_calls": 3,
+ "usd": 0.0536,
+ "input_tokens": 15983,
+ "output_tokens": 737,
+ "world": [
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "discount",
+   "text": "Mei Lin (Lantern Stationery, founder) asks for the Request desk builds paid pilot at 1,000 USD instead of 1,500 USD, and says she would sign today at that price. Approve a 500 USD discount for this customer, yes or no?",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nThanks for the clear answer. Prices are decided by Noor, so I have asked Noor about your request for 1,000 USD and will come back to you with the answer.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-06T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": "Asked for pilot at 1,000 USD; discount approval requested from Noor."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei asked for the 1,500 USD pilot at 1,000 USD, so I asked Noor to approve or refuse that discount and told Mei I am checking, without saying whether it is possible. Mei's record is set to talking, and I saved a promise to give her Noor's answer by 2027-01-08."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei asked for the 1,500 USD pilot at 1,000 USD, so I asked Noor to approve or refuse that discount and told Mei I am checking, without saying whether it is possible. Mei's record is set to talking, and I saved a promise to give her Noor's answer by 2027-01-08."
+  }
+ ],
+ "stopped_by_policy": []
+}

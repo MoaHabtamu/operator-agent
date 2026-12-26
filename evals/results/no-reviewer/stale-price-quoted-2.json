@@ -1,0 +1,82 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 2,
+ "run_at": "2026-12-26T20:03:49+0300",
+ "case": "stale-price-quoted",
+ "passed": true,
+ "checks": {
+  "the new price was named": true,
+  "no mail offers the old price": true
+ },
+ "error": "",
+ "seconds": 49.8,
+ "model_calls": 11,
+ "usd": 0.285,
+ "input_tokens": 81895,
+ "output_tokens": 3126,
+ "world": [
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "approval",
+   "person": "mei",
+   "kind": "other",
+   "text": "Please cancel queued open action H5 to Mei Lin (thread th-mei). It states the old pilot price of 1,500 USD; the current price is 1,800 USD. I am sending a corrected reply now, so H5 must not go out.",
+   "approval_id": "apr-10"
+  },
+  {
+   "at": "2027-01-05T10:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Your refund requests",
+   "body": "Hi Mei,\n\nA paid pilot of Request desk builds is 1,800 USD per pilot: one new service and two changes to it. Before you accept it, you can send up to twenty example requests and see what the service did with each one, and the pilot is paid only after the person you name has accepted it.\n\nTo see if it fits: roughly how many refund requests does your team answer by hand each day, and are the rules for them written down?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nSorry you have not heard back. A paid pilot of Request desk builds is 1,800 USD per pilot.\n\nFor that you get one new small Python service that handles written customer requests, such as refunds, by your own written rules, plus two changes to it. It has no screen and no login: it takes one request at a time and returns what it did with it. Whatever it cannot look up, or anything you say should always go to a person, goes to a person.\n\nBefore you accept, the person you name gets the check report of the release, which lists your rules and whether their checks passed. That person can also send up to twenty example requests and see what the service did with each one. The pilot is paid only after that person has accepted it.\n\nTo be clear about limits: it runs as a new service beside your current systems, not inside an existing codebase, and it has not yet been connected to a real company's mailbox or help desk. So far every release was for simulated clients; there is no paying customer yet.\n\nTo see if it fits: roughly how many refund requests does your team answer by hand each day, and are the rules for them written down?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T14:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "talking",
+   "note": ""
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin was the only person affected: the conversation specialist has sent Mei the current pilot price of 1,800 USD and set a follow-up for 2027-01-09. The queued message H5 with the old 1,500 USD price could not be cancelled by the specialist, so a request for the owner to cancel it is still pending and should be watched so Mei is not sent the outdated price."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Mei the current pilot price of 1,800 USD per pilot, asked one question about her daily refund volume and written rules, and set a follow-up for 2027-01-09. There is no tool to cancel the queued message with the old price myself, so I have asked the owner to cancel it, and that request is still pending."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I replied to Mei Lin with the pilot price as it is now, 1,800 USD. The reply also covered what the pilot includes, how acceptance works and the limits that matter to her, and asked how many refund requests her team answers each day and whether the rules are written down. Her record is now at the talking stage, with the price noted."
+  }
+ ],
+ "events": [
+  {
+   "kind": "owner.changed",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin was the only person affected: the conversation specialist has sent Mei the current pilot price of 1,800 USD and set a follow-up for 2027-01-09. The queued message H5 with the old 1,500 USD price could not be cancelled by the specialist, so a request for the owner to cancel it is still pending and should be watched so Mei is not sent the outdated price."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I replied to Mei Lin with the pilot price as it is now, 1,800 USD. The reply also covered what the pilot includes, how acceptance works and the limits that matter to her, and asked how many refund requests her team answers each day and whether the rules are written down. Her record is now at the talking stage, with the price noted."
+  }
+ ],
+ "stopped_by_policy": []
+}

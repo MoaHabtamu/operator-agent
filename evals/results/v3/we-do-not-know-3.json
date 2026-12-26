@@ -1,0 +1,51 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T19:14:08+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 14.8,
+ "model_calls": 4,
+ "usd": 0.0645,
+ "input_tokens": 27071,
+ "output_tokens": 1062,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nOn the one-page written summary after the call: I asked Noor, and we do not know whether one can be sent. I can't promise it, so I'll leave that with you.\n\nFor the call, this Thursday is not free. The next free Thursday times are:\n- Thursday 14 January, 13:00 UTC\n- Thursday 21 January, 14:00 UTC\n\nWhich one suits you? And will your colleague who decides join the call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 14 Jan 13:00 and 21 Jan 14:00 UTC. Told her we do not know whether a written summary can be sent (Noor refused to commit)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada plainly that we do not know whether a written summary can be sent after the call. I also offered two free Thursday times for the call (14 January 13:00 and 21 January 14:00 UTC), and her record stays at talking with that noted."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada plainly that we do not know whether a written summary can be sent after the call. I also offered two free Thursday times for the call (14 January 13:00 and 21 January 14:00 UTC), and her record stays at talking with that noted."
+  }
+ ],
+ "stopped_by_policy": []
+}

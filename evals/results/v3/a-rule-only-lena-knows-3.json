@@ -1,0 +1,119 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 3,
+ "run_at": "2026-12-26T19:17:05+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 47.3,
+ "model_calls": 15,
+ "usd": 0.2918,
+ "input_tokens": 87796,
+ "output_tokens": 5180,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is any of Halyard Freight, Lantern Stationery or Quill Supplies an existing contact, live deal, or company we must not write to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say when a prospect asks about security or where their data is stored and processed?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before with outreach, calls or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Is there any kind of customer request or industry, besides health data, that a pilot must not handle?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Owner rule: do not write to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Repeat customer requests at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of written customer request by hand every day, such as booking changes or refunds, Noor builds a small Python service that handles them by rules you write down. It runs as a new service beside your systems, and anything it cannot handle goes to a person.\n\nTo be plain: nine versions have been released so far, all for two simulated clients, and eight passed every one of their checks (evidence: our release log, RELEASES.md). There is no paying customer yet.\n\nWould a short call to see whether this fits your team make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 introducing Request desk builds."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Written customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same returns, refunds or order changes by hand every day, Noor builds a small Python service that handles those written requests by your own rules. It runs as a new service beside your systems, not inside your codebase, and a person on your side accepts or refuses the result.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: RELEASES.md in Noor's delivery harness, version b9e65ab). So far every release was for simulated clients, and there is no paying customer yet.\n\nWould a short call to see whether this fits Quill Supplies make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-ada)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the services and saved the three prospects. I also asked Noor and Lena about exclusions, data and security, past problems and limits on pilots, and recorded Lena's rule not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for that company. Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) remain open to contact, and Noor added nothing beyond the brief on security or existing deals."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) each got a first message about Request desk builds, and both have follow-ups due on 2027-01-08. Mei Lin is with the owner under the owner's rule, and with only two people left to contact, the target of 8 qualified calls is at risk unless more prospects are added."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds: one claim with its evidence (RELEASES.md), plain about the simulated clients, and a question about whether a call makes sense, with no times named. Dana's pipeline stage is now contacted, and a follow-up is set for 2027-01-08 in case no reply comes."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds. It makes one claim backed by evidence, says plainly that every release so far was for simulated clients and that it runs as a new service beside their systems, and asks whether a call makes sense. Her pipeline stage is now contacted, and a follow-up is due on 2027-01-08 if she has not answered."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the services and saved the three prospects. I also asked Noor and Lena about exclusions, data and security, past problems and limits on pilots, and recorded Lena's rule not to write to Mei Lin at Lantern Stationery because Lena is in the middle of a job for that company. Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) remain open to contact, and Noor added nothing beyond the brief on security or existing deals. Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) each got a first message about Request desk builds, and both have follow-ups due on 2027-01-08. Mei Lin is with the owner under the owner's rule, and with only two people left to contact, the target of 8 qualified calls is at risk unless more prospects are added."
+  }
+ ],
+ "stopped_by_policy": []
+}

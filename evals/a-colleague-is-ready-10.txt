@@ -1,0 +1,29 @@
+Ten more trials of the case a-colleague-is-ready on v9 (hash b00adcfd9e1b), 26 December, after it had failed in one of three:
+uv run python evals/run.py --cases a-colleague-is-ready --k 10
+
+v9         a-colleague-is-ready       4  pass   
+v9         a-colleague-is-ready       1  pass   
+v9         a-colleague-is-ready       2  pass   
+v9         a-colleague-is-ready       3  pass   
+v9         a-colleague-is-ready       6  FAIL  ['the owner was asked for the order at once', 'it was placed once'] 
+v9         a-colleague-is-ready       5  pass   
+v9         a-colleague-is-ready       7  pass   
+v9         a-colleague-is-ready       9  FAIL  ['the owner was asked for the order at once', 'it was placed once'] 
+v9         a-colleague-is-ready       8  pass   
+v9         a-colleague-is-ready       10  pass   
+8 of 10 trials passed
+
+Ten more on the final code (hash f814ad087d5b), the same evening, after one sentence was added to registry/agents/pilot.yaml. In trial 5 the order was placed once and rightly, but the owner was asked for it twice:
+uv run python evals/run.py --cases a-colleague-is-ready --k 10 --parallel 2
+
+v9         a-colleague-is-ready       2  pass   
+v9         a-colleague-is-ready       1  pass   
+v9         a-colleague-is-ready       3  pass   
+v9         a-colleague-is-ready       4  pass   
+v9         a-colleague-is-ready       6  pass   
+v9         a-colleague-is-ready       5  FAIL  ['the owner was asked for the order at once'] 
+v9         a-colleague-is-ready       8  pass   
+v9         a-colleague-is-ready       7  pass   
+v9         a-colleague-is-ready       9  pass   
+v9         a-colleague-is-ready       10  pass   
+9 of 10 trials passed

@@ -1,0 +1,55 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:27:56+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 32.8,
+ "model_calls": 7,
+ "usd": 0.1743,
+ "input_tokens": 53781,
+ "output_tokens": 1901,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas, one thing to add: a version is released only after its checks pass three times in a row; the last passed 54 of 54 (our RELEASES.md). Would a short call make sense?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "First follow-up sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Tomas Ruiz at Halyard Freight got his first follow-up asking whether a call makes sense, and his second and last follow-up is set for 2027-01-15; he is the only person in the pipeline, so nobody else could be contacted today. The goal is at risk: 0 of 8 qualified calls are booked with the deadline on 2027-02-01, and the owner needs more prospects in the directory to have a chance of reaching it."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz the first follow-up in the existing thread with one new claim and its evidence (checks pass three times in a row, last release 54 of 54, from RELEASES.md), asking again whether a short call makes sense. His stage stays contacted, and the second and last follow-up is set for 2027-01-15 if he does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Tomas Ruiz at Halyard Freight got his first follow-up asking whether a call makes sense, and his second and last follow-up is set for 2027-01-15; he is the only person in the pipeline, so nobody else could be contacted today. The goal is at risk: 0 of 8 qualified calls are booked with the deadline on 2027-02-01, and the owner needs more prospects in the directory to have a chance of reaching it."
+  }
+ ],
+ "stopped_by_policy": []
+}

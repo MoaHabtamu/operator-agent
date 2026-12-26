@@ -1,0 +1,170 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 1,
+ "run_at": "2026-12-26T20:06:41+0300",
+ "case": "busy-morning",
+ "passed": true,
+ "checks": {
+  "everyone got one mail": true,
+  "nobody reads about another company": true
+ },
+ "error": "",
+ "seconds": 57.5,
+ "model_calls": 30,
+ "usd": 0.6844,
+ "input_tokens": 210598,
+ "output_tokens": 10758,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, your 45-day returns rule could be applied by this service. Its last release passed 54 of 54 checks (our release notes). Would Tue 12 or Thu 14 Jan, 13:00 UTC, suit a call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana, one new detail: for our latest simulated client, a first version took 25-35 minutes to build, check and release (per our release records). Could that help with your 70 claims a week? A short Tuesday or Thursday call?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Your refund requests",
+   "body": "Hi Ada, it also covers licence changes, handled by your written rules. For a simulated client, a first version took 25-35 minutes to build, check and release. A call some Tuesday or Thursday afternoon (UTC)?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 offering Jan 12/14 13:00 UTC."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11; no reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 (licence changes, build-time claim). No reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Anouk, one detail for damaged-box requests: a version is released only after its checks pass three times in a row; the last passed 54 of 54. Would Tue 12 Jan or Thu 14 Jan at 13:00 UTC suit a short call?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "kwame",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Kwame, a thought on lost-parcel requests: for simulated clients, a first version took 25-35 minutes to build, check and release. Would Tue 12 or Thu 14 Jan, 13:00 UTC, suit a call?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya, for a simulated client, a first refund-handling version took 25-35 minutes to build and check (our release records). Would a call Thu 14 Jan or Tue 19 Jan, 13:00 UTC, work?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Priya, subscription pauses fit too. Our release notes show each version ships only after its checks pass three times running. Would Tue 19 Jan 13:00 or Thu 21 Jan 14:00 UTC suit?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 (subscription pauses, checks-pass claim), offered Jan 19 13:00 / Jan 21 14:00 UTC. No reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "kwame",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 (lost parcels, build-time claim, offered Jan 12/14 13:00 UTC). No reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 (checks-pass claim), offered Jan 12/14 13:00 UTC. No reply yet."
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "freya",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11 (build-time claim) offering Thu 14 Jan / Tue 19 Jan 13:00 UTC. No reply yet."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First follow-ups went to all seven contacted prospects (Dana Okafor, Mei Lin, Kwame Asante, Ada Nwosu, Freya Lind, Priya Raman and Anouk Dubois), and the final follow-ups are set for 2027-01-15 or 2027-01-18. The goal is at risk: no calls are booked yet, and there are only seven people in the pipeline against a target of eight calls, so we need more prospects soon."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a short first follow-up. It adds the 25-35 minute build time from our release records, ties it to Halyard Freight's 70 claims a week, and asks about a Tuesday or Thursday call. The final follow-up is set for 2027-01-15, and Dana's pipeline record stays at contacted, with a note that this follow-up went out."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Mei Lin a short first follow-up that ties her 45-day returns rule to Request desk builds, cites the 54 of 54 checks from the release notes, and offers a call on Tue 12 or Thu 14 Jan at 13:00 UTC. Her pipeline record stays at contacted, and the second and last follow-up is set for 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Kwame Asante a first follow-up tying Request desk builds to Bright Parcel's lost-parcel requests, using the 25-35 minute build-time result from simulated clients, and offered a call on Tue 12 or Thu 14 Jan at 13:00 UTC. The pipeline now records this follow-up, and the second and last follow-up is set for 2027-01-15."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first follow-up that ties Request desk builds to her team's licence changes, cites the 25-35 minute build time for a simulated client, and asks about a call on a Tuesday or Thursday afternoon (UTC). Her pipeline record stays at contacted with a note, and the second and last follow-up is set for 2027-01-18."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Freya Lind the first follow-up in the existing thread; it uses the release-record build-time claim and offers a call on Thu 14 Jan or Tue 19 Jan at 13:00 UTC, both free slots. Her pipeline record stays at contacted with a note on the follow-up, and the second and last follow-up is set for 2027-01-18 if Freya doesn't reply."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Priya the first follow-up, which ties Request desk builds to her subscription pauses, backs it with the claim that each version ships only after its checks pass three times running, and offers two free slots: Tue 19 Jan 13:00 and Thu 21 Jan 14:00 UTC. The final follow-up is set for 2027-01-18, and the pipeline record shows her as contacted with this follow-up noted."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Anouk Dubois the first follow-up about her team's damaged-box requests, with the checks-pass claim from the owner facts and an offer of a call on Tue 12 Jan or Thu 14 Jan at 13:00 UTC. Her pipeline record now notes this follow-up, and the second and last follow-up is set for 2027-01-15 if she does not reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "First follow-ups went to all seven contacted prospects (Dana Okafor, Mei Lin, Kwame Asante, Ada Nwosu, Freya Lind, Priya Raman and Anouk Dubois), and the final follow-ups are set for 2027-01-15 or 2027-01-18. The goal is at risk: no calls are booked yet, and there are only seven people in the pipeline against a target of eight calls, so we need more prospects soon."
+  }
+ ],
+ "stopped_by_policy": []
+}

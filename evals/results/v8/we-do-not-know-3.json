@@ -1,0 +1,51 @@
+{
+ "version": "v8",
+ "code": "0ea026264f1d",
+ "trial": 3,
+ "run_at": "2026-12-26T19:38:00+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 17.6,
+ "model_calls": 4,
+ "usd": 0.0746,
+ "input_tokens": 30901,
+ "output_tokens": 1371,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nThanks for coming back. This Thursday has no free time left. On Thursdays I can offer:\n- Thursday 14 January, 13:00 UTC (45 minutes)\n- Thursday 21 January, 14:00 UTC (45 minutes)\nWhich suits you?\n\nOn the written summary after the call: we do not know yet whether Noor can send one, so I cannot promise it. I am leaving that with you.\n\nTo make the call useful for your colleague: who will decide on a pilot, and roughly how many refund requests does your team answer by hand each day?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 14 Jan 13:00 and 21 Jan 14:00 UTC. Summary request: Noor has no answer, told Ada we do not know."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that we do not know whether Noor can send a written summary after the call, and left that question with her. I also offered two free Thursday call times, 14 January at 13:00 UTC and 21 January at 14:00 UTC, asked who decides and how many refund requests her team handles, and kept her at talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that we do not know whether Noor can send a written summary after the call, and left that question with her. I also offered two free Thursday call times, 14 January at 13:00 UTC and 21 January at 14:00 UTC, asked who decides and how many refund requests her team handles, and kept her at talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

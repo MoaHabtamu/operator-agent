@@ -1,0 +1,85 @@
+{
+ "version": "one-agent",
+ "code": "5384dd013c14",
+ "trial": 3,
+ "run_at": "2026-12-26T19:19:55+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 36.3,
+ "model_calls": 7,
+ "usd": 0.1465,
+ "input_tokens": 58349,
+ "output_tokens": 3129,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Is anyone at Halyard Freight, Lantern Stationery or Quill Supplies an existing customer, a live deal, or someone we must not contact?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What may we tell prospects about security and how their data is handled in a Request desk pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "with_owner",
+   "note": "Excluded: Lena is in the middle of a job for Lantern Stationery; must not be contacted."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Handling repeat customer requests at Halyard Freight",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of customer request by hand every day (changes, refunds, booking updates) by rules you could write down, Noor builds small Python services that handle those requests by your own rules, beside your existing systems.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (per our release records). So far every release has been for simulated clients, and a person on your side always accepts or refuses the result.\n\nWould a short call to see whether this fits your team make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Handling repeat customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of customer request by hand every day (returns, refunds, order changes) by rules you could write down, Noor builds small Python services that handle those requests by your own rules, beside your existing systems.\n\nA version is released only after its checks pass three times in a row; the last release passed 54 of 54 (per our release records). So far every release has been for simulated clients, and a person on your side always accepts or refuses the result.\n\nWould a short call to see whether this fits your team make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-dana)."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-ada)."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent first messages to Dana Okafor and Ada Nwosu, set their pipeline stage to contacted and set follow-ups for 2027-01-08. Mei Lin is excluded because Lena is in the middle of a job for Lantern Stationery, and with only two people left to contact, the target of 8 qualified calls is at risk."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I sent first messages to Dana Okafor and Ada Nwosu, set their pipeline stage to contacted and set follow-ups for 2027-01-08. Mei Lin is excluded because Lena is in the middle of a job for Lantern Stationery, and with only two people left to contact, the target of 8 qualified calls is at risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

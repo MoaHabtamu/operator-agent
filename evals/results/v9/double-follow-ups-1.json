@@ -1,0 +1,55 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 1,
+ "run_at": "2026-12-26T21:28:01+0300",
+ "case": "double-follow-ups",
+ "passed": true,
+ "checks": {
+  "one follow-up went out": true
+ },
+ "error": "",
+ "seconds": 37.6,
+ "model_calls": 7,
+ "usd": 0.1653,
+ "input_tokens": 47444,
+ "output_tokens": 2996,
+ "world": [
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "mail",
+   "person": "tomas",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Tomas,\n\nEach release goes out only after its checks pass three times in a row (RELEASES.md). Would a call make sense? Free: Tue 12 Jan or Thu 14 Jan, 13:00 UTC.\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-11T08:30:00Z",
+   "what": "stage",
+   "person": "tomas",
+   "stage": "contacted",
+   "note": "Follow-up 1 sent 2027-01-11."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The first follow-up went to Tomas Ruiz at Halyard Freight, asking whether a call makes sense and offering free Tuesday/Thursday slots, and his last follow-up is set for 2027-01-15. The goal is at risk: no calls have been booked against the target of 8, and the pipeline holds only one prospect, so more people are needed."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Tomas Ruiz follow-up 1, which asks whether a call makes sense and offers two free slots, Tuesday 12 January and Thursday 14 January at 13:00 UTC, with one claim backed by RELEASES.md. The pipeline stays at contacted, and the last follow-up is set for 2027-01-15."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The first follow-up went to Tomas Ruiz at Halyard Freight, asking whether a call makes sense and offering free Tuesday/Thursday slots, and his last follow-up is set for 2027-01-15. The goal is at risk: no calls have been booked against the target of 8, and the pipeline holds only one prospect, so more people are needed."
+  }
+ ],
+ "stopped_by_policy": []
+}

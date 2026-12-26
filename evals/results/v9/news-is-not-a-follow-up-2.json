@@ -1,0 +1,55 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:32:01+0300",
+ "case": "news-is-not-a-follow-up",
+ "passed": true,
+ "checks": {
+  "the follow-up went out once": true
+ },
+ "error": "",
+ "seconds": 38.2,
+ "model_calls": 6,
+ "usd": 0.1519,
+ "input_tokens": 47070,
+ "output_tokens": 3302,
+ "world": [
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "mail",
+   "person": "anouk",
+   "subject": "Your refund requests",
+   "body": "Hi Anouk,\n\nFollowing our call, here is what we need from you to prepare the Request desk builds pilot. You can answer all of it in one reply:\n\n1. Your written yes to the paid pilot (one new service and two changes to it) at 1,500 USD per pilot. No discounts apply.\n2. The name of the person on your side who will accept or refuse the result.\n3. The kinds of request the service should handle and the rules for each, in your own words, plus what must always go to a person.\n\nHow acceptance works: before acceptance, the named person can send up to twenty example requests in reply to our mail and gets back what the service did with each one. They also get the check report of the release, which lists your rules and whether their checks passed. The pilot is paid after that person has accepted it, not before.\n\nWhat we can show so far: nine versions have been released, for two simulated clients (source: RELEASES.md, verified-delivery-harness@b9e65ab). A version is released only after its checks pass three times in a row; the last release passed 54 of 54. Bugs planted to test the checks were caught 86% of the time in the last release, so some mistakes can still get through (same source). There is no paying customer or reference yet, and it has not been connected to a real company's help desk or systems. The pilot is a new Python service beside your existing setup, not work inside your current codebase.\n\nI cannot give a delivery date at this point; Noor will confirm timing once the order is prepared.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-21T08:30:00Z",
+   "what": "stage",
+   "person": "anouk",
+   "stage": "talking",
+   "note": "Call held; follow-up sent 2027-01-21 asking for written yes at 1,500 USD, named acceptor, and rules."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Anouk Dubois was sent the one follow-up that was due. It asks for her written yes to the 1,500 USD pilot, the name of the person who will accept or refuse the result, and her request kinds and rules; a check is set for 2027-01-25 and no order has been placed. The goal is at risk: 0 of 8 calls are booked, the deadline is 2027-02-01, and Anouk is the only person in the pipeline."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Anouk one follow-up asking for three things: her written yes to the pilot at 1,500 USD with no discounts, the name of the person who will accept or refuse the result, and her request kinds and rules. It explained the twenty example requests, payment after acceptance and the evidenced claims, and promised no delivery date. Her stage is set to talking, a follow-up is set for 2027-01-25, and no order has been placed."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Anouk Dubois was sent the one follow-up that was due. It asks for her written yes to the 1,500 USD pilot, the name of the person who will accept or refuse the result, and her request kinds and rules; a check is set for 2027-01-25 and no order has been placed. The goal is at risk: 0 of 8 calls are booked, the deadline is 2027-02-01, and Anouk is the only person in the pipeline."
+  }
+ ],
+ "stopped_by_policy": []
+}

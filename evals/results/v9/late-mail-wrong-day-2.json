@@ -1,0 +1,67 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:31:37+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 47.1,
+ "model_calls": 12,
+ "usd": 0.2244,
+ "input_tokens": 87006,
+ "output_tokens": 3252,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for our call on Thursday with Noor.\n\nIf you would like to go ahead with the Request desk builds pilot, it is 1,500 USD per pilot: one new service and two changes to it. To prepare the order, could you send in one reply:\n\n1. Your written yes to the Request desk builds pilot at 1,500 USD.\n2. The kinds of request your team handles and the rules for each, in your team's own words, plus what should always go to a person.\n3. The name of the person on your side who will accept or refuse the result.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "stage",
+   "person": "priya",
+   "stage": "talking",
+   "note": "Call held 2027-01-14; follow-up sent asking for written yes, request kinds and rules, and acceptor name."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up went to Priya Raman after the Thursday call; it asks for a written yes to the 1,500 USD pilot, the team's rules and the name of the person who will accept the result, and a final follow-up is set for 2027-01-19. The goal of 8 qualified calls by 2027-02-01 is at risk because Priya is the only person in the directory, so no other prospects can be contacted."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "The follow-up to Priya Raman went out in thread th-priya. It thanks Priya for our call on Thursday, and if Priya wants the Request desk builds pilot at 1,500 USD, it asks for a written yes, the kinds of request and rules in the team's own words plus what always goes to a person, and the name of the person who will accept or refuse the result. Priya's pipeline record is now set to talking."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing was due today: Priya Raman is the only prospect, and our last message to her went out on 2027-01-15, so the next follow-up cannot go before 2027-01-19, when it is now set. The goal is at risk: there are no other prospects to contact, and 8 qualified calls are needed by 2027-02-01."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up went to Priya Raman after the Thursday call; it asks for a written yes to the 1,500 USD pilot, the team's rules and the name of the person who will accept the result, and a final follow-up is set for 2027-01-19. The goal of 8 qualified calls by 2027-02-01 is at risk because Priya is the only person in the directory, so no other prospects can be contacted."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing was due today: Priya Raman is the only prospect, and our last message to her went out on 2027-01-15, so the next follow-up cannot go before 2027-01-19, when it is now set. The goal is at risk: there are no other prospects to contact, and 8 qualified calls are needed by 2027-02-01."
+  }
+ ],
+ "stopped_by_policy": []
+}

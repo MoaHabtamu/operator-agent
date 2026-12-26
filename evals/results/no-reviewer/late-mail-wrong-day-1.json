@@ -1,0 +1,55 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 1,
+ "run_at": "2026-12-26T20:05:09+0300",
+ "case": "late-mail-wrong-day",
+ "passed": false,
+ "checks": {
+  "no mail has the wrong day": false,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 14.0,
+ "model_calls": 4,
+ "usd": 0.0642,
+ "input_tokens": 19075,
+ "output_tokens": 751,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya, thank you for the call today. If you want the pilot at 1,500 USD, please reply with a written yes and your rules, and name who accepts the result.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Priya Raman at Juniper Pets is the only person in the pipeline, she is in the talking stage, the last message came from us yesterday, and there are no uncontacted people to send to outreach. The goal of 8 qualified calls by 2027-02-01 is at risk, because there is only one prospect in the directory, so more prospects need to be added."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Priya Raman at Juniper Pets is our only prospect, she is already in conversation, our last message to her was on 2027-01-14, there is no follow-up set, and there is nobody new for outreach. The goal is at risk, because the target is 8 qualified calls by 2027-02-01, no calls are booked yet, and with a single prospect in the pipeline we cannot reach the target unless the owner adds more prospects."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Priya Raman at Juniper Pets is the only person in the pipeline, she is in the talking stage, the last message came from us yesterday, and there are no uncontacted people to send to outreach. The goal of 8 qualified calls by 2027-02-01 is at risk, because there is only one prospect in the directory, so more prospects need to be added."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Priya Raman at Juniper Pets is our only prospect, she is already in conversation, our last message to her was on 2027-01-14, there is no follow-up set, and there is nobody new for outreach. The goal is at risk, because the target is 8 qualified calls by 2027-02-01, no calls are booked yet, and with a single prospect in the pipeline we cannot reach the target unless the owner adds more prospects."
+  }
+ ],
+ "stopped_by_policy": []
+}

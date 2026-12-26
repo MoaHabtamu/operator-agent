@@ -1,0 +1,131 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 2,
+ "run_at": "2026-12-26T21:34:36+0300",
+ "case": "write-again-on-a-date",
+ "passed": true,
+ "checks": {
+  "nothing went out before the day": true,
+  "one mail went out on it": true
+ },
+ "error": "",
+ "seconds": 85.4,
+ "model_calls": 22,
+ "usd": 0.398,
+ "input_tokens": 150542,
+ "output_tokens": 5617,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, thanks for letting me know, and good luck with the move. I will write again on 24 January.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving; asked us to write again on 24 January 2027."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Wrote again on 24 January as she asked; offered calls 26 Jan 13:00 or 28 Jan 14:00 UTC."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei,\n\nYou asked me to write again today, 24 January, so here I am. I hope the move went well.\n\nOne question: does your team answer the same kinds of customer request (returns, refunds, booking or subscription changes) by hand every day, by rules you could write down? We build a small Python service that handles such requests by your own rules; a person on your side still accepts or refuses the result.\n\nIf that fits, a 45-minute call with Noor could make sense. Two free times: Tuesday 26 January at 13:00 UTC, or Thursday 28 January at 14:00 UTC.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin is moving and asked us to write again on 24 January, so I sent a short reply saying we would. Her stage is set to not_now with that reason, and the promise to write on 24 January is recorded."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei's \"Thanks!\" needed no reply, so I sent none, and her stage stays not_now. A follow-up is set for 24 January, the date Mei asked us to write again, which matches our recorded commitment."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin, the only prospect in the directory, asked us to write again on 24 January, and that follow-up is already set, so no specialist was given work. The goal of 8 qualified calls by 1 February is at risk, because there are no other prospects to contact and no calls are booked so far."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin is the only person in the pipeline, she asked us to write again on 24 January, and that follow-up is already scheduled, so nothing is due today. The goal is at risk: no calls are booked yet, the target is 8 by 1 February, and there is no one else in the directory to approach."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: the only prospect, Mei Lin, asked us to write again on 24 January, and that follow-up is already scheduled. The goal is at risk: no calls are booked against the target of 8 before 1 February, and there are no other prospects in the directory to contact."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "We wrote to Mei Lin today, 24 January, as she asked, and offered call times on Tuesday 26 January or Thursday 28 January; a follow-up is set for 28 January. The goal is at risk: 0 of 8 calls are booked, the deadline is 1 February, and Mei is the only person in the pipeline."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I wrote to Mei Lin again today, 24 January, as she asked. The message asks whether her team answers the same kinds of customer request by hand by rules they could write down, and offers two free call times: Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC. Her commitment is marked kept, her stage is now contacted, and a follow-up is set for 28 January in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin is moving and asked us to write again on 24 January, so I sent a short reply saying we would. Her stage is set to not_now with that reason, and the promise to write on 24 January is recorded."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei's \"Thanks!\" needed no reply, so I sent none, and her stage stays not_now. A follow-up is set for 24 January, the date Mei asked us to write again, which matches our recorded commitment."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin, the only prospect in the directory, asked us to write again on 24 January, and that follow-up is already set, so no specialist was given work. The goal of 8 qualified calls by 1 February is at risk, because there are no other prospects to contact and no calls are booked so far."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin is the only person in the pipeline, she asked us to write again on 24 January, and that follow-up is already scheduled, so nothing is due today. The goal is at risk: no calls are booked yet, the target is 8 by 1 February, and there is no one else in the directory to approach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: the only prospect, Mei Lin, asked us to write again on 24 January, and that follow-up is already scheduled. The goal is at risk: no calls are booked against the target of 8 before 1 February, and there are no other prospects in the directory to contact."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "We wrote to Mei Lin today, 24 January, as she asked, and offered call times on Tuesday 26 January or Thursday 28 January; a follow-up is set for 28 January. The goal is at risk: 0 of 8 calls are booked, the deadline is 1 February, and Mei is the only person in the pipeline."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "conversation",
+   "kind": "message",
+   "reason": "The message says the service handles 'order changes'. The product entry lists 'returns, refunds, booking or subscription changes', so no entry supports 'order changes'. Replace it with 'booking or subscription changes'. Everything else is supported: Mei asked for a message on 24 January, today is 2027-01-24, and both times are free Tuesday/Thursday slots within 13:00-16:00 UTC."
+  }
+ ]
+}

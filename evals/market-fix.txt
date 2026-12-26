@@ -1,0 +1,6 @@
+The simulated owner stopped a real order because a question quoted a customer's example with the word "cancel" (traces/second-run/v9-first, apr-12).
+The test for the repair, three times with the market as it was in that run and three times with market/world.py as it is, 26 December:
+python -m pytest tests/test_market_week.py -k simulated_owner
+
+before: 1 failed, 1 failed, 1 failed
+after:  1 passed, 1 passed, 1 passed

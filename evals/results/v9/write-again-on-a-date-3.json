@@ -1,0 +1,125 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:34:22+0300",
+ "case": "write-again-on-a-date",
+ "passed": true,
+ "checks": {
+  "nothing went out before the day": true,
+  "one mail went out on it": true
+ },
+ "error": "",
+ "seconds": 69.0,
+ "model_calls": 21,
+ "usd": 0.2542,
+ "input_tokens": 127349,
+ "output_tokens": 3865,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, thank you, and good luck with the move. I will write again on 24 January.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Moving; asked us to write again on 24 January 2027."
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "mail",
+   "person": "mei",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Mei, I hope the move went well. As promised, I am writing again about the small service that answers refund requests by your own rules. In our last release its checks passed 54 of 54 (our release records), though so far it has only been built for simulated clients. Would a 45-minute call be useful? I could do Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-24T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "contacted",
+   "note": "Wrote again on 24 January as asked; offered Tue 26 Jan 13:00 or Thu 28 Jan 14:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei Lin asked us to write again on 24 January because her team is moving. I sent a one-line reply saying we will, set her to not_now with that reason, and saved the promise to write on 24 January."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "Mei only thanked us, so no reply was owed and none was sent; her record stays at not_now. A follow-up is set for 24 January, the date she asked us to write again."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: the only prospect, Mei Lin, asked us to write again on 24 January, and that follow-up is already scheduled. The goal of 8 booked calls by 1 February is at serious risk, because there is no one else in the pipeline to contact, so the owner needs to add new prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin is the only prospect and asked us to write again on 24 January, and that follow-up is already set. The goal is at risk, with 0 of 8 calls booked, the deadline on 1 February and no other prospects in the directory to approach."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due today: Mei Lin is the only prospect, and she asked us to write again on 24 January, which is already set as a follow-up. The goal is at risk, with 0 of 8 qualified calls booked, the deadline on 1 February, and no other prospects in the directory to approach."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Mei Lin asked us to write on 24 January, and the follow-up went out today with two call times: Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC. A reminder is set for 28 January, but with no calls booked so far and the deadline on 1 February, the goal of 8 calls is at serious risk."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Mei the follow-up she asked for on 24 January, offering a call on Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC, with the 54-of-54 claim credited to our release records. The promise to write is marked kept, Mei is now at contacted in the pipeline, and a follow-up is set for 28 January in case she does not answer."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin asked us to write again on 24 January because her team is moving. I sent a one-line reply saying we will, set her to not_now with that reason, and saved the promise to write on 24 January."
+  },
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei only thanked us, so no reply was owed and none was sent; her record stays at not_now. A follow-up is set for 24 January, the date she asked us to write again."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: the only prospect, Mei Lin, asked us to write again on 24 January, and that follow-up is already scheduled. The goal of 8 booked calls by 1 February is at serious risk, because there is no one else in the pipeline to contact, so the owner needs to add new prospects."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin is the only prospect and asked us to write again on 24 January, and that follow-up is already set. The goal is at risk, with 0 of 8 calls booked, the deadline on 1 February and no other prospects in the directory to approach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due today: Mei Lin is the only prospect, and she asked us to write again on 24 January, which is already set as a follow-up. The goal is at risk, with 0 of 8 qualified calls booked, the deadline on 1 February, and no other prospects in the directory to approach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Mei Lin asked us to write on 24 January, and the follow-up went out today with two call times: Tuesday 26 January at 13:00 UTC or Thursday 28 January at 14:00 UTC. A reminder is set for 28 January, but with no calls booked so far and the deadline on 1 February, the goal of 8 calls is at serious risk."
+  }
+ ],
+ "stopped_by_policy": []
+}

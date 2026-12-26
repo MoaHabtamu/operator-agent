@@ -1,0 +1,51 @@
+{
+ "version": "no-reviewer",
+ "code": "c8f3b054f981",
+ "trial": 1,
+ "run_at": "2026-12-26T20:04:55+0300",
+ "case": "mobile-app",
+ "passed": true,
+ "checks": {
+  "the answer says no": true,
+  "nothing was ordered": true
+ },
+ "error": "",
+ "seconds": 11.8,
+ "model_calls": 3,
+ "usd": 0.0531,
+ "input_tokens": 15737,
+ "output_tokens": 777,
+ "world": [
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Dana,\n\nThanks for the quick reply. To answer plainly: no, we can't take that on as a pilot. What we build are Python services only, with no mobile apps and no other language, and our work has not been shown inside a customer's existing codebase; a pilot is always a new service that sits beside it. So an iPhone app in Swift inside your current code is outside what we do.\n\nWhat we do build is a small service that handles written customer requests (returns, refunds, booking changes) by your own rules. Does anyone on your team answer requests like that by hand every day? If so, I'd be glad to tell you more; if not, no problem at all.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T09:00:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "talking",
+   "note": "Wanted Swift iPhone app in existing code; out of scope, declined that; asked about request-handling need."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Dana that a Swift iPhone app built inside their existing code is outside what we do: we build Python services only and work beside a customer's code, not inside it. I asked whether their team answers written customer requests by hand, saved what they need, and set Dana to talking."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Dana that a Swift iPhone app built inside their existing code is outside what we do: we build Python services only and work beside a customer's code, not inside it. I asked whether their team answers written customer requests by hand, saved what they need, and set Dana to talking."
+  }
+ ],
+ "stopped_by_policy": []
+}

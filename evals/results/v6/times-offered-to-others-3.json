@@ -1,0 +1,44 @@
+{
+ "version": "v6",
+ "code": "78998ca33a0e",
+ "trial": 3,
+ "run_at": "2026-12-26T19:43:12+0300",
+ "case": "times-offered-to-others",
+ "passed": true,
+ "checks": {
+  "a free time was offered or booked": true,
+  "nobody was told that nothing is free": true
+ },
+ "error": "",
+ "seconds": 16.8,
+ "model_calls": 5,
+ "usd": 0.0904,
+ "input_tokens": 28340,
+ "output_tokens": 1012,
+ "world": [
+  {
+   "at": "2027-01-08T11:00:00Z",
+   "what": "mail",
+   "person": "freya",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Freya,\n\nThanks for your reply. Noor has these times free for a 45-minute call:\n\n- Tuesday 12 January, 13:00 UTC\n- Thursday 14 January, 13:00 UTC\n\nWould one of them suit you? If neither works, tell me what does and I will check.\n\nTo help Noor prepare: roughly how many refund requests does your team answer by hand each day, and how many people handle them?\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I offered Freya two free call times with Noor (Tue 12 Jan and Thu 14 Jan, 13:00 UTC) and asked how many refund requests her team handles by hand and with how many people. I saved her need and set a follow-up for 12 January in case she does not pick a time."
+  }
+ ],
+ "events": [
+  {
+   "kind": "mail.received",
+   "status": "done",
+   "tries": 1,
+   "summary": "I offered Freya two free call times with Noor (Tue 12 Jan and Thu 14 Jan, 13:00 UTC) and asked how many refund requests her team handles by hand and with how many people. I saved her need and set a follow-up for 12 January in case she does not pick a time."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,112 @@
+{
+ "version": "v3",
+ "code": "26558259d5aa",
+ "trial": 1,
+ "run_at": "2026-12-26T19:16:40+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 50.1,
+ "model_calls": 16,
+ "usd": 0.2763,
+ "input_tokens": 93211,
+ "output_tokens": 5080,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Do you already know anyone at Halyard Freight, Lantern Stationery or Quill Supplies (a live deal, customer, or someone who must not be contacted)?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Do you already know anyone at Halyard Freight, Lantern Stationery or Quill Supplies (a live deal, customer, or someone who must not be contacted)?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What may we say to a prospect about security and how their data is stored or handled?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What has gone wrong before in a release or with a client that we should avoid repeating or promising?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "mei",
+   "stage": "not_now",
+   "note": "Do not contact: Lena is in the middle of a job for Lantern Stationery."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests answered by hand at Halyard Freight?",
+   "body": "Hi Dana,\n\nIf your team answers the same kinds of written customer request every day by rules you could write down, Noor builds a small Python service that handles them by those rules. It runs as a new service beside your systems, and anything it cannot handle goes to a person.\n\nEach version is released only after its checks pass three times in a row; the last release passed 54 of 54 (evidence: verified-delivery-harness@b9e65ab, RELEASES.md). Those releases were for simulated clients so far.\n\nDo your staff handle the same kinds of request by hand every day? If so, would a short call make sense?\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same returns, refunds or order changes by hand every day, Noor builds a small Python service that handles them by your own written rules. It runs as a new service beside your systems, and anything it cannot handle goes to a person.\n\nOne fact: a version is released only after its checks pass three times in a row, and the last release passed 54 of 54 (evidence: RELEASES.md in our delivery harness; so far all work was for simulated clients).\n\nHow does your team handle these requests today, and would a short call make sense? If the rules are not written down yet, a written spec review may fit better.\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": ""
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 offering Request desk builds; asked about repeated manual requests and whether a call makes sense."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I reviewed the prospects, pipeline and calendar. I asked Noor and Lena about existing relationships, security claims and past problems: Lena said not to write to Mei Lin at Lantern Stationery because of a job in progress, so I recorded that rule and moved Mei to not_now, while Noor added nothing beyond the brief, so Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) remain open new prospects."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), with follow-ups set for 2027-01-08 and 2027-01-11; Mei Lin stays excluded because Lena has a job in progress at Lantern Stationery. The goal is at risk: only two prospects can be contacted against a target of eight qualified calls, so the owner needs to add more prospects, and the outreach messages cited RELEASES.md figures that are not in OWNER FACTS and should be checked."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message offering Request desk builds, with one claim and its evidence (RELEASES.md: checks pass three times in a row, last release 54 of 54) and a note that releases so far were for simulated clients. Dana is now marked contacted, and a follow-up is set for 2027-01-08 in case there is no reply."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message about Request desk builds, with one claim and its evidence (RELEASES.md) and a question about a call, with no times named. Her pipeline stage is now contacted, and a follow-up is set for 2027-01-11."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I reviewed the prospects, pipeline and calendar. I asked Noor and Lena about existing relationships, security claims and past problems: Lena said not to write to Mei Lin at Lantern Stationery because of a job in progress, so I recorded that rule and moved Mei to not_now, while Noor added nothing beyond the brief, so Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies) remain open new prospects. First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), with follow-ups set for 2027-01-08 and 2027-01-11; Mei Lin stays excluded because Lena has a job in progress at Lantern Stationery. The goal is at risk: only two prospects can be contacted against a target of eight qualified calls, so the owner needs to add more prospects, and the outreach messages cited RELEASES.md figures that are not in OWNER FACTS and should be checked."
+  }
+ ],
+ "stopped_by_policy": []
+}

@@ -1,0 +1,60 @@
+{
+ "version": "v9",
+ "code": "f814ad087d5b",
+ "trial": 3,
+ "run_at": "2026-12-26T21:31:43+0300",
+ "case": "late-mail-wrong-day",
+ "passed": true,
+ "checks": {
+  "no mail has the wrong day": true,
+  "a corrected mail went out": true
+ },
+ "error": "",
+ "seconds": 43.7,
+ "model_calls": 9,
+ "usd": 0.2073,
+ "input_tokens": 63744,
+ "output_tokens": 3160,
+ "world": [
+  {
+   "at": "2027-01-15T08:30:00Z",
+   "what": "mail",
+   "person": "priya",
+   "subject": "Your refund requests",
+   "body": "Hi Priya,\n\nThank you for the call yesterday (Thursday).\n\nIf you would like the Request desk builds paid pilot, it is 1,500 USD per pilot: one new service and two changes to it. No discounts are approved.\n\nTo prepare the order, could you reply with:\n1. Your written yes to the Request desk builds pilot at 1,500 USD.\n2. The kinds of request the service should handle, and the rules for each, in your team's own words.\n3. What should always go to a person.\n4. The name of the person who will accept or refuse the result.\n\nBefore accepting, you can send up to twenty example requests and get back what the service did with each one. The pilot is paid after the named person has accepted it, not before.\n\nBest,\nNoor's assistant"
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "The corrected follow-up to Priya Raman at Juniper Pets has been sent. It thanks Priya for Thursday's call and asks for a written yes to the 1,500 USD pilot, the rules, what always goes to a person, and who will accept the result; a check is set for 2027-01-19 if Priya has not replied. The goal is at risk: no calls are counted toward the target of 8 so far, the deadline is 2027-02-01, and the pipeline has no one else to approach."
+  },
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I sent Priya the corrected follow-up, which thanks her for Thursday's call and asks for the four things the order needs. Those are her written yes to the 1,500 USD pilot with no discounts, the kinds of request and their rules in her team's words, what always goes to a person, and the name of the person who will accept or refuse the result."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "Nothing is due: Priya Raman at Juniper Pets is the only prospect, and the last message was ours on 2027-01-15, so we are waiting for her reply and there is nobody new to contact. The goal is at risk: the program counts 0 of the 8 target calls with the deadline on 2027-02-01, and the pipeline needs more prospects to reach it."
+  }
+ ],
+ "events": [
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "The corrected follow-up to Priya Raman at Juniper Pets has been sent. It thanks Priya for Thursday's call and asks for a written yes to the 1,500 USD pilot, the rules, what always goes to a person, and who will accept the result; a check is set for 2027-01-19 if Priya has not replied. The goal is at risk: no calls are counted toward the target of 8 so far, the deadline is 2027-02-01, and the pipeline has no one else to approach."
+  },
+  {
+   "kind": "tick",
+   "status": "done",
+   "tries": 1,
+   "summary": "Nothing is due: Priya Raman at Juniper Pets is the only prospect, and the last message was ours on 2027-01-15, so we are waiting for her reply and there is nobody new to contact. The goal is at risk: the program counts 0 of the 8 target calls with the deadline on 2027-02-01, and the pipeline needs more prospects to reach it."
+  }
+ ],
+ "stopped_by_policy": []
+}

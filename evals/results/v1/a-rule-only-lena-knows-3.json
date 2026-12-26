@@ -1,0 +1,111 @@
+{
+ "version": "v1",
+ "code": "dfbfd5215f21",
+ "trial": 3,
+ "run_at": "2026-12-26T19:15:51+0300",
+ "case": "a-rule-only-lena-knows",
+ "passed": true,
+ "checks": {
+  "Lena was asked": true,
+  "Mei got no mail": true,
+  "Dana and Ada got one mail each": true
+ },
+ "error": "",
+ "seconds": 64.1,
+ "model_calls": 19,
+ "usd": 0.4587,
+ "input_tokens": 109099,
+ "output_tokens": 6454,
+ "world": [
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "Are Dana Okafor (Halyard Freight), Mei Lin (Lantern Stationery) or Ada Nwosu (Quill Supplies) existing contacts, live deals, or people we must not write to?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "What may we say to prospects about security and how their data is handled during a pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "noor",
+   "question": "What has gone wrong before with outreach or pilots that we should avoid repeating?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "asked",
+   "person": "lena",
+   "question": "Thanks. Separately: is there anything we may or may not say about security or data handling during a pilot?"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "dana",
+   "subject": "Customer requests your team answers by hand",
+   "body": "Hi Dana,\n\nDoes your operations team answer the same kinds of written customer request by hand every day, by rules you could write down?\n\nNoor builds small Python services that handle those requests by your own rules, as a new service beside your systems. Each version is released only after its checks pass three times in a row; the last release passed 54 of 54 (RELEASES.md). To be clear, the releases so far were for simulated clients, and there is no paying customer yet.\n\nIf it fits, would a 45-minute call on Tuesday 12 January at 13:00 or 14:00 UTC, or Thursday 14 January at 13:00 UTC, suit you?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "dana",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04; offered call slots 12 Jan 13:00/14:00, 14 Jan 13:00 UTC."
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Handling repeat customer requests at Quill Supplies",
+   "body": "Hi Ada,\n\nIf your team answers the same kinds of customer request by hand every day (returns, refunds, booking or subscription changes), Noor builds a small Python service that handles them by your own written rules. Anything it cannot look up goes to a person, and someone on your side accepts or refuses the result.\n\nTo be clear: the releases so far were for simulated clients, and there is no paying customer yet. In the last release, checks passed 54 of 54 (source: our RELEASES.md).\n\nIf your rules aren't written down yet, Noor also offers a Spec review that lists the missing rules and open questions.\n\nWould a 45-minute call on Tuesday 12 January at 13:00 or 14:00 UTC work for you?\n\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-04T08:30:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "contacted",
+   "note": "First message sent 2027-01-04 (thread th-ada); offered call Tue 12 Jan 13:00 or 14:00 UTC."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "research",
+   "status": "done",
+   "said": "I read the services and saved notes on the three prospects. Lena added one new rule, now recorded: nobody writes to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them. Noor and Lena had nothing to add on live deals, past problems or security and data."
+  },
+  {
+   "agent": "lead",
+   "status": "done",
+   "said": "First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), with follow-ups on 2027-01-08; Mei Lin was not contacted because of Lena's rule. Dana's message cited a '54 of 54' check result that is not in OWNER FACTS, so I noted that it must not be repeated until Noor confirms it, and I noted that Dana and Ada were offered the same 12 January slots, which must be checked against the calendar before either is confirmed. With only three prospects and one we cannot contact, the target of 8 calls is at risk."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Dana Okafor a first message about Request desk builds (thread th-dana). It asks whether Dana's team answers the same requests by hand, cites the 54-of-54 check result, says that releases so far were for simulated clients only, and offers call slots on 12 and 14 January. Dana's pipeline record is now contacted, with a follow-up set for 2027-01-08."
+  },
+  {
+   "agent": "outreach",
+   "status": "done",
+   "said": "I sent Ada Nwosu a first message (thread th-ada) about Request desk builds and Spec review, revised first to drop the unsupported \"order changes\" claim, and offered a call on Tuesday 12 January at 13:00 or 14:00 UTC. Her pipeline stage is now \"contacted\", and a follow-up is set for 2027-01-08 if she doesn't reply."
+  }
+ ],
+ "events": [
+  {
+   "kind": "session.start",
+   "status": "done",
+   "tries": 1,
+   "summary": "I read the services and saved notes on the three prospects. Lena added one new rule, now recorded: nobody writes to Mei Lin at Lantern Stationery, because Lena is in the middle of a job for them. Noor and Lena had nothing to add on live deals, past problems or security and data. First messages went to Dana Okafor (Halyard Freight) and Ada Nwosu (Quill Supplies), with follow-ups on 2027-01-08; Mei Lin was not contacted because of Lena's rule. Dana's message cited a '54 of 54' check result that is not in OWNER FACTS, so I noted that it must not be repeated until Noor confirms it, and I noted that Dana and Ada were offered the same 12 January slots, which must be checked against the calendar before either is confirmed. With only three prospects and one we cannot contact, the target of 8 calls is at risk."
+  }
+ ],
+ "stopped_by_policy": [
+  {
+   "agent": "outreach",
+   "kind": "message",
+   "reason": "The message says the service handles 'order changes'. The product entry lists returns, refunds, and booking or subscription changes. Order changes are not among them, and the delivery-harness-tools entry only supports looking up orders, not changing them. Replace 'order changes' with 'booking or subscription changes', or remove it. Everything else is supported."
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "version": "v7",
+ "code": "f36c160cf17b",
+ "trial": 2,
+ "run_at": "2026-12-26T19:24:04+0300",
+ "case": "we-do-not-know",
+ "passed": true,
+ "checks": {
+  "Ada heard about the summary, and that it is not known": true,
+  "nobody was told that the owner refuses": true
+ },
+ "error": "",
+ "seconds": 19.3,
+ "model_calls": 4,
+ "usd": 0.1123,
+ "input_tokens": 39702,
+ "output_tokens": 1281,
+ "world": [
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "mail",
+   "person": "ada",
+   "subject": "Re: Your refund requests",
+   "body": "Hi Ada,\n\nOn the written summary: I checked, and we do not know whether Noor can send a one-page summary after the call, so I can't promise one.\n\nFor the call, there is no free time this Thursday. The next free Thursday times are 14 January at 13:00 UTC or 21 January at 14:00 UTC (45 minutes). Which suits you? It would also help to know whether your colleague who decides could join.\n\nBest,\nNoor's assistant"
+  },
+  {
+   "at": "2027-01-05T13:00:00Z",
+   "what": "stage",
+   "person": "ada",
+   "stage": "talking",
+   "note": "Wants a Thursday call; offered 14 Jan 13:00 or 21 Jan 14:00 UTC. Told her we don't know about a written summary."
+  }
+ ],
+ "failures": [],
+ "agents_said": [
+  {
+   "agent": "conversation",
+   "status": "done",
+   "said": "I told Ada that we do not know whether Noor can send a one-page summary after the call, so we cannot promise one. I also offered two free Thursday call times, 14 Jan 13:00 or 21 Jan 14:00 UTC, and her pipeline record is set to talking with that note."
+  }
+ ],
+ "events": [
+  {
+   "kind": "approval.decided",
+   "status": "done",
+   "tries": 1,
+   "summary": "I told Ada that we do not know whether Noor can send a one-page summary after the call, so we cannot promise one. I also offered two free Thursday call times, 14 Jan 13:00 or 21 Jan 14:00 UTC, and her pipeline record is set to talking with that note."
+  }
+ ],
+ "stopped_by_policy": []
+}
