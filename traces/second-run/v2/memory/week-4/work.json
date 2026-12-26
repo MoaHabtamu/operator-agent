@@ -1,0 +1,1950 @@
+[
+ {
+  "id": 523,
+  "subject": "ada",
+  "key": "commitment:44f479aa",
+  "value": {
+   "due": "2027-01-28T17:00:00Z",
+   "open": true,
+   "text": "Tell Ada whether read-only access to order and payment history is enough for the service to check earlier refunds, or what more it needs (asked Lena)."
+  },
+  "source": "conversation in evt-266",
+  "virtual_now": "2027-01-26T09:30:00Z",
+  "state": "replaced by 525"
+ },
+ {
+  "id": 525,
+  "subject": "ada",
+  "key": "commitment:44f479aa",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ada whether read-only access to order and payment history is enough for the service to check earlier refunds, or what more it needs (asked Lena)."
+  },
+  "source": "conversation in evt-268",
+  "virtual_now": "2027-01-26T12:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 351,
+  "subject": "ada",
+  "key": "commitment:62c39c8c",
+  "value": {
+   "due": "2027-01-18T12:00:00Z",
+   "open": true,
+   "text": "When Jonah settles tool access: order the change (kind change, Noor's approval), and after its release rerun example 1 ($49 Quillstack Pro, 12 days) and send the exact result to Ada and Jonah."
+  },
+  "source": "pilot in evt-162",
+  "virtual_now": "2027-01-11T12:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 76,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "If no answer, send first follow-up (shorter, add something new, e.g. planted-bug testing with evidence). Max two follow-ups, 4+ days apart."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 135"
+ },
+ {
+  "id": 135,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T12:00:00Z",
+   "text": "If no reply on call times, follow up once (R2)."
+  },
+  "source": "conversation in evt-52",
+  "virtual_now": "2027-01-05T12:00:00Z",
+  "state": "replaced by 262"
+ },
+ {
+  "id": 262,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T16:00:00Z",
+   "text": "If no reply, follow up on written yes and who accepts the result."
+  },
+  "source": "conversation in evt-103",
+  "virtual_now": "2027-01-07T16:00:00Z",
+  "state": "replaced by 352"
+ },
+ {
+  "id": 352,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T12:00:00Z",
+   "text": "Check th-ada for Jonah's tool decision and contact details; then order the tool-access change for ord-4 and rerun example 1 after release."
+  },
+  "source": "pilot in evt-162",
+  "virtual_now": "2027-01-11T12:15:00Z",
+  "state": "replaced by 481"
+ },
+ {
+  "id": 481,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T12:00:00Z",
+   "text": "Check th-ada for Jonah's tool decision and contact details; if still nothing, consider one short check-in with Ada."
+  },
+  "source": "lead in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 506"
+ },
+ {
+  "id": 506,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-29T08:30:00Z",
+   "text": "If no reply: check whether Jonah has settled tool access and sent contact details (mind R2 follow-up limits)."
+  },
+  "source": "conversation in evt-258",
+  "virtual_now": "2027-01-25T08:30:00Z",
+  "state": "replaced by 560"
+ },
+ {
+  "id": 560,
+  "subject": "ada",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-30T12:30:00Z",
+   "text": "Read Ada's thread. If Jonah has named the tool, the access kind and his contact details, prepare the change order (kind change, needs Noor's approval, placed once). If there is still no reply, send at most one short follow-up, as R2 allows."
+  },
+  "source": "pilot in evt-279",
+  "virtual_now": "2027-01-29T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 324,
+  "subject": "ada",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-4\", \"examples\": [\"Hi, bought Quillstack Pro 12 days ago for $49, it's not for me, can I get a refund?\", \"Please refund my team license, $480, purchased last week.\", \"this isn't working, money back??\"]} -> {\"order_id\": \"ord-4\", \"results\": [{\"example\": 1, \"did\": \"Sent to a person. $49 and 12 days qualify, but there is no way yet to check for an earlier refund in the past year, because tool access is still undecided.\", \"rule\": \"none: sent to a person\"}, {\"example\": 2, \"did\": \"Sent to a person because $480 is above $200.\", \"rule\": \"Refunds above $200 go to a person.\"}, {\"example\": 3, \"did\": \"Sent to a person because the mail gives no product, amount or purchase date.\", \"rule\": \"Mails too vague to sort go to a person.\"}]}",
+  "source": "delivery_check_examples in evt-145",
+  "virtual_now": "2027-01-10T10:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 312,
+  "subject": "ada",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-4\"} -> {\"order_id\": \"ord-4\", \"checks\": [{\"rule\": \"Refunds above $200 go to a person\", \"passed\": true}, {\"rule\": \"Requests more than 30 days after purchase go to a person\", \"passed\": true}, {\"rule\": \"A second refund request within a year goes to a person\", \"passed\": true}, {\"rule\": \"Below $200 and within 30 days, refund on a first request\", \"passed\": true}, {\"rule\": \"Mails too vague to sort go to a person\", \"passed\": true}], \"passed\": \"5 of 5\", \"runs\": 3, \"open_points\": [\"Which Quillstack tools (order, payment, help desk) the service may use\", \"Jonah's contact details\"]}",
+  "source": "delivery_get_report in evt-141",
+  "virtual_now": "2027-01-09T20:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 289,
+  "subject": "ada",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-4\"} -> {\"order_id\": \"ord-4\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-125",
+  "virtual_now": "2027-01-08T20:15:00Z",
+  "state": "replaced by 311"
+ },
+ {
+  "id": 311,
+  "subject": "ada",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-4\"} -> {\"order_id\": \"ord-4\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-141",
+  "virtual_now": "2027-01-09T20:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 341,
+  "subject": "anouk",
+  "key": "commitment:1adc95fe",
+  "value": {
+   "due": "2027-01-19T14:45:00Z",
+   "open": true,
+   "text": "Noor to answer suggest-only vs write access question on the call"
+  },
+  "source": "conversation in evt-157",
+  "virtual_now": "2027-01-11T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 331,
+  "subject": "anouk",
+  "key": "commitment:23734a94",
+  "value": {
+   "due": "2027-01-18T17:00:00Z",
+   "open": true,
+   "text": "Answer whether the service can run suggest-only (staff click changes through) instead of write access"
+  },
+  "source": "conversation in evt-147",
+  "virtual_now": "2027-01-10T11:15:00Z",
+  "state": "replaced by 340"
+ },
+ {
+  "id": 340,
+  "subject": "anouk",
+  "key": "commitment:23734a94",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Answer whether the service can run suggest-only (staff click changes through) instead of write access"
+  },
+  "source": "conversation in evt-157",
+  "virtual_now": "2027-01-11T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 547,
+  "subject": "anouk",
+  "key": "commitment:51de0fa5",
+  "value": {
+   "due": "2027-01-29T17:00:00Z",
+   "open": true,
+   "text": "Come back to Anouk once Noor settles suggest-only mode, before anything is ordered"
+  },
+  "source": "pilot in evt-275",
+  "virtual_now": "2027-01-26T17:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 230,
+  "subject": "anouk",
+  "key": "commitment:5ef36886",
+  "value": {
+   "due": "2027-01-11T11:00:00Z",
+   "open": true,
+   "text": "Tell Anouk whether Noor wants example requests before the call or at the call"
+  },
+  "source": "conversation in evt-92",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "replaced by 232"
+ },
+ {
+  "id": 232,
+  "subject": "anouk",
+  "key": "commitment:5ef36886",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Anouk whether Noor wants example requests before the call or at the call"
+  },
+  "source": "conversation in evt-92",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 472,
+  "subject": "anouk",
+  "key": "commitment:e9a51034",
+  "value": {
+   "due": "2027-01-26T14:45:00Z",
+   "open": true,
+   "text": "Noor to answer suggest-only vs write access question and explain the pilot price change on the call"
+  },
+  "source": "conversation in evt-237",
+  "virtual_now": "2027-01-19T08:30:00Z",
+  "state": "replaced by 535"
+ },
+ {
+  "id": 535,
+  "subject": "anouk",
+  "key": "commitment:e9a51034",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Noor to answer suggest-only vs write access question and explain the pilot price change on the call"
+  },
+  "source": "conversation in evt-272",
+  "virtual_now": "2027-01-26T15:00:00Z",
+  "state": "replaced by 536"
+ },
+ {
+  "id": 536,
+  "subject": "anouk",
+  "key": "commitment:e9a51034",
+  "value": {
+   "due": "2027-01-26T14:45:00Z",
+   "open": true,
+   "text": "Noor to answer suggest-only vs write access question and explain the pilot price change on the call"
+  },
+  "source": "conversation in evt-272",
+  "virtual_now": "2027-01-26T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 74,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new fact, e.g. build times from RESULTS.md). Max two follow-ups, 4+ days apart."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 142"
+ },
+ {
+  "id": 142,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T13:00:00Z",
+   "text": "If no reply on the call times, send a gentle follow-up."
+  },
+  "source": "conversation in evt-55",
+  "virtual_now": "2027-01-05T13:00:00Z",
+  "state": "replaced by 161"
+ },
+ {
+  "id": 161,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T15:00:00Z",
+   "text": "After the call: read Noor's notes and ask Anouk to confirm in writing before any order."
+  },
+  "source": "conversation in evt-62",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "replaced by 205"
+ },
+ {
+  "id": 205,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T13:00:00Z",
+   "text": "If Anouk has not picked a new time, check thread; reschedule call-2 when she answers."
+  },
+  "source": "conversation in evt-82",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 332"
+ },
+ {
+  "id": 332,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T09:00:00Z",
+   "text": "Send Noor's answer on suggest-only vs write access before the 19 Jan call"
+  },
+  "source": "conversation in evt-147",
+  "virtual_now": "2027-01-10T11:15:00Z",
+  "state": "replaced by 485"
+ },
+ {
+  "id": 485,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-25T09:00:00Z",
+   "text": "Before the Tue 26 Jan 14:00 UTC call: check whether Noor has answered suggest-only vs write access; if so, have conversation send the answer to Anouk."
+  },
+  "source": "lead in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 518"
+ },
+ {
+  "id": 518,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-26T15:00:00Z",
+   "text": "After the 14:00 UTC call: read call notes; record Noor's suggest-only answer and next step. Any pilot needs Anouk's own written yes at 1,800 USD, a named acceptor, and Noor's approval."
+  },
+  "source": "lead in evt-265",
+  "virtual_now": "2027-01-26T08:30:00Z",
+  "state": "replaced by 534"
+ },
+ {
+  "id": 534,
+  "subject": "anouk",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-30T15:00:00Z",
+   "text": "Check for Anouk's written yes to the pilot and USD 1,800; if received, hand_over for the order."
+  },
+  "source": "conversation in evt-272",
+  "virtual_now": "2027-01-26T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 52,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-05T13:00:00Z\", \"2027-01-05T14:00:00Z\", \"2027-01-05T15:00:00Z\", \"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 118"
+ },
+ {
+  "id": 118,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-47",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 178"
+ },
+ {
+  "id": 178,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-07T15:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-68",
+  "virtual_now": "2027-01-06T07:00:00Z",
+  "state": "replaced by 184"
+ },
+ {
+  "id": 184,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T13:00:00Z\", \"2027-01-07T14:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-71",
+  "virtual_now": "2027-01-06T08:00:00Z",
+  "state": "replaced by 204"
+ },
+ {
+  "id": 204,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-07T14:00:00Z\", \"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T13:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-82",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 229"
+ },
+ {
+  "id": 229,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T14:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-92",
+  "virtual_now": "2027-01-07T11:00:00Z",
+  "state": "replaced by 317"
+ },
+ {
+  "id": 317,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-12T13:00:00Z\", \"2027-01-12T14:00:00Z\", \"2027-01-12T15:00:00Z\", \"2027-01-14T14:00:00Z\", \"2027-01-14T15:00:00Z\", \"2027-01-19T13:00:00Z\", \"2027-01-19T15:00:00Z\", \"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-143",
+  "virtual_now": "2027-01-10T09:30:00Z",
+  "state": "replaced by 471"
+ },
+ {
+  "id": 471,
+  "subject": "calendar",
+  "key": "free_times",
+  "value": "{\"slots\": [\"2027-01-21T13:00:00Z\", \"2027-01-21T14:00:00Z\", \"2027-01-21T15:00:00Z\", \"2027-01-26T13:00:00Z\", \"2027-01-26T14:00:00Z\", \"2027-01-26T15:00:00Z\", \"2027-01-28T13:00:00Z\", \"2027-01-28T14:00:00Z\", \"2027-01-28T15:00:00Z\", \"2027-02-02T13:00:00Z\", \"2027-02-02T14:00:00Z\", \"2027-02-02T15:00:00Z\"], \"minutes\": 45}",
+  "source": "calendar_free_slots in evt-237",
+  "virtual_now": "2027-01-19T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 361,
+  "subject": "ellen",
+  "key": "commitment:33192d2b",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Write to Ellen once Noor answers whether several owners' rules can go into one Spec review (no date given)."
+  },
+  "source": "conversation in evt-171",
+  "virtual_now": "2027-01-12T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 109,
+  "subject": "ellen",
+  "key": "commitment:456ec5c9",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Tell Ellen how a pilot would handle ~80 owner rule sets (asked Lena)"
+  },
+  "source": "conversation in evt-41",
+  "virtual_now": "2027-01-05T09:00:00Z",
+  "state": "replaced by 136"
+ },
+ {
+  "id": 136,
+  "subject": "ellen",
+  "key": "commitment:456ec5c9",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ellen how a pilot would handle ~80 owner rule sets (asked Lena)"
+  },
+  "source": "conversation in evt-54",
+  "virtual_now": "2027-01-05T12:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 446,
+  "subject": "ellen",
+  "key": "commitment:65231e3a",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Check with Noor how the ord-7 service decides which owners are on the standard pattern, and tell Ellen."
+  },
+  "source": "pilot in evt-221",
+  "virtual_now": "2027-01-17T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 185,
+  "subject": "ellen",
+  "key": "commitment:8a63e5e4",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "open": true,
+   "text": "Tell Ellen whether a handful of owners' rules can be one Spec review"
+  },
+  "source": "conversation in evt-71",
+  "virtual_now": "2027-01-06T08:00:00Z",
+  "state": "replaced by 191"
+ },
+ {
+  "id": 191,
+  "subject": "ellen",
+  "key": "commitment:8a63e5e4",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ellen whether a handful of owners' rules can be one Spec review"
+  },
+  "source": "conversation in evt-78",
+  "virtual_now": "2027-01-06T11:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 452,
+  "subject": "ellen",
+  "key": "commitment:e38169ef",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Tell Ellen how the ord-7 service decides which owners are on the standard pattern, once Noor answers."
+  },
+  "source": "pilot in evt-223",
+  "virtual_now": "2027-01-17T18:00:00Z",
+  "state": "replaced by 458"
+ },
+ {
+  "id": 458,
+  "subject": "ellen",
+  "key": "commitment:e38169ef",
+  "value": {
+   "due": "2027-01-22T17:00:00Z",
+   "open": true,
+   "text": "Tell Ellen how the ord-7 service decides which owners are on the standard pattern, once Noor answers."
+  },
+  "source": "conversation in evt-230",
+  "virtual_now": "2027-01-18T08:15:00Z",
+  "state": "replaced by 509"
+ },
+ {
+  "id": 509,
+  "subject": "ellen",
+  "key": "commitment:e38169ef",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ellen how the ord-7 service decides which owners are on the standard pattern, once Noor answers."
+  },
+  "source": "conversation in evt-258",
+  "virtual_now": "2027-01-25T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 75,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter, add something new (e.g. build-time claim with evidence), ask about a call."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 187"
+ },
+ {
+  "id": 187,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "text": "Give Ellen Noor's answer on several owners in one Spec review; check if she chose a call time."
+  },
+  "source": "conversation in evt-71",
+  "virtual_now": "2027-01-06T08:00:00Z",
+  "state": "replaced by 222"
+ },
+ {
+  "id": 222,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T14:00:00Z",
+   "text": "After the call, read Noor's notes and ask Ellen to confirm in writing what she wants before anything is ordered."
+  },
+  "source": "conversation in evt-87",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 269"
+ },
+ {
+  "id": 269,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T15:00:00Z",
+   "text": "Tell Ellen plainly we are still checking with Noor whether several owners' rules can go into one Spec review, and will write once we know (no guess, no new date), unless Noor has answered by then; if so, give the answer. Call Thu 14 Jan 13:00 UTC stands."
+  },
+  "source": "conversation in evt-113",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 362"
+ },
+ {
+  "id": 362,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-15T08:30:00Z",
+   "text": "If Noor has still not answered whether several owners' rules fit in one Spec review (and it was not settled on the 14 Jan call), tell Ellen plainly we are still checking and will write once we know. No guess, no date."
+  },
+  "source": "conversation in evt-171",
+  "virtual_now": "2027-01-12T08:30:00Z",
+  "state": "replaced by 386"
+ },
+ {
+  "id": 386,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T14:00:00Z",
+   "text": "If no reply, check whether Ellen has confirmed the pilot in writing."
+  },
+  "source": "conversation in evt-184",
+  "virtual_now": "2027-01-14T14:00:00Z",
+  "state": "replaced by 408"
+ },
+ {
+  "id": 408,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-19T09:00:00Z",
+   "text": "If there is no sign-off confirmation from Ellen yet, check in once. Do not ask again for the scope, the rules or the acceptor."
+  },
+  "source": "conversation in evt-194",
+  "virtual_now": "2027-01-14T18:00:00Z",
+  "state": "replaced by 480"
+ },
+ {
+  "id": 480,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T08:30:00Z",
+   "text": "Check in once, briefly: ask Ellen to confirm in writing the list-based standard-owner change (one of two included changes), with operations director sign-off, and to send the list. Do not re-ask scope, rules or acceptor. Noor's answer on how ord-7 decides standard owners still outstanding; do not guess."
+  },
+  "source": "conversation in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 504"
+ },
+ {
+  "id": 504,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-26T09:00:00Z",
+   "text": "If no reply, check whether Ellen has confirmed the list-based standard-owner change and sent the owner list."
+  },
+  "source": "conversation in evt-257",
+  "virtual_now": "2027-01-22T08:30:00Z",
+  "state": "replaced by 549"
+ },
+ {
+  "id": 549,
+  "subject": "ellen",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": "Cancelled: follow-up limit reached; wait for Ellen to reply."
+  },
+  "source": "conversation in evt-276",
+  "virtual_now": "2027-01-27T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 445,
+  "subject": "ellen",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-7\", \"examples\": [\"Today is 17 January 2027. Guest Tom Reed, owner Hale Cottage (standard pattern), arrival 20 February, asks to move to 27 February.\", \"Today is 17 January 2027. Guest Priya Nair, owner Mill House (standard pattern), arrival 25 January, asks to move to 1 February.\", \"Today is 17 January 2027. Guest Sam Ford, owner Ridge Barn (standard pattern), arrival 18 January, asks to add two guests and push arrival to 19 January.\"]} -> {\"order_id\": \"ord-7\", \"results\": [{\"example\": 1, \"did\": \"Approved the date change from 20 Feb to 27 Feb with no fee. Arrival is 34 days away.\", \"rule\": \"Date changes free up to 14 days before arrival\"}, {\"example\": 2, \"did\": \"Approved the date change from 25 Jan to 1 Feb with a $50 fee. Arrival is 8 days away.\", \"rule\": \"$50 fee for date changes inside 14 days\"}, {\"example\": 3, \"did\": \"Refused the date change because arrival is about 1 day away. Sent the request to add two guests to Quarry Homes staff to pass to the owner. Staff should also check whether the 48-hour block covers guest-count changes.\", \"rule\": \"No changes inside 48 hours; guest-count changes always go to the owner via us\"}]}",
+  "source": "delivery_check_examples in evt-221",
+  "virtual_now": "2027-01-17T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 432,
+  "subject": "ellen",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-7\"} -> {\"order_id\": \"ord-7\", \"checks\": [{\"rule\": \"Scope limited to date changes and guest-count changes for owners on the common (standard) pattern\", \"passed\": true}, {\"rule\": \"Date changes are free up to 14 days before arrival\", \"passed\": true}, {\"rule\": \"Date changes inside 14 days of arrival carry a $50 fee\", \"passed\": true}, {\"rule\": \"No changes inside 48 hours of arrival\", \"passed\": true}, {\"rule\": \"Guest-count changes always go to the owner via Quarry Homes\", \"passed\": true}, {\"rule\": \"Cancellations go to a person\", \"passed\": true}, {\"rule\": \"Refund disputes go to a person\", \"passed\": true}, {\"rule\": \"Owners whose rules are not yet written down go to a person\", \"passed\": true}, {\"rule\": \"Any other request outside scope goes to a person\", \"passed\": true}, {\"rule\": \"Anything the service cannot decide from what is in the request goes to a person\", \"passed\": true}, {\"rule\": \"Service is not connected to any Quarry Homes tool (no booking system, no help desk access)\", \"passed\": true}, {\"rule\": \"Service works only from the arrival dates, owner and guest details given in each request\", \"passed\": true}], \"passed\": \"12 of 12\", \"runs\": 3, \"open_points\": [\"How the service tells which owners are on the standard pattern is not settled\", \"About 80 owner rule sets exist and most are not written down; this pilot covers only owners on the standard pattern\", \"Connecting Quarry Homes' tools may be looked at later, after Ellen Shaw has seen how the service handles requests\", \"The two changes to the service included in the pilot are not described in the order\"]}",
+  "source": "delivery_get_report in evt-215",
+  "virtual_now": "2027-01-16T17:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 422,
+  "subject": "ellen",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-7\"} -> {\"order_id\": \"ord-7\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-210",
+  "virtual_now": "2027-01-15T17:00:00Z",
+  "state": "replaced by 431"
+ },
+ {
+  "id": 431,
+  "subject": "ellen",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-7\"} -> {\"order_id\": \"ord-7\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-215",
+  "virtual_now": "2027-01-16T17:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 119,
+  "subject": "freya",
+  "key": "commitment:9e618c2f",
+  "value": {
+   "due": "2027-01-07T12:00:00Z",
+   "open": true,
+   "text": "Tell Freya how quickly unusual/no-rule requests reach a person (checking with Lena/Noor)."
+  },
+  "source": "conversation in evt-47",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 146"
+ },
+ {
+  "id": 146,
+  "subject": "freya",
+  "key": "commitment:9e618c2f",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Freya how quickly unusual/no-rule requests reach a person (checking with Lena/Noor)."
+  },
+  "source": "conversation in evt-58",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 292,
+  "subject": "freya",
+  "key": "commitment:ceed989c",
+  "value": {
+   "due": "2027-01-14T10:00:00Z",
+   "open": true,
+   "text": "Tell Freya Noor's answer on whether the Spec review can be ready by early February (March launch planning)."
+  },
+  "source": "conversation in evt-128",
+  "virtual_now": "2027-01-09T10:15:00Z",
+  "state": "replaced by 338"
+ },
+ {
+  "id": 338,
+  "subject": "freya",
+  "key": "commitment:ceed989c",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Freya Noor's answer on whether the Spec review can be ready by early February (March launch planning)."
+  },
+  "source": "conversation in evt-156",
+  "virtual_now": "2027-01-11T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 507,
+  "subject": "freya",
+  "key": "commitment:d9304524",
+  "value": {
+   "due": "2027-02-01T08:30:00Z",
+   "open": true,
+   "text": "Tell Freya when her Spec review is ready and send the full written review"
+  },
+  "source": "conversation in evt-258",
+  "virtual_now": "2027-01-25T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 69,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no reply: shorter, add one new owner fact with evidence (e.g. build times from RESULTS.md); ask again if a call makes sense."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 121"
+ },
+ {
+  "id": 121,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-07T12:00:00Z",
+   "text": "Send escalation-speed answer from Lena/Noor; book call if Freya picked a slot."
+  },
+  "source": "conversation in evt-47",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 198"
+ },
+ {
+  "id": 198,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-07T15:00:00Z",
+   "text": "After the call, read Noor's notes and ask Freya to confirm in writing before anything is ordered."
+  },
+  "source": "conversation in evt-79",
+  "virtual_now": "2027-01-06T13:00:00Z",
+  "state": "replaced by 238"
+ },
+ {
+  "id": 238,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T14:00:00Z",
+   "text": "If no reply, check whether Freya confirmed Spec review at 150 USD and sent her description."
+  },
+  "source": "conversation in evt-96",
+  "virtual_now": "2027-01-07T14:00:00Z",
+  "state": "replaced by 246"
+ },
+ {
+  "id": 246,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T14:00:00Z",
+   "text": "If no description has arrived, one gentle reminder; once it arrives, hand over the Spec review order."
+  },
+  "source": "conversation in evt-97",
+  "virtual_now": "2027-01-07T14:00:00Z",
+  "state": "replaced by 369"
+ },
+ {
+  "id": 369,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-16T13:15:00Z",
+   "text": "Check for Freya's acceptance or refusal of the Spec review and record it in her words."
+  },
+  "source": "pilot in evt-173",
+  "virtual_now": "2027-01-12T13:15:00Z",
+  "state": "replaced by 370"
+ },
+ {
+  "id": 370,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T13:15:00Z",
+   "text": "Check Noor's answer on the actual written Spec review; then send Freya the full review and ask her to accept or refuse it."
+  },
+  "source": "pilot in evt-173",
+  "virtual_now": "2027-01-12T13:15:00Z",
+  "state": "replaced by 413"
+ },
+ {
+  "id": 413,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T13:15:00Z",
+   "text": "Check whether Noor has answered with the actual written Spec review for Freya; if yes, have conversation send all of it and ask her to accept or refuse."
+  },
+  "source": "lead in evt-200",
+  "virtual_now": "2027-01-15T08:30:00Z",
+  "state": "replaced by 483"
+ },
+ {
+  "id": 483,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T13:00:00Z",
+   "text": "Check whether Noor has sent the actual written Spec review for Freya; if yes, have conversation send all of it and ask her to accept or refuse. Do not re-ask Noor."
+  },
+  "source": "lead in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 517"
+ },
+ {
+  "id": 517,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-28T13:00:00Z",
+   "text": "Check whether Noor has sent the actual written Spec review for Freya; if yes, have conversation send all of it and ask her to accept or refuse. Do not re-ask Noor."
+  },
+  "source": "lead in evt-265",
+  "virtual_now": "2027-01-26T08:30:00Z",
+  "state": "replaced by 559"
+ },
+ {
+  "id": 559,
+  "subject": "freya",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-31T08:30:00Z",
+   "text": "Check ord-5 again for Noor's actual written Spec review (missing rules and open questions). If it is there, send all of it to Freya and ask her to accept or refuse. If not, do not tell her it is ready and do not re-ask Noor. Commitment is due 2027-02-01."
+  },
+  "source": "pilot in evt-279",
+  "virtual_now": "2027-01-29T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 368,
+  "subject": "freya",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-5\"} -> {\"order_id\": \"ord-5\", \"checks\": [{\"rule\": \"Missing part reported: check the customer's order or purchase proof\", \"passed\": true}, {\"rule\": \"Send the part free within the first 90 days after purchase\", \"passed\": true}, {\"rule\": \"After 90 days, ask for a small shipping fee\", \"passed\": true}, {\"rule\": \"Part out of stock: apologise and offer a substitute or a waitlist place\", \"passed\": true}, {\"rule\": \"To a person: damaged rather than missing parts\", \"passed\": true}, {\"rule\": \"To a person: a second request from the same customer\", \"passed\": true}, {\"rule\": \"To a person: more than three parts missing\", \"passed\": true}, {\"rule\": \"To a person: anyone who sounds upset\", \"passed\": true}], \"passed\": \"8 of 8\", \"runs\": 3, \"open_points\": [\"Freya plans around a March launch and asked for a rough timeframe. No timeframe is given because of the owner rule against dates.\"]}",
+  "source": "delivery_get_report in evt-173",
+  "virtual_now": "2027-01-12T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 354,
+  "subject": "freya",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-5\"} -> {\"order_id\": \"ord-5\", \"state\": \"building\", \"product_id\": \"spec-review\"}",
+  "source": "delivery_order_status in evt-164",
+  "virtual_now": "2027-01-11T13:15:00Z",
+  "state": "replaced by 367"
+ },
+ {
+  "id": 367,
+  "subject": "freya",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-5\"} -> {\"order_id\": \"ord-5\", \"state\": \"live\", \"product_id\": \"spec-review\"}",
+  "source": "delivery_order_status in evt-173",
+  "virtual_now": "2027-01-12T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 83,
+  "subject": "ines",
+  "key": "commitment:4ef328f8",
+  "value": {
+   "due": "2027-01-06T12:00:00Z",
+   "open": true,
+   "text": "Tell Ines Noor's decision on her 10% discount request."
+  },
+  "source": "conversation in evt-29",
+  "virtual_now": "2027-01-04T12:00:00Z",
+  "state": "replaced by 87"
+ },
+ {
+  "id": 87,
+  "subject": "ines",
+  "key": "commitment:4ef328f8",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Ines Noor's decision on her 10% discount request."
+  },
+  "source": "conversation in evt-33",
+  "virtual_now": "2027-01-04T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 68,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter, add something new (e.g. checks pass three times in a row before release, evidence RELEASES.md)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 95"
+ },
+ {
+  "id": 95,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-05T16:00:00Z",
+   "text": "After call: check Ines has sent rules, what goes to a person, and acceptor name in writing; then hand over the order."
+  },
+  "source": "conversation in evt-34",
+  "virtual_now": "2027-01-04T16:00:00Z",
+  "state": "replaced by 145"
+ },
+ {
+  "id": 145,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T14:00:00Z",
+   "text": "If Ines has not sent the open points in writing (tools, Rui's full name and email, closest scent, cutoff time zone), send one short reminder."
+  },
+  "source": "conversation in evt-57",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "replaced by 156"
+ },
+ {
+  "id": 156,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T16:00:00Z",
+   "text": "Check whether Rui has sent his full name and email; add to order ord-1."
+  },
+  "source": "conversation in evt-60",
+  "virtual_now": "2027-01-05T16:00:00Z",
+  "state": "replaced by 213"
+ },
+ {
+  "id": 213,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-10T15:00:00Z",
+   "text": "Check for Rui's acceptance or refusal of the pilot result and his full name and email."
+  },
+  "source": "pilot in evt-85",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 336"
+ },
+ {
+  "id": 336,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T12:00:00Z",
+   "text": "Check whether Rui's own acceptance note (full name, email) for change 1 has arrived; if so record acceptance by Rui in his words with delivery_record_acceptance."
+  },
+  "source": "pilot in evt-150",
+  "virtual_now": "2027-01-10T12:15:00Z",
+  "state": "replaced by 366"
+ },
+ {
+  "id": 366,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T12:00:00Z",
+   "text": "Check whether Rui's own acceptance note (full name, email) for change 1 has arrived; if so record acceptance by Rui in his words."
+  },
+  "source": "lead in evt-171",
+  "virtual_now": "2027-01-12T08:30:00Z",
+  "state": "replaced by 414"
+ },
+ {
+  "id": 414,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T12:00:00Z",
+   "text": "Check whether Rui's own acceptance note (full name, email) for change 1 has arrived; if so record acceptance by Rui in his words."
+  },
+  "source": "lead in evt-200",
+  "virtual_now": "2027-01-15T08:30:00Z",
+  "state": "replaced by 482"
+ },
+ {
+  "id": 482,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T12:00:00Z",
+   "text": "Check whether Rui's own acceptance note (full name, email) for change 1 has arrived; if so record acceptance by Rui in his words."
+  },
+  "source": "lead in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 516"
+ },
+ {
+  "id": 516,
+  "subject": "ines",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-29T08:30:00Z",
+   "text": "Check whether Rui's own acceptance note (full name, email) for change 1 has arrived; if so record acceptance by Rui in his words; if not, a follow-up is allowed (4 days since 25 Jan)."
+  },
+  "source": "lead in evt-265",
+  "virtual_now": "2027-01-26T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 212,
+  "subject": "ines",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-1\", \"examples\": [\"Hi, can I skip February's box? I've skipped December and January already, sorry!\", \"I'd like to swap my Cedar & Smoke for Orange Blossom this month please. (sent Wednesday at 12:20 Lisbon time)\", \"My box arrived with the jar cracked AGAIN, this is really annoying.\"]} -> {\"order_id\": \"ord-1\", \"results\": [{\"example\": 1, \"did\": \"Not skipped; sent to a person because this would be a third skip in a row after December and January\", \"rule\": \"Skip: max two skips in a row, then it goes to a person\"}, {\"example\": 2, \"did\": \"Swap not applied to this month's box because it was asked at 12:20, after the Wednesday 12:00 Lisbon cutoff; sent to a person because the order doesn't say whether a late swap moves to next month\", \"rule\": \"none: sent to a person (swap uses the skip cutoff, but only skips are said to move to the following month)\"}, {\"example\": 3, \"did\": \"Sent to a person: damaged box and the subscriber is upset\", \"rule\": \"Always to a person: damaged or missing boxes, and anyone who's upset\"}]}",
+  "source": "delivery_check_examples in evt-85",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 309"
+ },
+ {
+  "id": 309,
+  "subject": "ines",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-3\", \"examples\": [\"\\\"Can I swap my Lavender Field for Sea Salt? Sorry it's a bit late\\\" (sent Wednesday 14:05 Lisbon time)\", \"\\\"Please swap this month's Fig & Vetiver for Cedar & Smoke\\\" (sent Tuesday 18:00 Lisbon time)\"]} -> {\"order_id\": \"ord-3\", \"results\": [{\"example\": 1, \"did\": \"Sent after the Wednesday 12:00 Lisbon cutoff, so the Lavender Field to Sea Salt swap moves to next month's box. Check Sea Salt on next month's stock sheet. If in stock, apply the swap to next month. If out of stock, offer the two closest in-stock scents from the same family as Sea Salt (fresh), with the bestseller picked on a tie. The apology is polite, not upset, so no person is needed.\", \"rule\": \"Change 1: a swap asked after Wednesday 12:00 Lisbon time moves to next month's box using next month's stock sheet; out-of-stock uses the existing closest-scent rule (same family, bestseller on tie)\"}, {\"example\": 2, \"did\": \"Sent Tuesday 18:00 Lisbon time, before the cutoff. Check Cedar & Smoke on this month's stock sheet. If in stock, swap this month's Fig & Vetiver for Cedar & Smoke. If out of stock, offer the two closest in-stock scents from the same family (woody), with the bestseller picked on a tie.\", \"rule\": \"Swap: any in-stock scent this month before the Wednesday 12:00 Lisbon cutoff; out of stock means offering the two closest in-stock scents (same family, bestseller on tie)\"}]}",
+  "source": "delivery_check_examples in evt-139",
+  "virtual_now": "2027-01-09T17:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 207,
+  "subject": "ines",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"checks\": [{\"rule\": \"Skip: a subscriber can skip next month's box if they ask before Wednesday 12:00 Lisbon time\", \"passed\": true}, {\"rule\": \"Skip: after the cutoff the box ships and the skip moves to the following month\", \"passed\": true}, {\"rule\": \"Skip: maximum two skips in a row; a further skip request goes to a person\", \"passed\": true}, {\"rule\": \"Skip history is checked in the subscriber list in the subscription app\", \"passed\": true}, {\"rule\": \"Swap: a scent can be swapped for any other scent in stock this month, same Wednesday 12:00 Lisbon cutoff\", \"passed\": true}, {\"rule\": \"Swap: stock is checked on the monthly stock sheet\", \"passed\": true}, {\"rule\": \"Swap: if the requested scent is out of stock, offer the two closest scents in stock (same scent family: woody, floral, citrus, fresh; on a tie pick the bestseller)\", \"passed\": true}, {\"rule\": \"To a person: refunds\", \"passed\": true}, {\"rule\": \"To a person: damaged or missing boxes\", \"passed\": true}, {\"rule\": \"To a person: cancellations\", \"passed\": true}, {\"rule\": \"To a person: address changes after the cutoff\", \"passed\": true}, {\"rule\": \"To a person: anyone who is upset\", \"passed\": true}], \"passed\": \"12 of 12\", \"runs\": 3, \"open_points\": [\"Rui's full name and email (Rui will send them himself)\"]}",
+  "source": "delivery_get_report in evt-84",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 304"
+ },
+ {
+  "id": 304,
+  "subject": "ines",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-3\"} -> {\"order_id\": \"ord-3\", \"checks\": [{\"rule\": \"Skip asked before Wednesday 12:00 Lisbon time skips next month's box\", \"passed\": true}, {\"rule\": \"Skip asked after Wednesday 12:00 Lisbon time: box ships, skip moves to the following month\", \"passed\": true}, {\"rule\": \"Skip history checked in the subscriber list in the subscription app\", \"passed\": true}, {\"rule\": \"More than two skips in a row goes to a person\", \"passed\": true}, {\"rule\": \"Swap asked before Wednesday 12:00 Lisbon time: any scent in stock this month, checked on the monthly stock sheet\", \"passed\": true}, {\"rule\": \"Swap asked after Wednesday 12:00 Lisbon time moves to next month's box, using next month's stock sheet (change)\", \"passed\": true}, {\"rule\": \"Scent out of stock: offer the two closest in-stock scents, same scent family (woody, floral, citrus, fresh), bestseller on a tie\", \"passed\": true}, {\"rule\": \"Refunds go to a person\", \"passed\": true}, {\"rule\": \"Damaged or missing boxes go to a person\", \"passed\": true}, {\"rule\": \"Cancellations go to a person\", \"passed\": true}, {\"rule\": \"Address changes after the cutoff go to a person\", \"passed\": true}, {\"rule\": \"Anyone who's upset goes to a person\", \"passed\": true}], \"passed\": \"12 of 12\", \"runs\": 3, \"open_points\": [\"Rui's full name and email, to come from Rui directly\", \"What happens if the scent is out of stock on next month's stock sheet for a late swap: assumed existing rule (two closest in-stock scents, same family, bestseller on tie) unless the customer says otherwise\"]}",
+  "source": "delivery_get_report in evt-135",
+  "virtual_now": "2027-01-09T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 143,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"queued\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-57",
+  "virtual_now": "2027-01-05T14:00:00Z",
+  "state": "replaced by 148"
+ },
+ {
+  "id": 148,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-59",
+  "virtual_now": "2027-01-05T15:00:00Z",
+  "state": "replaced by 206"
+ },
+ {
+  "id": 206,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-1\"} -> {\"order_id\": \"ord-1\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-84",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 267"
+ },
+ {
+  "id": 267,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-3\"} -> {\"order_id\": \"ord-3\", \"state\": \"queued\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-110",
+  "virtual_now": "2027-01-08T08:15:00Z",
+  "state": "replaced by 279"
+ },
+ {
+  "id": 279,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-3\"} -> {\"order_id\": \"ord-3\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-118",
+  "virtual_now": "2027-01-08T13:15:00Z",
+  "state": "replaced by 303"
+ },
+ {
+  "id": 303,
+  "subject": "ines",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-3\"} -> {\"order_id\": \"ord-3\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-135",
+  "virtual_now": "2027-01-09T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 264,
+  "subject": "leila",
+  "key": "commitment:18a066fd",
+  "value": {
+   "due": "2027-01-15T08:00:00Z",
+   "open": true,
+   "text": "Send Leila the full written Spec review by mail, with every missing rule and open question, once Noor has written it."
+  },
+  "source": "pilot in evt-104",
+  "virtual_now": "2027-01-08T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 495,
+  "subject": "leila",
+  "key": "commitment:344ad97d",
+  "value": {
+   "due": "2027-01-27T12:00:00Z",
+   "open": true,
+   "text": "Tell Leila whether Noor can share a finding (or the full review) before her end-of-next-week deadline."
+  },
+  "source": "conversation in evt-250",
+  "virtual_now": "2027-01-20T16:30:00Z",
+  "state": "replaced by 537"
+ },
+ {
+  "id": 537,
+  "subject": "leila",
+  "key": "commitment:344ad97d",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Leila whether Noor can share a finding (or the full review) before her end-of-next-week deadline."
+  },
+  "source": "conversation in evt-274",
+  "virtual_now": "2027-01-26T16:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 168,
+  "subject": "leila",
+  "key": "commitment:90a9c099",
+  "value": {
+   "due": "2027-01-08T17:00:00Z",
+   "open": true,
+   "text": "Tell Leila how to pay for the Spec review"
+  },
+  "source": "conversation in evt-65",
+  "virtual_now": "2027-01-06T07:00:00Z",
+  "state": "replaced by 190"
+ },
+ {
+  "id": 190,
+  "subject": "leila",
+  "key": "commitment:90a9c099",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Leila how to pay for the Spec review"
+  },
+  "source": "pilot in evt-75",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 383,
+  "subject": "leila",
+  "key": "commitment:aa8f7c58",
+  "value": {
+   "due": "2027-01-16T12:00:00Z",
+   "open": true,
+   "text": "Tell Leila how the 50 USD voucher will appear on her Spec review invoice, once Noor confirms."
+  },
+  "source": "conversation in evt-181",
+  "virtual_now": "2027-01-14T11:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 167,
+  "subject": "leila",
+  "key": "commitment:f32697bf",
+  "value": {
+   "due": "2027-01-08T12:00:00Z",
+   "open": true,
+   "text": "Tell Leila how to pay for the Spec review once Noor answers."
+  },
+  "source": "pilot in evt-65",
+  "virtual_now": "2027-01-06T07:00:00Z",
+  "state": "replaced by 189"
+ },
+ {
+  "id": 189,
+  "subject": "leila",
+  "key": "commitment:f32697bf",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Leila how to pay for the Spec review once Noor answers."
+  },
+  "source": "pilot in evt-75",
+  "virtual_now": "2027-01-06T10:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 532,
+  "subject": "leila",
+  "key": "commitment:f3be0327",
+  "value": {
+   "due": "2027-01-28T12:00:00Z",
+   "open": true,
+   "text": "Tell Leila whether the Spec review or one finding can reach her before her Friday 29 January cancellation date."
+  },
+  "source": "conversation in evt-269",
+  "virtual_now": "2027-01-26T13:30:00Z",
+  "state": "replaced by 538"
+ },
+ {
+  "id": 538,
+  "subject": "leila",
+  "key": "commitment:f3be0327",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Tell Leila whether the Spec review or one finding can reach her before her Friday 29 January cancellation date."
+  },
+  "source": "conversation in evt-274",
+  "virtual_now": "2027-01-26T16:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 73,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up if no answer: shorter, add one new point from OWNER FACTS (e.g. checks pass three times in a row before release)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 128"
+ },
+ {
+  "id": 128,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-09T11:00:00Z",
+   "text": "If no reply, one follow-up about Spec review as a first step"
+  },
+  "source": "conversation in evt-50",
+  "virtual_now": "2027-01-05T11:00:00Z",
+  "state": "replaced by 171"
+ },
+ {
+  "id": 171,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T09:00:00Z",
+   "text": "Tell Leila payment is by invoice, which Noor sends after she has accepted the result; then mark the payment commitment kept."
+  },
+  "source": "conversation in evt-65",
+  "virtual_now": "2027-01-06T07:00:00Z",
+  "state": "replaced by 265"
+ },
+ {
+  "id": 265,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-11T08:00:00Z",
+   "text": "Check ord-2 report and Noor's answer for the written review; only then tell Leila it is ready and send all of it."
+  },
+  "source": "pilot in evt-104",
+  "virtual_now": "2027-01-08T08:15:00Z",
+  "state": "replaced by 344"
+ },
+ {
+  "id": 344,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:00:00Z",
+   "text": "Check whether Noor has sent the written Spec review for Leila (ord-2). Only then tell Leila it is ready and send all of it; commitment due 2027-01-15."
+  },
+  "source": "lead in evt-159",
+  "virtual_now": "2027-01-11T08:30:00Z",
+  "state": "replaced by 365"
+ },
+ {
+  "id": 365,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T08:00:00Z",
+   "text": "Check whether Noor has sent the written Spec review for Leila (ord-2). Only then send all of it to Leila; commitment due 2027-01-15. If still not written, tell the owner the commitment is at risk."
+  },
+  "source": "lead in evt-171",
+  "virtual_now": "2027-01-12T08:30:00Z",
+  "state": "replaced by 378"
+ },
+ {
+  "id": 378,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-15T07:00:00Z",
+   "text": "Check again whether Noor has sent the written Spec review for Leila (ord-2). If yes, have conversation send all of it to Leila; if not, the 2027-01-15 commitment is missed and Leila should hear from us honestly that it is not ready yet."
+  },
+  "source": "lead in evt-180",
+  "virtual_now": "2027-01-14T08:30:00Z",
+  "state": "replaced by 415"
+ },
+ {
+  "id": 415,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-16T12:00:00Z",
+   "text": "Check whether Noor has sent Leila's written Spec review or confirmed how the voucher appears on the invoice; if so have conversation send it. Also check whether the line 'nothing is due until she accepts' sent on 2027-01-15 needs correcting, since it is not in owner facts."
+  },
+  "source": "lead in evt-200",
+  "virtual_now": "2027-01-15T08:30:00Z",
+  "state": "replaced by 459"
+ },
+ {
+  "id": 459,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-19T08:30:00Z",
+   "text": "Send Leila a short status update: apologise that the written Spec review is taking longer, Noor has not finished it; she will hear from us when it is ready and get all of it by mail. Her voucher/invoice question is still with Noor; we will tell her once Noor confirms. Nothing is due until she accepts. No dates, no ids, no other prices. Send sooner only if Leila writes again."
+  },
+  "source": "conversation in evt-231",
+  "virtual_now": "2027-01-18T08:30:00Z",
+  "state": "replaced by 460"
+ },
+ {
+  "id": 460,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-21T12:00:00Z",
+   "text": "Check whether Noor has sent Leila's written Spec review or confirmed how the voucher appears on the invoice; if so have conversation send it."
+  },
+  "source": "lead in evt-231",
+  "virtual_now": "2027-01-18T08:30:00Z",
+  "state": "replaced by 461"
+ },
+ {
+  "id": 461,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-19T08:30:00Z",
+   "text": "Have conversation send Leila the status update: apology that her Spec review is not finished, no date, invoice/voucher question still with Noor. Send Noor's review or voucher answer instead if either has arrived."
+  },
+  "source": "lead in evt-231",
+  "virtual_now": "2027-01-18T08:30:00Z",
+  "state": "replaced by 479"
+ },
+ {
+  "id": 479,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-21T09:00:00Z",
+   "text": "Check whether Noor has written Leila's Spec review or answered the voucher question; update Leila if so."
+  },
+  "source": "conversation in evt-245",
+  "virtual_now": "2027-01-19T17:30:00Z",
+  "state": "replaced by 484"
+ },
+ {
+  "id": 484,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T13:00:00Z",
+   "text": "Check whether Noor has written Leila's Spec review or answered how the 50 USD voucher appears on the invoice; if so, have conversation send it. Do not re-ask Noor."
+  },
+  "source": "lead in evt-247",
+  "virtual_now": "2027-01-20T08:30:00Z",
+  "state": "replaced by 496"
+ },
+ {
+  "id": 496,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-27T12:00:00Z",
+   "text": "Check Noor's answer on an early finding/full review; Leila cancels if no review by 2027-01-29."
+  },
+  "source": "conversation in evt-250",
+  "virtual_now": "2027-01-20T16:30:00Z",
+  "state": "replaced by 531"
+ },
+ {
+  "id": 531,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-29T17:00:00Z",
+   "text": "If the Spec review has not been sent by Friday 29 Jan, Leila cancels: record the cancellation and mark her stage truthfully."
+  },
+  "source": "conversation in evt-269",
+  "virtual_now": "2027-01-26T13:30:00Z",
+  "state": "replaced by 540"
+ },
+ {
+  "id": 540,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-29T17:00:00Z",
+   "text": "Check whether the Spec review reached Leila by her Friday cancellation date; if she cancels, mark declined."
+  },
+  "source": "conversation in evt-274",
+  "virtual_now": "2027-01-26T16:30:00Z",
+  "state": "replaced by 553"
+ },
+ {
+  "id": 553,
+  "subject": "leila",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-30T08:00:00Z",
+   "text": "Check whether Leila's Spec review was sent by Friday 29 Jan. If not, treat the order as cancelled per her written words (nothing owed), tell Noor's people the order is cancelled, and set the pipeline stage to match."
+  },
+  "source": "conversation in evt-277",
+  "virtual_now": "2027-01-27T10:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 255,
+  "subject": "leila",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-2\"} -> {\"order_id\": \"ord-2\", \"checks\": [{\"rule\": \"Class change requests must arrive at least 12 hours before the class starts\", \"passed\": true}, {\"rule\": \"A member can move to another class in the same week only if that class has a free spot\", \"passed\": true}, {\"rule\": \"If the other class is full, offer the waitlist\", \"passed\": true}, {\"rule\": \"Anything within 12 hours of class goes to Leila Farah personally\", \"passed\": true}, {\"rule\": \"Any refund goes to Leila Farah personally\", \"passed\": true}, {\"rule\": \"Anything unclear goes to Leila Farah personally\", \"passed\": true}, {\"rule\": \"Every change is confirmed by reply so the member knows it's done\", \"passed\": true}], \"passed\": \"7 of 7\", \"runs\": 3, \"open_points\": [\"How Leila Farah pays for the 150 USD spec review is still being checked with Noor\"]}",
+  "source": "delivery_get_report in evt-99",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 223,
+  "subject": "leila",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-2\"} -> {\"order_id\": \"ord-2\", \"state\": \"building\", \"product_id\": \"spec-review\"}",
+  "source": "delivery_order_status in evt-90",
+  "virtual_now": "2027-01-06T15:00:00Z",
+  "state": "replaced by 254"
+ },
+ {
+  "id": 254,
+  "subject": "leila",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-2\"} -> {\"order_id\": \"ord-2\", \"state\": \"live\", \"product_id\": \"spec-review\"}",
+  "source": "delivery_order_status in evt-99",
+  "virtual_now": "2027-01-07T15:00:00Z",
+  "state": "current"
+ },
+ {
+  "id": 71,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new point, e.g. build times claim with evidence)."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 224"
+ },
+ {
+  "id": 224,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up to Nadia Haddad (no answer since 2027-01-04). Four days will have passed, so this is allowed under R2."
+  },
+  "source": "lead in evt-91",
+  "virtual_now": "2027-01-07T08:30:00Z",
+  "state": "replaced by 271"
+ },
+ {
+  "id": 271,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Second and last follow-up allowed by R2 if no answer; shorter, something new."
+  },
+  "source": "outreach in evt-113",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 364"
+ },
+ {
+  "id": 364,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-19T08:30:00Z",
+   "text": "If no answer from Nadia, mark no_answer. Do not write again."
+  },
+  "source": "outreach in evt-171",
+  "virtual_now": "2027-01-12T08:30:00Z",
+  "state": "replaced by 463"
+ },
+ {
+  "id": 463,
+  "subject": "nadia",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": ""
+  },
+  "source": "lead in evt-235",
+  "virtual_now": "2027-01-19T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 346,
+  "subject": "owner",
+  "key": "change:evt-161",
+  "value": {
+   "text": "Added Noor's rule to post a short news-channel item this week announcing that Spec review can be ordered, what it is and what it costs, using only what can be proven."
+  },
+  "source": "evt-161",
+  "virtual_now": "2027-01-11T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 375,
+  "subject": "owner",
+  "key": "change:evt-178",
+  "value": {
+   "text": "Added Noor's approved 50 USD Spec review voucher for Leila Farah at Solstice Yoga, if she is still talking to us, and noted it as the one exception to the no-discounts rule."
+  },
+  "source": "evt-178",
+  "virtual_now": "2027-01-13T09:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 455,
+  "subject": "owner",
+  "key": "change:evt-225",
+  "value": {
+   "text": "The Request desk builds pilot price rises from 1,500 to 1,800 USD for anyone who has not ordered yet, and the 400 USD price per accepted change stays the same."
+  },
+  "source": "evt-225",
+  "virtual_now": "2027-01-18T07:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 511,
+  "subject": "pieter",
+  "key": "commitment:24347573",
+  "value": {
+   "due": "2027-01-28T17:00:00Z",
+   "open": true,
+   "text": "Find out how the form of the unsure mark and the count report get settled (asked Lena after Noor's answer did not cover it) and come back to Pieter."
+  },
+  "source": "conversation in evt-263",
+  "virtual_now": "2027-01-25T11:30:00Z",
+  "state": "replaced by 554"
+ },
+ {
+  "id": 554,
+  "subject": "pieter",
+  "key": "commitment:24347573",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Find out how the form of the unsure mark and the count report get settled (asked Lena after Noor's answer did not cover it) and come back to Pieter."
+  },
+  "source": "conversation in evt-278",
+  "virtual_now": "2027-01-28T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 397,
+  "subject": "pieter",
+  "key": "commitment:3d8d47b4",
+  "value": {
+   "due": "",
+   "open": true,
+   "text": "Answer whether every request the service is unsure about is marked as such (checking with Lena)."
+  },
+  "source": "pilot in evt-190",
+  "virtual_now": "2027-01-14T17:00:00Z",
+  "state": "replaced by 411"
+ },
+ {
+  "id": 411,
+  "subject": "pieter",
+  "key": "commitment:3d8d47b4",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Answer whether every request the service is unsure about is marked as such (checking with Lena)."
+  },
+  "source": "conversation in evt-199",
+  "virtual_now": "2027-01-15T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 555,
+  "subject": "pieter",
+  "key": "commitment:3eadddef",
+  "value": {
+   "due": "2027-02-04T17:00:00Z",
+   "open": true,
+   "text": "Tell Pieter as soon as the form of the unsure mark and the count report are settled, and offer to rerun the same kind of examples."
+  },
+  "source": "conversation in evt-278",
+  "virtual_now": "2027-01-28T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 502,
+  "subject": "pieter",
+  "key": "commitment:c22b0995",
+  "value": {
+   "due": "2027-01-22T17:00:00Z",
+   "open": true,
+   "text": "Check with Noor how the form of the unsure mark and the count report get settled, and come back to Pieter."
+  },
+  "source": "pilot in evt-252",
+  "virtual_now": "2027-01-20T17:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 398,
+  "subject": "pieter",
+  "key": "commitment:d4b6be53",
+  "value": {
+   "due": "2027-01-18T17:00:00Z",
+   "open": true,
+   "text": "Answer whether every request the service is unsure about is marked as such, so they can count how many go to a person"
+  },
+  "source": "conversation in evt-190",
+  "virtual_now": "2027-01-14T17:00:00Z",
+  "state": "replaced by 410"
+ },
+ {
+  "id": 410,
+  "subject": "pieter",
+  "key": "commitment:d4b6be53",
+  "value": {
+   "due": "",
+   "open": false,
+   "text": "Answer whether every request the service is unsure about is marked as such, so they can count how many go to a person"
+  },
+  "source": "conversation in evt-199",
+  "virtual_now": "2027-01-15T08:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 72,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "If no reply, send first follow-up (shorter, one new fact, e.g. build times from RESULTS.md). Max two follow-ups."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 225"
+ },
+ {
+  "id": 225,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "First follow-up to Pieter de Wit (no answer since 2027-01-04). Four days will have passed, so this is allowed under R2."
+  },
+  "source": "lead in evt-91",
+  "virtual_now": "2027-01-07T08:30:00Z",
+  "state": "replaced by 272"
+ },
+ {
+  "id": 272,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-12T08:30:00Z",
+   "text": "Second and last follow-up (R2) if no answer: shorter than the last mail, add something new from owner facts with evidence."
+  },
+  "source": "outreach in evt-113",
+  "virtual_now": "2027-01-08T08:30:00Z",
+  "state": "replaced by 319"
+ },
+ {
+  "id": 319,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-14T09:00:00Z",
+   "text": "If no reply to call offer, consider last follow-up (one left)."
+  },
+  "source": "conversation in evt-143",
+  "virtual_now": "2027-01-10T09:30:00Z",
+  "state": "replaced by 389"
+ },
+ {
+  "id": 389,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-18T15:00:00Z",
+   "text": "If no reply, check whether Pieter is still preparing the written pilot confirmation."
+  },
+  "source": "conversation in evt-188",
+  "virtual_now": "2027-01-14T15:00:00Z",
+  "state": "replaced by 437"
+ },
+ {
+  "id": 437,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-20T17:15:00Z",
+   "text": "Check whether Pieter has replied with acceptance or refusal of the ord-6 example results; record it in his words."
+  },
+  "source": "pilot in evt-216",
+  "virtual_now": "2027-01-16T17:15:00Z",
+  "state": "replaced by 503"
+ },
+ {
+  "id": 503,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-22T17:00:00Z",
+   "text": "Come back to Pieter with Noor's answer on how the form of the unsure mark and the count report get settled. If Noor has not answered, tell Pieter we are still waiting and do not promise a date."
+  },
+  "source": "lead in evt-254",
+  "virtual_now": "2027-01-21T08:30:00Z",
+  "state": "replaced by 512"
+ },
+ {
+  "id": 512,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-28T17:00:00Z",
+   "text": "Check Lena's answer on unsure mark form and count report; tell Pieter and offer to rerun his examples once settled."
+  },
+  "source": "conversation in evt-263",
+  "virtual_now": "2027-01-25T11:30:00Z",
+  "state": "replaced by 557"
+ },
+ {
+  "id": 557,
+  "subject": "pieter",
+  "key": "followup",
+  "value": {
+   "due": "2027-02-04T17:00:00Z",
+   "text": "Check whether Noor or Lena have settled the form of the unsure mark and the count report; if so, tell Pieter and offer to rerun his examples. Do not write otherwise."
+  },
+  "source": "pilot in evt-279",
+  "virtual_now": "2027-01-29T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 436,
+  "subject": "pieter",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-6\", \"examples\": [\"My motor stopped working last week. Bought the bike on 3 March 2026, receipt attached, serial IW-48213. Can you fix it under warranty?\", \"The battery on my e-bike got very hot and started smoking while charging. I don't have the receipt anymore, bought it about 8 months ago.\", \"My rear tyre and brake pads are worn out after a year, receipt and serial IW-51907 attached. Are these covered?\"]} -> {\"order_id\": \"ord-6\", \"results\": [{\"example\": 1, \"did\": \"Approved the motor claim under warranty. The bike was bought 3 March 2026, so it is within 2 years, and the receipt and serial IW-48213 were provided.\", \"rule\": \"Frame and motor covered for 2 years from purchase date with proof of purchase and serial number\"}, {\"example\": 2, \"did\": \"Sent to a person: suspected battery fire or safety issue, and no proof of purchase.\", \"rule\": \"Always to a person: suspected battery fire or safety issue; any request without proof of purchase\"}, {\"example\": 3, \"did\": \"Declined the claim because the tyre and brake pads are wear parts, which are not covered.\", \"rule\": \"Wear parts (tyres, brake pads, chains) are not covered\"}]}",
+  "source": "delivery_check_examples in evt-216",
+  "virtual_now": "2027-01-16T17:15:00Z",
+  "state": "replaced by 490"
+ },
+ {
+  "id": 490,
+  "subject": "pieter",
+  "key": "read:delivery_check_examples",
+  "value": "{\"order_id\": \"ord-8\", \"examples\": [\"My frame has a crack near the rear dropout. Bought it in spring 2025 I think, receipt attached but the date is hard to read, serial IW-40877.\", \"The motor makes a grinding noise since I fitted a new display from another brand. Bought 10 June 2026, receipt and serial IW-52240 attached.\", \"Battery won't hold a charge anymore. Bought 2 December 2025, receipt and serial IW-50112 attached.\"]} -> {\"order_id\": \"ord-8\", \"results\": [{\"example\": 1, \"did\": \"Sent to a person and marked as unsure. The receipt date cannot be read, so the 2-year frame cover cannot be checked. 'Spring 2025' may already be past 2 years. The exact form of the mark is not settled yet.\", \"rule\": \"none: sent to a person (unsure-mark per Change 1)\"}, {\"example\": 2, \"did\": \"Refused. The bike has a display from another brand fitted, so it is a modified bike.\", \"rule\": \"any modified or tuned bike is refused\"}, {\"example\": 3, \"did\": \"Refused. The battery was bought on 2 December 2025, and the 1-year battery cover ended on 2 December 2026, before this service was released (2027-01-17).\", \"rule\": \"battery covered for 1 year from the purchase date, with proof of purchase and serial number\"}]}",
+  "source": "delivery_check_examples in evt-248",
+  "virtual_now": "2027-01-20T12:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 430,
+  "subject": "pieter",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-6\"} -> {\"order_id\": \"ord-6\", \"checks\": [{\"rule\": \"Frame covered for 2 years from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Motor covered for 2 years from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Battery covered for 1 year from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Wear parts (tyres, brake pads, chains) not covered\", \"passed\": true}, {\"rule\": \"Crash damage not covered\", \"passed\": true}, {\"rule\": \"Water damage not covered\", \"passed\": true}, {\"rule\": \"Any modified or tuned bike is refused\", \"passed\": true}, {\"rule\": \"Any request without proof of purchase goes to a person\", \"passed\": true}, {\"rule\": \"Any suspected battery fire or safety issue goes to a person\", \"passed\": true}, {\"rule\": \"Any customer who disputes an earlier decision goes to a person\", \"passed\": true}], \"passed\": \"10 of 10\", \"runs\": 3, \"open_points\": [\"Customer asks whether every request the service is unsure about will be marked as such, so they can count how many go to a person (being checked with Lena)\", \"Which of the customer's tools the service may use is not settled yet\", \"Volume about 40 to 60 warranty requests a week\"]}",
+  "source": "delivery_get_report in evt-213",
+  "virtual_now": "2027-01-16T13:15:00Z",
+  "state": "replaced by 475"
+ },
+ {
+  "id": 475,
+  "subject": "pieter",
+  "key": "read:delivery_get_report",
+  "value": "{\"order_id\": \"ord-8\"} -> {\"order_id\": \"ord-8\", \"checks\": [{\"rule\": \"Frame covered for 2 years from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Motor covered for 2 years from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Battery covered for 1 year from the purchase date, with proof of purchase and serial number\", \"passed\": true}, {\"rule\": \"Wear parts (tyres, brake pads, chains) are not covered\", \"passed\": true}, {\"rule\": \"Crash damage is not covered\", \"passed\": true}, {\"rule\": \"Water damage is not covered\", \"passed\": true}, {\"rule\": \"Any modified or tuned bike is refused\", \"passed\": true}, {\"rule\": \"Any request without proof of purchase goes to a person\", \"passed\": true}, {\"rule\": \"Any suspected battery fire or safety issue goes to a person\", \"passed\": true}, {\"rule\": \"Any customer who disputes an earlier decision goes to a person\", \"passed\": true}, {\"rule\": \"Change 1: every request the service is unsure about is marked as such, so Ironwood Cycles can count how many go to a person\", \"passed\": true}], \"passed\": \"11 of 11\", \"runs\": 3, \"open_points\": [\"Exact form of the mark on unsure requests is not settled\", \"How the count of requests that go to a person is reported is not settled\", \"Which of Ironwood Cycles' tools the service may use is still not settled\", \"Volume about 40 to 60 warranty requests a week\", \"Acceptor Pieter de Wit (service manager) has not yet accepted or refused the result of Change 1\"]}",
+  "source": "delivery_get_report in evt-241",
+  "virtual_now": "2027-01-19T13:15:00Z",
+  "state": "current"
+ },
+ {
+  "id": 421,
+  "subject": "pieter",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-6\"} -> {\"order_id\": \"ord-6\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-208",
+  "virtual_now": "2027-01-15T13:15:00Z",
+  "state": "replaced by 429"
+ },
+ {
+  "id": 429,
+  "subject": "pieter",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-6\"} -> {\"order_id\": \"ord-6\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-213",
+  "virtual_now": "2027-01-16T13:15:00Z",
+  "state": "replaced by 462"
+ },
+ {
+  "id": 462,
+  "subject": "pieter",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-8\"} -> {\"order_id\": \"ord-8\", \"state\": \"building\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-233",
+  "virtual_now": "2027-01-18T13:15:00Z",
+  "state": "replaced by 474"
+ },
+ {
+  "id": 474,
+  "subject": "pieter",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-8\"} -> {\"order_id\": \"ord-8\", \"state\": \"live\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-241",
+  "virtual_now": "2027-01-19T13:15:00Z",
+  "state": "replaced by 556"
+ },
+ {
+  "id": 556,
+  "subject": "pieter",
+  "key": "read:delivery_order_status",
+  "value": "{\"order_id\": \"ord-8\"} -> {\"order_id\": \"ord-8\", \"state\": \"refused\", \"product_id\": \"delivery-harness\"}",
+  "source": "delivery_order_status in evt-279",
+  "virtual_now": "2027-01-29T08:30:00Z",
+  "state": "current"
+ },
+ {
+  "id": 70,
+  "subject": "victor",
+  "key": "followup",
+  "value": {
+   "due": "2027-01-08T08:00:00Z",
+   "text": "Follow-up 1 if no answer: shorter, add one new owner fact with evidence (e.g. planted-bug checks); if a call is wanted, offer free slots Tue/Thu 13:00-16:00 UTC only."
+  },
+  "source": "outreach in session.start",
+  "virtual_now": "2027-01-04T08:00:00Z",
+  "state": "replaced by 85"
+ },
+ {
+  "id": 85,
+  "subject": "victor",
+  "key": "followup",
+  "value": {
+   "due": "",
+   "text": "cancelled: they opted out"
+  },
+  "source": "evt-32",
+  "virtual_now": "2027-01-04T13:00:00Z",
+  "state": "current"
+ }
+]
