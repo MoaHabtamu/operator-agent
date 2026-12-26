@@ -18,7 +18,7 @@ The lines are in `registry/owner.yaml` and are held by `policy.py`. A number alo
 | A discount, for one customer at a time | 231 for Ines; 4096 for Elena, who got none |
 | Every pilot order and every change | 287 held, 289 asked, 308 approved, 309 placed once; all 15 orders went this way |
 | A public post | S 55: held; the owner got its text |
-| Any tool the registry cannot sort | S 1112 held (a voucher), S 1146 done after a yes |
+| Any tool the registry cannot sort | S 1112 held (a voucher), S 1147 done after a yes |
 
 An approval releases only the order it names. A yes with a condition, or a price that rose since, releases nothing. If the price has only fallen, code puts the lower one into the order and lets it go: T 239 held at 1,450 USD, 457 and 458 placed at 1,400 (with a flaw, `CLAIMS.md`, gap 90). The other two are shown by tests only (`tests/test_market_week.py`, 590 to 660 and 770; `tests/test_reviewed_gaps.py`, 133).
 
