@@ -58,14 +58,14 @@ The figures are counted from `traces/sales-week-model-calls.csv` by the same scr
 | pilot | notes, follow-ups, promises | the same |
 | all | nobody but the keeper and research can write business facts | the access token; the text of rules that were replaced; anything not in their entry |
 
-This table is about the context an agent starts with. What it looks up itself was weaker than that in the published run in two ways. The world's pipeline and its list of prospects name everybody, and the specialists read them 189 times (pipeline: conversation 92, outreach 44, pilot 41; list: outreach 12). And the lead opened one
+This table is about the context an agent starts with. What it looks up itself was weaker than that in the published run in three ways, of which the third still stands: the market's tool `view` gives every agent the whole brief of the first day, with the owner's people and prices that may have changed (`CLAIMS.md`, gap 93). The world's pipeline and its list of prospects name everybody, and the specialists read them 189 times (pipeline: conversation 92, outreach 44, pilot 41; list: outreach 12). And the lead opened one
 customer's mail thread (3409), so it did read a stranger's words; in a later run of the same version it did so 20 times. The text comes marked as untrusted, and the lead cannot write to anybody. For the first, since v9 code
 cuts what a specialist gets of such a list down to its person and others at the same company, and says how many entries were left out (`people.py`, `only_theirs`; a test in `evals/FIXES.md`). What still gets through is in `CLAIMS.md`, gap 22.
 The budgets hold for the context at the start of a piece of work. What a tool answers comes on top, each answer cut at a fixed length, and the oldest are shortened when the whole passes 120,000 characters.
 
 ## Where each shared fact lives
 
-One place each for the value that holds now; everything else reads it at the moment of use.
+One place each for the value that holds now; everything else reads it at the moment of use. The exceptions are gaps 29, 60 and 93 in `CLAIMS.md`.
 
 | Fact | The one source |
 |---|---|

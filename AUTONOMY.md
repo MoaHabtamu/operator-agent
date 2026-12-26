@@ -7,7 +7,7 @@ The lines are in `registry/owner.yaml` and are held by `policy.py`. A number alo
 | Action | Why it may | Trace |
 |---|---|---|
 | Read, ask the owner's people, keep records | nothing reaches a customer | 423 records, 57 questions |
-| Write first messages, follow-ups and replies | each passes the policy and a reviewer first, and can be corrected | 306 sent, 62 sent back to be rewritten, such as 436 (a claim without its source). The reviewer is a model: at 2569 it held back a true mail |
+| Write first messages, follow-ups and replies | to customers: each passes the policy and a reviewer first, and can be corrected | 306 sent, 62 sent back to be rewritten, such as 436 (a claim without its source). The reviewer is a model: at 2569 it held back a true mail |
 | Book a call in a free time the person agreed to, or the first free one if they ask for a call and name no time, **and tell the owner** | it can be moved | 282, 283; `traces/second-run/v9-first/owner_notices.jsonl`, line 2 |
 | Mark a person as the owner's in the pipeline, **and tell the owner** | the owner can hand them back | 48, 50, 52, S 28. The notice: `traces/short-run/owner_notices.jsonl`, line 1; in both long runs the owner still had to look into the pipeline. **The mark does not stop mails**: S 1464, 1880 (`CLAIMS.md`, gap 82) |
 
